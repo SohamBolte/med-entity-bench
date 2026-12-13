@@ -1,0 +1,12 @@
+# secrets
+.env
+# large or regenerable files
+data/
+checkpoints/
+*.pt
+*.safetensors
+# python / notebooks / mac
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store

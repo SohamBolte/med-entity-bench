@@ -1,0 +1,15 @@
+transformers>=4.44
+datasets>=2.20
+huggingface_hub>=0.24
+accelerate>=0.33
+seqeval>=1.2.2
+torch
+anthropic>=0.40
+sentence-transformers>=3.0
+gliner>=0.2.13
+gradio>=4.0
+python-dotenv
+pandas
+matplotlib
+tqdm
+pytest
