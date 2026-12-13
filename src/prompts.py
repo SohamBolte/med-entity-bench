@@ -90,3 +90,55 @@ def build_prompt(tokens, variant="zs", examples=()):
         messages.extend(example_messages(ex))
     messages.append({"role": "user", "content": sentence_text(tokens)})
     return system, messages
+
+
+# ---------- batched prompts: several sentences per request (to fit free-tier request caps) ----------
+
+BATCH_INSTRUCTIONS = """You are a biomedical named entity recognition system.
+The user gives you several numbered sentences, one per line. Treat each sentence independently and
+find every mention of a Chemical or a Disease in it.
+
+Entity types:
+- Chemical: chemicals and drugs, e.g. "naloxone", "cisplatin", "nicotine".
+- Disease: diseases, disorders, symptoms and adverse effects, e.g. "hypertension", "seizures", "liver damage".
+
+Rules:
+- Copy each entity's text exactly as it appears in its sentence. Do not paraphrase, expand or correct it.
+- Within one sentence, list a mention once even if it occurs several times.
+- Use only the types "Chemical" and "Disease".
+- Return one result for EVERY sentence number, in order, including sentences with no entities (empty list).
+
+Reply with JSON only, no explanation, in exactly this format:
+{"results": [{"id": <sentence number>, "entities": [{"text": "<exact text>", "type": "Chemical" or "Disease"}]}]}"""
+
+
+def batch_user_message(token_lists):
+    """Numbered sentences, one per line: "1. first sentence\\n2. second sentence"."""
+    return "\n".join(f"{i}. {sentence_text(toks)}" for i, toks in enumerate(token_lists, 1))
+
+
+def build_batch_prompt(token_lists, variant="zs", examples=()):
+    """Return (system, messages) for a batch of sentences.
+
+    Same variants as build_prompt, except "fsret" (examples differ per sentence, so it
+    cannot share one request). Few-shot examples are shown as ONE earlier batch: a user
+    turn with the numbered example sentences and the ideal JSON reply.
+    """
+    if variant not in VARIANTS:
+        raise ValueError(f"unknown prompt variant {variant!r}; expected one of {VARIANTS}")
+    if variant == "fsret":
+        raise ValueError("retrieved few-shot picks different examples per sentence; use batch size 1")
+    if variant.startswith("fs") and not examples:
+        raise ValueError(f"variant {variant!r} needs at least one example")
+    if not token_lists:
+        raise ValueError("empty batch")
+    system = BATCH_INSTRUCTIONS
+    if variant == "guide":
+        system += "\n\n" + GUIDELINES
+    messages = []
+    if examples:
+        answer = {"results": [{"id": i, "entities": gold_entities(ex)} for i, ex in enumerate(examples, 1)]}
+        messages += [{"role": "user", "content": batch_user_message([ex["tokens"] for ex in examples])},
+                     {"role": "assistant", "content": json.dumps(answer)}]
+    messages.append({"role": "user", "content": batch_user_message(token_lists)})
+    return system, messages
