@@ -39,7 +39,7 @@ We prompt free LLMs instead of a paid API: open models running locally through
     ollama pull qwen2.5:7b
     python scripts/run_llm.py --backend ollama --model qwen2.5:7b --variant zs --limit 500
     # hosted: put GROQ_API_KEY / GEMINI_API_KEY in .env, then e.g.
-    python scripts/run_llm.py --backend groq --model llama-3.3-70b-versatile --variant fsrand --k 5 --seed 13 --limit 500
+    python scripts/run_llm.py --backend groq --model openai/gpt-oss-120b --variant fsrand --k 5 --seed 13 --limit 500
 
 Variants: zs (zero-shot), guide (with annotation guidelines), fsrand (k random training examples).
 Runs resume automatically after an interruption (cache in data/llm_cache/). Each run writes

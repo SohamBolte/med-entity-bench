@@ -7,7 +7,7 @@ Examples (run from the repo root, after `python -m src.data`):
 
     # Groq free tier, 5 random few-shot examples (seed 13); pass the paid-tier list prices
     # (USD per 1M tokens, from the provider's pricing page) so cost_usd is meaningful
-    python scripts/run_llm.py --backend groq --model llama-3.3-70b-versatile --variant fsrand \
+    python scripts/run_llm.py --backend groq --model openai/gpt-oss-120b --variant fsrand \
         --k 5 --seed 13 --limit 500 --price-in <input price> --price-out <output price>
 
 Runs are resumable: every finished sentence is appended to data/llm_cache/, so if a
@@ -108,7 +108,7 @@ def main(argv=None):
     args = parse_args(argv)
     try:
         from dotenv import load_dotenv
-        load_dotenv()   # API keys from .env
+        load_dotenv(Path(__file__).resolve().parents[1] / ".env")   # API keys from the repo-root .env
     except ImportError:
         pass
 

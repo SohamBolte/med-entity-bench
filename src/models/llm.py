@@ -3,7 +3,7 @@
 One LLMModel class handles every prompt variant; the backend decides where the model runs:
 
     ollama   open models on your own machine (free, no limits), e.g. "qwen2.5:7b"
-    groq     hosted open models on Groq's free tier, e.g. "llama-3.3-70b-versatile"
+    groq     hosted open models on Groq's free tier, e.g. "openai/gpt-oss-120b"
     gemini   Google's Gemini API free tier, e.g. "gemini-2.5-flash"
 
 Client libraries are imported only when a backend is created, so the tests and the
