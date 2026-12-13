@@ -9,8 +9,8 @@ your code plugs into everyone else's without waiting on each other.
 | Area | Owner | Files |
 |---|---|---|
 | Shared core (frozen) | Both | src/config.py, src/data.py, src/evaluate.py, src/schema.py, src/models/base.py |
-| Encoders, GLiNER, distillation, analysis | [Teammate] | src/models/encoder.py, src/models/gliner_model.py, src/analysis.py, scripts/train_encoder.py, scripts/run_gliner.py |
-| LLM, retrieval, cascade, app | Tanish | src/models/claude.py, src/prompts.py, src/retrieval.py, src/cascade.py, scripts/run_llm.py, app/, demo.py |
+| Models + evaluation | Tanish | src/models/encoder.py, src/models/gliner_model.py, src/analysis.py, scripts/train_encoder.py, scripts/run_gliner.py, notebooks/train_pubmedbert.ipynb, demo.py |
+| LLM + app | TEAMMATE | src/models/claude.py, src/prompts.py, src/retrieval.py, src/cascade.py, scripts/run_llm.py, app/ |
 
 Changes to shared files need a PR approved by the other person.
 
