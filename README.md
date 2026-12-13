@@ -28,3 +28,21 @@ chemicals and diseases in biomedical text (BC5CDR), measuring accuracy, cost and
 
 In Colab: set the runtime to GPU (T4), clone the repo, run pip install -r requirements.txt,
 and store keys in Colab Secrets, never in the notebook.
+
+## LLM experiments (free models)
+
+We prompt free LLMs instead of a paid API: open models running locally through
+[Ollama](https://ollama.com), and hosted models on the Groq and Gemini free tiers.
+
+    pip install -r requirements-llm.txt
+    # local: install the Ollama app, then
+    ollama pull qwen2.5:7b
+    python scripts/run_llm.py --backend ollama --model qwen2.5:7b --variant zs --limit 500
+    # hosted: put GROQ_API_KEY / GEMINI_API_KEY in .env, then e.g.
+    python scripts/run_llm.py --backend groq --model llama-3.3-70b-versatile --variant fsrand --k 5 --seed 13 --limit 500
+
+Variants: zs (zero-shot), guide (with annotation guidelines), fsrand (k random training examples).
+Runs resume automatically after an interruption (cache in data/llm_cache/). Each run writes
+results/predictions/{model_id}__bc5cdr__{split}.jsonl (+ .meta.json) and results/metrics/.
+cost_usd is the list-price equivalent: pass --price-in/--price-out (USD per 1M tokens) from the
+provider's pricing page; actual spend on free tiers is $0.

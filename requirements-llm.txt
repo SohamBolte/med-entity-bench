@@ -1,0 +1,6 @@
+# Clients for the free LLM backends (src/models/llm.py). Install only the ones you use:
+#   pip install -r requirements-llm.txt
+ollama>=0.4        # local models via the Ollama app (https://ollama.com)
+groq>=0.11         # Groq free tier (GROQ_API_KEY)
+google-genai>=1.0  # Gemini API free tier (GEMINI_API_KEY)
+python-dotenv
