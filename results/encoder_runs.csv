@@ -44,3 +44,6 @@ pubmedbert-nfull-s42,pubmedbert,full,42,5,ncbi,test,0.7656,0.6771,0.7186,0.8557,
 pubmedbert-nfull-s87,pubmedbert,full,87,5,bc5cdr,validation,0.905,0.9202,0.9126,0.9514,0.9507,0.8648,5.357,161.5,cuda,2026-12-14T04:22:38+00:00
 pubmedbert-nfull-s87,pubmedbert,full,87,5,bc5cdr,test,0.8857,0.9155,0.9003,0.9401,0.9384,0.8547,5.026,161.5,cuda,2026-12-14T04:23:07+00:00
 pubmedbert-nfull-s87,pubmedbert,full,87,5,ncbi,test,0.7444,0.6552,0.697,0.8609,,0.697,4.579,161.5,cuda,2026-12-14T04:23:12+00:00
+bertbase-n50-s13,bertbase,50,13,20,bc5cdr,validation,0.5397,0.6453,0.5878,0.723,0.7334,0.4296,5.599,9.6,cuda,2026-12-14T07:53:46+00:00
+bertbase-n50-s13,bertbase,50,13,20,bc5cdr,test,0.5379,0.6506,0.5889,0.7159,0.7404,0.4325,5.527,9.6,cuda,2026-12-14T07:54:19+00:00
+bertbase-n50-s13,bertbase,50,13,20,ncbi,test,0.25,0.225,0.2368,0.5493,,0.2368,5.138,9.6,cuda,2026-12-14T07:54:24+00:00
