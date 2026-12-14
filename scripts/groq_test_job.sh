@@ -50,6 +50,7 @@ for i in "${!pids[@]}"; do
 done
 
 .venv/bin/python scripts/summarize_llm_runs.py >> "$LOGDIR/groq_job.log" 2>&1
+.venv/bin/python scripts/score_subset.py --update-doc >> "$LOGDIR/groq_job.log" 2>&1 || true
 
 remaining=0
 while IFS='|' read -r model_id args; do

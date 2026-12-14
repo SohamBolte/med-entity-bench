@@ -115,6 +115,27 @@ show plain JSON replies) triggered it 0 times.
   tier; gpt-oss needs ~750K tokens (~4 days), so a university Groq key is expected on Dec 14/15.
   Fallback: score every model on the test abstracts gpt-oss completed (runs go in corpus order).
 
+### Plan for the deadline: score on a common test prefix (2026-12-13, 21:45)
+- Groq's paid Developer tier was not available ("temporarily unavailable due to high demand"),
+  and Groq's docs disagree on whether it even raises the daily limit. No other paid API is
+  available to us. So the full test set may not finish for the Groq models before Dec 15.
+- At free-tier pace (200K tokens per model per rolling 24 h): Qwen3.8 adds ~2,400 test sentences
+  a day, gpt-oss ~1,550. Only the local model is certain to finish the full test set tonight.
+- Runs send fixed consecutive batches in corpus order, so an unfinished run has completed a
+  prefix of the test set. `scripts/score_subset.py` scores every test run (LLM caches and any
+  encoder/GLiNER prediction file) on the longest prefix all of them have, rounded down to a
+  multiple of 20 so no request is split. The hourly job refreshes the table below automatically.
+- Report plan: main comparison table on the common prefix (same sentences for every model);
+  models that finished also reported on the full test set; both clearly labelled.
+- First look (920 test sentences, 2026-12-13 21:45): Qwen3.8 zs 0.736, gpt-oss fsrand 0.682,
+  Qwen 2.5 7B fsrand 0.661 strict F1. Same order as validation, all ~4-6 points lower. Qwen3.8 has
+  higher recall; gpt-oss higher precision (0.78) but low recall (0.61), as on validation.
+- New on test: 3 of 86 Qwen3.8 requests (60 sentences) came back as malformed JSON that Groq's
+  strict schema rejected (degenerate output such as `{results:[{'entities:[{'HL':'HL'...`). They
+  count as invalid output (empty predictions), which costs Qwen3.8 roughly 1-2 F1 points here.
+  Validation had 0 such failures in 25 requests. Not re-sent: a retry policy would have to be
+  applied to every model the same way and reported separately.
+
 <!-- Add a dated "###" section after each run: what was run, the numbers, and what we learned. -->
 
 ## Results (auto-generated)
@@ -143,4 +164,20 @@ ms/sentence: batched runs show the request time divided by its sentences. Ungrou
 - 2026-12-13 18:50: no test runs started yet
 - 2026-12-13 19:42: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 760/5865 sentences, 91,111 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 1500/5865 sentences, 112,562 tokens so far
 - 2026-12-13 19:53: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 760/5865 sentences, 91,111 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 1500/5865 sentences, 112,562 tokens so far
+- 2026-12-13 20:45: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 860/5865 sentences, 103,452 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 1600/5865 sentences, 120,918 tokens so far; qwen25-7b-fsrand-k5-s13: 1121/5865 sentences, 749,916 tokens so far
+- 2026-12-13 21:47: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 920/5865 sentences, 111,851 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 1720/5865 sentences, 131,116 tokens so far; qwen25-7b-fsrand-k5-s13: 2347/5865 sentences, 1,569,756 tokens so far
 <!-- AUTO:PROGRESS:END -->
+
+## Common-subset test scores (auto-generated)
+
+Fallback comparison for runs that could not finish the full test set; see `scripts/score_subset.py`.
+
+<!-- AUTO:SUBSET:START -->
+Scored on the first **920 of 5,865** test sentences (corpus order), identical for every run.
+
+| run | strict F1 | partial F1 | Chem F1 | Dis F1 | P | R | invalid | ungrounded | ms/sentence |
+|---|---|---|---|---|---|---|---|---|---|
+| qwen-qwen38-27b-zs-b20-rnone | 0.7355 | 0.8405 | 0.7757 | 0.6920 | 0.7323 | 0.7388 | 4.35% | 0.14% | 162 |
+| openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow | 0.6820 | 0.7739 | 0.7360 | 0.6278 | 0.7807 | 0.6054 | 0.00% | 4.13% | 150 |
+| qwen25-7b-fsrand-k5-s13 | 0.6605 | 0.7698 | 0.7658 | 0.5566 | 0.6436 | 0.6782 | 0.00% | 0.60% | 2765 |
+<!-- AUTO:SUBSET:END -->
