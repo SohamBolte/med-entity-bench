@@ -1,0 +1,18 @@
+{
+  "model_id": "pubmedbert-n1000-s13",
+  "family": "encoder",
+  "train_size": 1000,
+  "seed": 13,
+  "owner": "tanish",
+  "settings": {
+    "checkpoint": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+    "epochs": 10,
+    "lr": 5e-05,
+    "batch_size": 16,
+    "max_length": 256,
+    "fp16": true,
+    "train_time_s": 65.1,
+    "device": "cuda"
+  },
+  "created": "2026-12-14T04:10:21+00:00"
+}
