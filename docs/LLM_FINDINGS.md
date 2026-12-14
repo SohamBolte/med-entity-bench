@@ -136,6 +136,18 @@ show plain JSON replies) triggered it 0 times.
   Validation had 0 such failures in 25 requests. Not re-sent: a retry policy would have to be
   applied to every model the same way and reported separately.
 
+### Local Qwen 2.5 7B finished the full test set (2026-12-14, ~01:30)
+- Run: `qwen25-7b-fsrand-k5-s13`, 5,865 test sentences, one request per sentence, M2 16 GB via Ollama,
+  ~5.5 h wall clock.
+- Strict F1 **0.692** (P 0.695, R 0.688); partial F1 0.782. Validation was 0.697, so the prompt
+  choice generalised: the validation estimate was within half a point.
+- By type: Chemical 0.783 (P 0.83, R 0.74), Disease **0.591** (P 0.56, R 0.62). Disease boundaries
+  are the weak spot (strict 0.59 vs partial much higher), as on validation.
+- Output quality: 1 invalid reply in 5,865 (0.02%), 0.64% of predicted strings not found in the
+  sentence, 0 wrong-type strings.
+- Cost and speed: $0 (local hardware); mean 3.06 s per sentence (median 2.50 s);
+  3.74M input + 0.18M output tokens. Input dominates because every request repeats the 5 examples.
+
 <!-- Add a dated "###" section after each run: what was run, the numbers, and what we learned. -->
 
 ## Results (auto-generated)
@@ -154,6 +166,12 @@ show plain JSON replies) triggered it 0 times.
 | qwen25-7b-zs-n500 | 500 | 0.6841 | 0.7448 | 0.7796 | 0.5497 | 0.00% | 0.28% | 2499 | 500 | 112,666 / 13,775 |
 | qwen25-7b-zs-b20-n500 | 500 | 0.5522 | 0.6217 | 0.6874 | 0.3358 | 0.40% | 5.60% | 2719 | 25 | 20,373 / 13,876 |
 
+### Test
+
+| run | n | strict F1 | partial F1 | Chem F1 | Dis F1 | invalid | ungrounded | ms/sentence | requests | tokens in / out |
+|---|---|---|---|---|---|---|---|---|---|---|
+| qwen25-7b-fsrand-k5-s13 | 5865 | 0.6918 | 0.7818 | 0.7834 | 0.5910 | 0.02% | 0.64% | 3062 | 5865 | 3,740,002 / 181,287 |
+
 ms/sentence: batched runs show the request time divided by its sentences. Ungrounded = predicted strings not found in the sentence ("hallucination rate").
 <!-- AUTO:RESULTS:END -->
 
@@ -166,6 +184,10 @@ ms/sentence: batched runs show the request time divided by its sentences. Ungrou
 - 2026-12-13 19:53: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 760/5865 sentences, 91,111 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 1500/5865 sentences, 112,562 tokens so far
 - 2026-12-13 20:45: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 860/5865 sentences, 103,452 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 1600/5865 sentences, 120,918 tokens so far; qwen25-7b-fsrand-k5-s13: 1121/5865 sentences, 749,916 tokens so far
 - 2026-12-13 21:47: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 920/5865 sentences, 111,851 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 1720/5865 sentences, 131,116 tokens so far; qwen25-7b-fsrand-k5-s13: 2347/5865 sentences, 1,569,756 tokens so far
+- 2026-12-13 22:50: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 980/5865 sentences, 120,402 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 1820/5865 sentences, 138,563 tokens so far; qwen25-7b-fsrand-k5-s13: 3357/5865 sentences, 2,247,837 tokens so far
+- 2026-12-13 23:53: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1060/5865 sentences, 130,292 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 1940/5865 sentences, 148,085 tokens so far; qwen25-7b-fsrand-k5-s13: 4643/5865 sentences, 3,107,475 tokens so far
+- 2026-12-14 00:56: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1140/5865 sentences, 140,224 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2060/5865 sentences, 156,942 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 01:44: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1140/5865 sentences, 140,224 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2060/5865 sentences, 156,942 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
 <!-- AUTO:PROGRESS:END -->
 
 ## Common-subset test scores (auto-generated)
@@ -173,11 +195,11 @@ ms/sentence: batched runs show the request time divided by its sentences. Ungrou
 Fallback comparison for runs that could not finish the full test set; see `scripts/score_subset.py`.
 
 <!-- AUTO:SUBSET:START -->
-Scored on the first **920 of 5,865** test sentences (corpus order), identical for every run.
+Scored on the first **1,140 of 5,865** test sentences (corpus order), identical for every run.
 
 | run | strict F1 | partial F1 | Chem F1 | Dis F1 | P | R | invalid | ungrounded | ms/sentence |
 |---|---|---|---|---|---|---|---|---|---|
-| qwen-qwen38-27b-zs-b20-rnone | 0.7355 | 0.8405 | 0.7757 | 0.6920 | 0.7323 | 0.7388 | 4.35% | 0.14% | 162 |
-| openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow | 0.6820 | 0.7739 | 0.7360 | 0.6278 | 0.7807 | 0.6054 | 0.00% | 4.13% | 150 |
-| qwen25-7b-fsrand-k5-s13 | 0.6605 | 0.7698 | 0.7658 | 0.5566 | 0.6436 | 0.6782 | 0.00% | 0.60% | 2765 |
+| qwen-qwen38-27b-zs-b20-rnone | 0.7557 | 0.8490 | 0.7956 | 0.7091 | 0.7488 | 0.7627 | 3.51% | 0.33% | 161 |
+| openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow | 0.7090 | 0.7960 | 0.7635 | 0.6507 | 0.8030 | 0.6347 | 0.00% | 3.74% | 150 |
+| qwen25-7b-fsrand-k5-s13 | 0.6737 | 0.7732 | 0.7747 | 0.5682 | 0.6555 | 0.6930 | 0.00% | 0.64% | 2764 |
 <!-- AUTO:SUBSET:END -->
