@@ -191,6 +191,7 @@ class GroqBackend:
         Token usage is not reported for those calls, so they count 0 tokens.
         """
         extra = {"reasoning_effort": self.reasoning_effort} if self.reasoning_effort else {}
+        self.last_note = None
         try:
             resp = self.client.chat.completions.create(
                 model=self.model, temperature=0, max_tokens=self.max_tokens,
@@ -199,8 +200,19 @@ class GroqBackend:
         except self.groq.BadRequestError as exc:
             body = exc.body if isinstance(exc.body, dict) else {}
             err = body.get("error", body) if isinstance(body.get("error", body), dict) else {}
+            failed = str(err.get("failed_generation") or "")
             if err.get("code") == "json_validate_failed" or "json_validate_failed" in str(exc):
-                return "JSON_VALIDATE_FAILED: " + str(err.get("failed_generation") or ""), 0, 0
+                return "JSON_VALIDATE_FAILED: " + failed, 0, 0
+            if err.get("code") == "tool_use_failed":
+                recovered = recover_tool_call(failed)
+                if recovered is not None:
+                    # gpt-oss sometimes emits its answer as a call to a "tool" named after the
+                    # response schema; Groq rejects the request but returns the generation. The
+                    # answer itself is complete, so use it and flag the request. Usage is not
+                    # reported for rejected requests: estimate tokens as characters / 4.
+                    self.last_note = "recovered_tool_call"
+                    chars_in = len(system) + sum(len(m["content"]) for m in messages)
+                    return recovered, chars_in // 4, len(failed) // 4
             raise
         usage = resp.usage
         return (resp.choices[0].message.content or "",
@@ -232,6 +244,20 @@ class GeminiBackend:
         # thinking tokens are billed as output on Gemini, so count them too
         n_out = ((usage.candidates_token_count or 0) + (usage.thoughts_token_count or 0)) if usage else 0
         return resp.text or "", n_in, n_out
+
+
+def recover_tool_call(failed_generation):
+    """The answer inside a rejected tool call '{"name": ..., "arguments": {...}}', as JSON text.
+
+    Returns None unless the generation is exactly that wrapper around a JSON object.
+    """
+    try:
+        obj = json.loads(failed_generation)
+    except (ValueError, TypeError):
+        return None
+    if isinstance(obj, dict) and set(obj) == {"name", "arguments"} and isinstance(obj["arguments"], dict):
+        return json.dumps(obj["arguments"])
+    return None
 
 
 BACKENDS = {"ollama": OllamaBackend, "groq": GroqBackend, "gemini": GeminiBackend}
@@ -347,7 +373,8 @@ class LLMModel(NERModel):
             return result
 
         raw, n_in, n_out = with_retries(timed_call, self.retries)
-        self.last_request = {"raw": raw, "tokens_in": n_in, "tokens_out": n_out, "latency_ms": self._last_call_ms}
+        self.last_request = {"raw": raw, "tokens_in": n_in, "tokens_out": n_out, "latency_ms": self._last_call_ms,
+                             "note": getattr(self.backend, "last_note", None)}
         self.pacer.record(n_in + n_out)
         self.n_requests += 1
         self._last_out = n_out

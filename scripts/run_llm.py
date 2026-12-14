@@ -150,12 +150,13 @@ def run(model, sentences, cache_path, raw_path=None, log_every=25):
                     print(f"  request {j} failed permanently (HTTP {status}); recorded as invalid: {exc}")
                     msg = REQUEST_FAILED + str(exc)
                     preds = [Prediction(id=s["id"], spans=[], raw_output=msg) for s in batch]
-                    req = {"raw": msg, "tokens_in": 0, "tokens_out": 0, "latency_ms": 0.0}
+                    req = {"raw": msg, "tokens_in": 0, "tokens_out": 0, "latency_ms": 0.0, "note": "request_failed"}
                 lines = []
                 for pred in preds:
                     record = asdict(pred)
                     record.update(batch_index=j, request_tokens_in=req["tokens_in"],
-                                  request_tokens_out=req["tokens_out"], request_latency_ms=req["latency_ms"])
+                                  request_tokens_out=req["tokens_out"], request_latency_ms=req["latency_ms"],
+                                  request_note=req.get("note"))
                     lines.append(json.dumps(record) + "\n")
                     cache[pred.id] = record
                 append_lines(f, lines)
@@ -205,6 +206,9 @@ def compute_metrics(sentences, preds, records, batch_size):
         "median_latency_ms_per_sentence": round(lat[len(lat) // 2], 1) if lat else 0.0,
         "mean_request_latency_ms": round(sum(req_ms) / max(len(req_ms), 1), 1),
         "sentences_with_output_errors": errors,
+        # requests whose answer was recovered from a rejected tool call (tokens estimated)
+        "requests_recovered_tool_call": sum(1 for r in {r["batch_index"]: r for r in records}.values()
+                                            if r.get("request_note") == "recovered_tool_call"),
     })
     return metrics
 

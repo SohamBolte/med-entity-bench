@@ -397,3 +397,12 @@ def test_metrics_use_exact_request_totals_and_stored_spans(tmp_path):
     assert m["total_cost_usd"] == pytest.approx(616 / 1e6)
     assert m["strict"]["Chemical"]["recall"] == pytest.approx(1 / 6, abs=1e-4)          # 1 of 6 gold chemicals
     assert len((tmp_path / "raw.jsonl").read_text().splitlines()) == 2
+
+
+def test_recover_tool_call_unwraps_only_the_exact_wrapper():
+    from src.models.llm import recover_tool_call
+    wrapped = '{"name": "ner_result", "arguments": {"results": [{"id": 1, "entities": []}]}}'
+    assert json.loads(recover_tool_call(wrapped)) == {"results": [{"id": 1, "entities": []}]}
+    assert recover_tool_call('{"results": []}') is None
+    assert recover_tool_call('{"name": "x", "arguments": "not an object"}') is None
+    assert recover_tool_call("garbage") is None

@@ -45,4 +45,12 @@ Variants: zs (zero-shot), guide (with annotation guidelines), fsrand (k random t
 Runs resume automatically after an interruption (cache in data/llm_cache/). Each run writes
 results/predictions/{model_id}__bc5cdr__{split}.jsonl (+ .meta.json) and results/metrics/.
 cost_usd is the list-price equivalent: pass --price-in/--price-out (USD per 1M tokens) from the
-provider's pricing page; actual spend on free tiers is $0.
+provider's pricing page; actual spend on free tiers is $0. Exact token counts are always recorded.
+
+Free-tier Groq runs use --batch-size 20 --tpm 7000 (see scripts/run_llm.py --help). Multi-day test
+runs: list them in scripts/groq_test_plan.txt and start the hourly resume loop
+
+    nohup caffeinate -i bash scripts/groq_job_loop.sh > data/logs/groq_loop.out 2>&1 &
+
+Findings and an auto-generated results table: docs/LLM_FINDINGS.md
+(refresh with python scripts/summarize_llm_runs.py).

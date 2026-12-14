@@ -1,0 +1,4 @@
+# Groq TEST runs, chosen on validation (500 sentences, strict F1). One line per run:
+# <model_id>|<run_llm.py arguments>   (--split test and --model-id are added by groq_test_job.sh)
+openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow|--backend groq --model openai/gpt-oss-120b --variant fsrand --k 5 --seed 13 --reasoning-effort low --max-tokens 3072 --batch-size 20 --tpm 7000
+qwen-qwen38-27b-zs-b20-rnone|--backend groq --model qwen/qwen3.8-27b --variant zs --reasoning-effort none --max-tokens 2048 --batch-size 20 --tpm 7000
