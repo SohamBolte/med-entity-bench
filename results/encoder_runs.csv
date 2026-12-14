@@ -83,3 +83,6 @@ bertbase-n1000-s87,bertbase,1000,87,10,ncbi,test,0.526,0.474,0.4986,0.7222,,0.49
 bertbase-nfull-s13,bertbase,full,13,5,bc5cdr,validation,0.8547,0.8864,0.8702,0.9212,0.9165,0.8129,6.689,173.4,cuda,2026-12-14T08:20:22+00:00
 bertbase-nfull-s13,bertbase,full,13,5,bc5cdr,test,0.8366,0.8777,0.8566,0.911,0.9065,0.797,6.444,173.4,cuda,2026-12-14T08:21:00+00:00
 bertbase-nfull-s13,bertbase,full,13,5,ncbi,test,0.5442,0.5062,0.5246,0.7588,,0.5246,5.792,173.4,cuda,2026-12-14T08:21:05+00:00
+bertbase-nfull-s42,bertbase,full,42,5,bc5cdr,validation,0.8692,0.8822,0.8757,0.9249,0.9227,0.8174,6.798,174.0,cuda,2026-12-14T08:24:48+00:00
+bertbase-nfull-s42,bertbase,full,42,5,bc5cdr,test,0.8511,0.8746,0.8627,0.9154,0.9136,0.8019,6.564,174.0,cuda,2026-12-14T08:25:27+00:00
+bertbase-nfull-s42,bertbase,full,42,5,ncbi,test,0.5855,0.5135,0.5472,0.7703,,0.5472,5.906,174.0,cuda,2026-12-14T08:25:32+00:00

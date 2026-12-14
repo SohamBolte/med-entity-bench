@@ -1,0 +1,18 @@
+{
+  "model_id": "bertbase-nfull-s42",
+  "family": "encoder",
+  "train_size": "full",
+  "seed": 42,
+  "owner": "tanish",
+  "settings": {
+    "checkpoint": "bert-base-cased",
+    "epochs": 5,
+    "lr": 5e-05,
+    "batch_size": 16,
+    "max_length": 256,
+    "fp16": true,
+    "train_time_s": 174.0,
+    "device": "cuda"
+  },
+  "created": "2026-12-14T08:24:11+00:00"
+}
