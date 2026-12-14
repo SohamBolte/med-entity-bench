@@ -1,0 +1,32 @@
+{
+  "model_id": "qwen25-7b-zs-b20-n500",
+  "family": "llm",
+  "train_size": 0,
+  "seed": null,
+  "owner": "soham",
+  "settings": {
+    "backend": "ollama",
+    "model": "qwen2.5:7b",
+    "variant": "zs",
+    "n_sentences": 500,
+    "limit": 500,
+    "sample_seed": 0,
+    "price_in_per_mtok": null,
+    "price_out_per_mtok": null,
+    "cost_note": "cost_usd is the list-price equivalent; runs used free tiers or local hardware",
+    "n_requests": 25,
+    "tokens_in": 20373,
+    "tokens_out": 13876,
+    "batch_size": 20,
+    "reasoning_effort": null,
+    "max_tokens": 3072,
+    "json_mode": "schema",
+    "tpm_pacing": null,
+    "prompt_sha1": "142925d09081",
+    "latency_note": "latency_ms is the request time divided by batch_size",
+    "raw_output_note": "batched runs: raw_output is this sentence's slice of the reply, re-serialised; full replies are in results/raw/",
+    "span_note": "spans nested inside another predicted span are dropped (see drop_nested)",
+    "system_prompt": "You are a biomedical named entity recognition system.\nThe user gives you several numbered sentences, one per line. Treat each sentence independently and\nfind every mention of a Chemical or a Disease in it.\n\nEntity types:\n- Chemical: chemicals and drugs, e.g. \"naloxone\", \"cisplatin\", \"nicotine\".\n- Disease: diseases, disorders, symptoms and adverse effects, e.g. \"hypertension\", \"seizures\", \"liver damage\".\n\nRules:\n- Copy each entity's text exactly as it appears in its sentence. Do not paraphrase, expand or correct it.\n- Within one sentence, list a mention once even if it occurs several times.\n- Use only the types \"Chemical\" and \"Disease\".\n- Return one result for EVERY sentence number, in order, including sentences with no entities (empty list).\n\nReply with JSON only, no explanation, in exactly this format:\n{\"results\": [{\"id\": <sentence number>, \"entities\": [{\"text\": \"<exact text>\", \"type\": \"Chemical\" or \"Disease\"}]}]}"
+  },
+  "created": "2026-12-14T00:53:19+00:00"
+}
