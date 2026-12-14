@@ -144,22 +144,24 @@ class OllamaBackend:
 
     name, needs_api_key = "ollama", False
 
-    def __init__(self, model, host=None, max_tokens=1024, timeout=300, **_):
+    def __init__(self, model, host=None, max_tokens=1024, timeout=300, keep_alive=-1, **_):
         import ollama
         self.model, self.max_tokens = model, max_tokens
+        # -1 keeps the model loaded for a whole run; the app passes a few minutes instead
+        self.keep_alive = keep_alive
         # the library's default is no timeout at all, so a stalled server would hang the run forever
         self.client = ollama.Client(host=host or os.environ.get("OLLAMA_HOST"), timeout=timeout)
 
     def warm_up(self):
         """Load the model into memory before timing starts, so load time is not counted as latency."""
         self.client.chat(model=self.model, messages=[{"role": "user", "content": "hi"}],
-                         options={"num_predict": 1}, keep_alive=-1)
+                         options={"num_predict": 1}, keep_alive=self.keep_alive)
 
     def generate(self, system, messages, schema=RESPONSE_SCHEMA):
         """One chat call with temperature 0 and the reply constrained to the JSON schema."""
         resp = self.client.chat(model=self.model,
                                 messages=[{"role": "system", "content": system}] + messages,
-                                format=schema, keep_alive=-1,   # keep the model loaded for the whole run
+                                format=schema, keep_alive=self.keep_alive,
                                 options={"temperature": 0, "num_predict": self.max_tokens})
         return resp.message.content, resp.prompt_eval_count or 0, resp.eval_count or 0
 

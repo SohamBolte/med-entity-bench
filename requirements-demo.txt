@@ -1,0 +1,8 @@
+# Demo app (python -m app). Results/Compare/Cascade/Advisor need only these.
+gradio>=6.0,<7
+matplotlib>=3.8
+pandas>=2.0
+python-dotenv>=1.0
+huggingface_hub>=0.24   # only to download BC5CDR if data/ is missing
+ollama>=0.4             # Live tab: local LLMs (needs the Ollama app)
+groq>=0.11              # Live tab: hosted LLMs (needs GROQ_API_KEY, optional)
