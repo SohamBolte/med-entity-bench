@@ -14,9 +14,16 @@ chemicals and diseases in biomedical text (BC5CDR), measuring accuracy, cost and
     src/schema.py        prediction file format: THE contract        (shared)
     src/models/base.py   model interface + stub model                (shared)
     scripts/             training and inference entry points
-    app/                 Gradio app (Compare / Cascade / Advisor)
+    app/                 Gradio demo (Results / Compare / Live / Cascade / Advisor), see DEMO.md
     results/predictions/ every model's outputs in the contract format
     tests/               unit tests (pytest -q)
+
+## Demo
+
+    bash setup_demo.sh && .venv/bin/python -m app
+
+Full instructions (Windows, local LLMs, bundled models): [DEMO.md](DEMO.md).
+Build the submission zip with `python scripts/make_submission_zip.py`.
 
 ## Setup
 
