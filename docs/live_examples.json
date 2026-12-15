@@ -1,0 +1,157 @@
+[
+ {
+  "text": "Naloxone reversed the hypotension and bradycardia caused by clonidine in patients with acute renal failure.",
+  "tokens": [
+   "Naloxone",
+   "reversed",
+   "the",
+   "hypotension",
+   "and",
+   "bradycardia",
+   "caused",
+   "by",
+   "clonidine",
+   "in",
+   "patients",
+   "with",
+   "acute",
+   "renal",
+   "failure",
+   "."
+  ],
+  "runs": [
+   {
+    "label": "gemma3:12b (local, zs)",
+    "spans": "C0-1 D3-4 D5-6 C8-9 D12-15",
+    "ms": 10370,
+    "note": ""
+   },
+   {
+    "label": "llama3.1:8b (local, zs)",
+    "spans": "C0-1 D3-4 D5-6 C8-9 D13-15",
+    "ms": 7404,
+    "note": ""
+   },
+   {
+    "label": "qwen2.5:7b (local, fsrand)",
+    "spans": "C0-1 D3-4 D5-6 C8-9 D12-15",
+    "ms": 8722,
+    "note": ""
+   }
+  ]
+ },
+ {
+  "text": "Late-onset scleroderma renal crisis induced by tacrolimus and prednisolone: a case report.",
+  "tokens": [
+   "Late",
+   "-",
+   "onset",
+   "scleroderma",
+   "renal",
+   "crisis",
+   "induced",
+   "by",
+   "tacrolimus",
+   "and",
+   "prednisolone",
+   ":",
+   "a",
+   "case",
+   "report",
+   "."
+  ],
+  "runs": [
+   {
+    "label": "gemma3:12b (local, zs)",
+    "spans": "D3-4 C8-9 C10-11",
+    "ms": 15827,
+    "note": ""
+   },
+   {
+    "label": "llama3.1:8b (local, zs)",
+    "spans": "D3-4 C8-9 C10-11",
+    "ms": 10463,
+    "note": ""
+   },
+   {
+    "label": "qwen2.5:7b (local, fsrand)",
+    "spans": "D3-6 C8-9 C10-11",
+    "ms": 12494,
+    "note": ""
+   }
+  ]
+ },
+ {
+  "text": "Cisplatin-induced nephrotoxicity was reduced by magnesium supplementation.",
+  "tokens": [
+   "Cisplatin",
+   "-",
+   "induced",
+   "nephrotoxicity",
+   "was",
+   "reduced",
+   "by",
+   "magnesium",
+   "supplementation",
+   "."
+  ],
+  "runs": [
+   {
+    "label": "gemma3:12b (local, zs)",
+    "spans": "C0-1 D3-4",
+    "ms": 13692,
+    "note": ""
+   },
+   {
+    "label": "llama3.1:8b (local, zs)",
+    "spans": "C0-1 D3-4 C7-8",
+    "ms": 10130,
+    "note": ""
+   },
+   {
+    "label": "qwen2.5:7b (local, fsrand)",
+    "spans": "C0-1 D3-4",
+    "ms": 11723,
+    "note": ""
+   }
+  ]
+ },
+ {
+  "text": "Long-term lithium therapy can cause hypothyroidism and nephrogenic diabetes insipidus.",
+  "tokens": [
+   "Long",
+   "-",
+   "term",
+   "lithium",
+   "therapy",
+   "can",
+   "cause",
+   "hypothyroidism",
+   "and",
+   "nephrogenic",
+   "diabetes",
+   "insipidus",
+   "."
+  ],
+  "runs": [
+   {
+    "label": "gemma3:12b (local, zs)",
+    "spans": "C3-4 D7-8 D9-12",
+    "ms": 15661,
+    "note": ""
+   },
+   {
+    "label": "llama3.1:8b (local, zs)",
+    "spans": "C3-4 D7-8 D10-12",
+    "ms": 9903,
+    "note": ""
+   },
+   {
+    "label": "qwen2.5:7b (local, fsrand)",
+    "spans": "C3-4 D7-8 D9-12",
+    "ms": 12002,
+    "note": ""
+   }
+  ]
+ }
+]
