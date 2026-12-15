@@ -46,6 +46,7 @@ FORCE_LIGHT = """() => {
 
 
 def style_axes(ax):
+    """Give a matplotlib axis the demo's light, low-ink look (grid behind, no top/right spines)."""
     ax.spines[["top", "right"]].set_visible(False)
     ax.spines[["left", "bottom"]].set_color(GRID)
     ax.tick_params(colors=INK2, labelsize=9)
@@ -56,6 +57,7 @@ def style_axes(ax):
 # ---------------------------------------------------------------- Results tab
 
 def results_table(scope):
+    """Results tab: (table, coverage note, accuracy-vs-speed scatter, learning curve) for the chosen scope."""
     ids = R.headline_ids()
     if scope == "Each run's own coverage":
         rows = []
@@ -92,6 +94,7 @@ def short_label(r):
 
 
 def scatter_plot(rows):
+    """Strict F1 against time per sentence (log scale), one point per model, coloured by model family."""
     fig, ax = plt.subplots(figsize=(6.4, 4.4), dpi=110)
     groups = [  # (legend label, colour, marker, which rows)
         ("PubMedBERT, fine-tuned", FAMILY_COLOR["encoder"], "o",
@@ -160,6 +163,7 @@ def curve_plot(rows):
 
 
 def takeaway():
+    """One-paragraph Markdown summary of the headline result (best LLM vs fine-tuned PubMedBERT)."""
     rows = R.summary_rows(R.headline_ids())
     llms = [r for r in rows if r["family"].startswith("llm")]
     curve = R.learning_curve()
@@ -179,10 +183,12 @@ def takeaway():
 # ---------------------------------------------------------------- Compare tab
 
 def compare_choices():
+    """Models offered in the Compare tab: (label, model_id) for every headline run."""
     return [(R.display_name(m), m) for m in R.headline_ids()]
 
 
 def compare(idx, model_ids):
+    """Compare tab: one test sentence with gold entities and each chosen model's prediction highlighted."""
     sents = R.sentences()
     idx = int(max(0, min(idx, len(sents) - 1)))
     s = sents[idx]
@@ -222,6 +228,7 @@ def random_disagreement(model_ids):
 # ---------------------------------------------------------------- Live tab
 
 def live_status():
+    """Markdown saying which models can run live right now and how to enable the others."""
     avail = live.available_models()
     lines = []
     if not live.ollama_models():
@@ -237,6 +244,7 @@ def live_status():
 
 
 def run_live_text(text, keys):
+    """Live tab: run the chosen models on the typed text; returns highlighted HTML and a timing table."""
     text = (text or "").strip()
     if not text:
         return "Type some text first.", None
@@ -260,6 +268,7 @@ def run_live_text(text, keys):
 
 
 def refresh_live():
+    """Re-detect Ollama / Groq / encoder availability and update the Live tab's model list."""
     choices = live.available_models()
     return gr.update(choices=choices, value=[k for _, k in choices[:2]]), live_status()
 
@@ -267,6 +276,7 @@ def refresh_live():
 # ---------------------------------------------------------------- Cascade tab
 
 def cascade_options():
+    """Encoder and LLM runs that can be combined in the Cascade tab (both must cover the same sentences)."""
     enc = [(R.display_name(m), m) for m in R.run_ids()
            if R.load_run(m)[1].family == "encoder"
            and next(iter(R.load_run(m)[0].values())).sentence_confidence is not None]
@@ -275,6 +285,7 @@ def cascade_options():
 
 
 def cascade_view(enc_id, llm_id, threshold):
+    """Cascade tab: F1, share sent to the LLM and latency across thresholds, plus the point at the chosen threshold."""
     if not enc_id or not llm_id:
         return "Pick an encoder run and an LLM run.", None
     enc, llm = R.load_run(enc_id)[0], R.load_run(llm_id)[0]
@@ -312,6 +323,7 @@ def cascade_view(enc_id, llm_id, threshold):
 # ---------------------------------------------------------------- Advisor tab
 
 def advise(n_labelled, per_month, max_ms, budget, needs_offline):
+    """Advisor tab: recommend prompting, fine-tuning or a cascade from the user's data, volume, latency and budget."""
     rows = R.summary_rows(R.headline_ids())
     curve = R.learning_curve()
     n_full = R.train_sentences() or 5000
@@ -361,6 +373,7 @@ def advise(n_labelled, per_month, max_ms, budget, needs_offline):
 # ---------------------------------------------------------------- layout
 
 def build():
+    """Assemble the Gradio Blocks app with its five tabs."""
     sents = R.sentences()
     with gr.Blocks(title="Prompt or Train? Biomedical NER") as demo:
         gr.Markdown("# Prompt or Train?\nPrompted LLMs vs fine-tuned encoders for biomedical named-entity "
@@ -441,6 +454,7 @@ def build():
 
 
 def main():
+    """Launch the demo on 127.0.0.1 (port from $PORT, default 7860) and open the browser."""
     port = int(os.environ.get("PORT", 7860))
     build().launch(server_name="127.0.0.1", server_port=port, inbrowser=True, js=FORCE_LIGHT)
 

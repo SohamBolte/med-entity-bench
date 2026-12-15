@@ -114,10 +114,12 @@ class TokenPacer:
     """
 
     def __init__(self, tpm=None, window=60.0, clock=time.monotonic, sleep=time.sleep):
+        """tpm: token budget per window (None = no limit); clock/sleep are injectable for tests."""
         self.tpm, self.window, self.clock, self.sleep = tpm, window, clock, sleep
         self.events = deque()   # (time, tokens)
 
     def _used(self, now):
+        """Tokens used inside the sliding rate-limit window ending at `now` (older events are dropped)."""
         while self.events and now - self.events[0][0] >= self.window:
             self.events.popleft()
         return sum(n for _, n in self.events)
@@ -145,6 +147,7 @@ class OllamaBackend:
     name, needs_api_key = "ollama", False
 
     def __init__(self, model, host=None, max_tokens=1024, timeout=300, keep_alive=-1, **_):
+        """Connect to the local Ollama server; keep_alive=-1 keeps the model loaded between calls."""
         import ollama
         self.model, self.max_tokens = model, max_tokens
         # -1 keeps the model loaded for a whole run; the app passes a few minutes instead
@@ -172,6 +175,7 @@ class GroqBackend:
     name, needs_api_key = "groq", True
 
     def __init__(self, model, max_tokens=4096, reasoning_effort=None, json_mode="schema", timeout=180, **_):
+        """Create the Groq client (key from GROQ_API_KEY); json_mode picks strict schema or plain JSON."""
         import groq
         self.groq, self.model, self.max_tokens = groq, model, max_tokens
         self.reasoning_effort, self.json_mode = reasoning_effort, json_mode
@@ -227,6 +231,7 @@ class GeminiBackend:
     name, needs_api_key = "gemini", True
 
     def __init__(self, model, max_tokens=4096, **_):
+        """Create the Gemini client (key from GEMINI_API_KEY)."""
         from google import genai
         from google.genai import types
         self.model, self.types = model, types
@@ -345,6 +350,7 @@ class LLMModel(NERModel):
 
     def __init__(self, backend, model_id, variant="zs", selector=None, price_in=None, price_out=None,
                  retries=6, batch_size=1, pacer=None):
+        """Wrap a backend as an NERModel: prompt variant, few-shot selector, prices, retries, batching."""
         if batch_size < 1:
             raise ValueError("batch_size must be >= 1")
         self.backend, self.model_id, self.variant = backend, model_id, variant
@@ -369,6 +375,7 @@ class LLMModel(NERModel):
         self.pacer.wait(chars // 3 + self._last_out)   # rough token estimate, errs on the high side
 
         def timed_call():
+            """Send the request to the backend and record how long it took in self._last_call_ms."""
             start = time.perf_counter()
             result = self.backend.generate(system, messages, schema)
             self._last_call_ms = (time.perf_counter() - start) * 1000

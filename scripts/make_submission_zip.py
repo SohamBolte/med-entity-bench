@@ -1,12 +1,13 @@
-"""Build the submission zip: the committed project + the BC5CDR data, optionally with the
-fine-tuned checkpoints and the local LLM weights, so the demo runs with no downloads.
+"""Build the course submission zip, Team115.FinalProject.zip: the committed project, the final report
+PDF at the top level, the presentation slot, and the datasets, optionally with the fine-tuned
+checkpoints and the local LLM weights so the demo runs with no downloads.
 
-    python scripts/make_submission_zip.py                       # code + results + data (~25 MB)
+    python scripts/make_submission_zip.py                       # code + results + data + report (~15 MB)
     python scripts/make_submission_zip.py --with-checkpoints    # + checkpoints/ (encoder weights)
     python scripts/make_submission_zip.py --with-ollama-models  # + local LLM weights (~18 GB)
 
-Only files tracked by git go in (so .env, API keys, caches and logs never do), plus data/bc5cdr/.
-Output: dist/biomed-ner-prompt-or-train.zip
+Only files tracked by git go in (so .env, API keys, caches and logs never do), plus data/ (BC5CDR,
+NCBI-disease, learning-curve subsets). Output: dist/Team115.FinalProject.zip
 """
 import argparse
 import json
@@ -16,13 +17,15 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NAME = "biomed-ner-prompt-or-train"
+NAME = "Team115.FinalProject"                    # course naming rule: teamNo.FinalProject.zip
+REPORT = ROOT / "report" / "Team115_FinalReport.pdf"
 OLLAMA_DIR = Path.home() / ".ollama" / "models"
 # model files are already compressed; storing them avoids hours of pointless deflating
 STORE_SUFFIXES = (".safetensors", ".bin", ".pt")
 
 
 def tracked_files():
+    """Files tracked by git (so ignored files such as .env never get zipped)."""
     out = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, check=True).stdout
     return [ROOT / p for p in out.decode().split("\0") if p]
 
@@ -52,6 +55,7 @@ def ollama_files(model):
 
 
 def main(argv=None):
+    """Parse options and write the submission zip."""
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--with-checkpoints", action="store_true", help="include checkpoints/ (encoder weights)")
     ap.add_argument("--with-ollama-models", action="store_true", help="include the local LLM weights")
@@ -63,7 +67,11 @@ def main(argv=None):
     data = sorted((ROOT / "data" / "bc5cdr").glob("*.jsonl"))
     if not data:
         raise SystemExit("data/bc5cdr/*.jsonl missing: run `python -m src.data` first")
+    data += sorted((ROOT / "data" / "ncbi").glob("*.jsonl")) + sorted((ROOT / "data" / "subsets").glob("*.jsonl"))
     files += [(p, p.relative_to(ROOT)) for p in data]
+    if not REPORT.exists():
+        raise SystemExit("report/Team115_FinalReport.pdf missing: run `python report/build_report.py` first")
+    files.append((REPORT, Path(REPORT.name)))       # the report also sits at the top of the zip
     if args.with_checkpoints:
         ck = [p for p in (ROOT / "checkpoints").rglob("*") if p.is_file()] if (ROOT / "checkpoints").exists() else []
         if not ck:

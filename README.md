@@ -17,13 +17,21 @@ chemicals and diseases in biomedical text (BC5CDR), measuring accuracy, cost and
     app/                 Gradio demo (Results / Compare / Live / Cascade / Advisor), see DEMO.md
     results/predictions/ every model's outputs in the contract format
     tests/               unit tests (pytest -q)
+    demo.py              stand-alone entry point (browser demo, --summary, --text)
+    report/              final report PDF, figures and the scripts that build them
+    presentation/        slides (placeholder until the final deck is added)
 
 ## Demo
 
-    bash setup_demo.sh && .venv/bin/python -m app
+    bash setup_demo.sh                     # creates .venv and installs the demo requirements
+    .venv/bin/python demo.py               # interactive demo in the browser
+    .venv/bin/python demo.py --summary     # results table in the terminal
+    .venv/bin/python demo.py --text "Naloxone reversed the clonidine-induced hypotension."
 
 Full instructions (Windows, local LLMs, bundled models): [DEMO.md](DEMO.md).
-Build the submission zip with `python scripts/make_submission_zip.py`.
+Final report: [report/Team115_FinalReport.pdf](report/Team115_FinalReport.pdf) (rebuild with
+`python report/make_assets.py && python report/build_report.py`). Build the course submission
+`Team115.FinalProject.zip` with `python scripts/make_submission_zip.py`.
 
 ## Setup
 

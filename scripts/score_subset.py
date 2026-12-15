@@ -139,6 +139,7 @@ def update_doc(body, doc=DOC):
 
 
 def main(argv=None):
+    """Score all test runs on their common prefix, write the JSON and optionally update the findings doc."""
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--n", type=int, help="score the first N test sentences (default: largest common prefix)")
     ap.add_argument("--exclude", nargs="*", default=[], help="model ids to leave out")
