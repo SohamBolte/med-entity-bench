@@ -37,7 +37,7 @@ py -3 -m venv .venv
 ## 2. Start the demo
 
 ```bash
-.venv/bin/python -m app            # Windows: .venv\Scripts\python -m app
+.venv/bin/python demo.py           # Windows: .venv\Scripts\python demo.py
 ```
 
 Your browser opens the app. Stop it with Ctrl+C in the terminal.
@@ -101,6 +101,6 @@ If a `checkpoints/` folder with a saved PubMedBERT model is present:
 | Problem | Fix |
 |---|---|
 | `python3: command not found` / version too old | Install Python 3.10+ from https://www.python.org/downloads/ |
-| Port 7860 in use | `PORT=7870 .venv/bin/python -m app` |
+| Port 7860 in use | `PORT=7870 .venv/bin/python demo.py` |
 | Live tab: "Ollama is not running" | Open the Ollama app (or `ollama serve`), then **Refresh available models** |
 | Live tab: a model is slow the first time | It is loading into memory; later calls are fast |

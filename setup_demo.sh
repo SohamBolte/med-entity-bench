@@ -2,7 +2,7 @@
 # One-time setup for the demo (macOS / Linux). Usage:
 #   bash setup_demo.sh             # app + saved results (no models needed)
 #   bash setup_demo.sh --encoder   # also install torch/transformers to run checkpoints/ live
-# Then start it with:  .venv/bin/python -m app
+# Then start it with:  .venv/bin/python demo.py
 set -e
 cd "$(dirname "$0")"
 
@@ -40,4 +40,4 @@ else
   [ -d ollama_models ] && echo "  This folder includes the models: see DEMO.md, 'Using the bundled models'."
 fi
 echo
-echo "Setup done. Start the demo with:  .venv/bin/python -m app"
+echo "Setup done. Start the demo with:  .venv/bin/python demo.py"
