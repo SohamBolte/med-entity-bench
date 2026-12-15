@@ -1,0 +1,55 @@
+{
+  "strict": {
+    "Chemical": {
+      "precision": 0.7952,
+      "recall": 0.8225,
+      "f1": 0.8086
+    },
+    "Disease": {
+      "precision": 0.6519,
+      "recall": 0.7303,
+      "f1": 0.6889
+    },
+    "micro": {
+      "precision": 0.7277,
+      "recall": 0.7809,
+      "f1": 0.7534
+    }
+  },
+  "partial": {
+    "Chemical": {
+      "precision": 0.8266,
+      "recall": 0.855,
+      "f1": 0.8405
+    },
+    "Disease": {
+      "precision": 0.7516,
+      "recall": 0.842,
+      "f1": 0.7942
+    },
+    "micro": {
+      "precision": 0.7913,
+      "recall": 0.8491,
+      "f1": 0.8192
+    }
+  },
+  "invalid_output_rate": 0.0,
+  "hallucination_rate": 0.0046,
+  "wrong_type_rate": 0.0,
+  "n_sentences": 5865,
+  "n_requests": 5865,
+  "batch_size": 1,
+  "tokens_in": 1357767,
+  "tokens_out": 174654,
+  "total_cost_usd": 0.0,
+  "mean_latency_ms": 7957.1,
+  "median_latency_ms_per_sentence": 7253.2,
+  "mean_request_latency_ms": 7957.1,
+  "sentences_with_output_errors": {
+    "BATCH_INVALID": 0,
+    "BATCH_MISSING": 0,
+    "JSON_VALIDATE_FAILED": 0,
+    "REQUEST_FAILED": 0
+  },
+  "requests_recovered_tool_call": 0
+}

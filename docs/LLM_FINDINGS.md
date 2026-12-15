@@ -148,6 +148,24 @@ show plain JSON replies) triggered it 0 times.
 - Cost and speed: $0 (local hardware); mean 3.06 s per sentence (median 2.50 s);
   3.74M input + 0.18M output tokens. Input dominates because every request repeats the 5 examples.
 
+### Local Llama 3.1 8B and Gemma 3 12B finished the full test set (2026-12-14, 23:11)
+- Each model ran 500 validation sentences zero-shot and 5-shot (random examples, seed 13), and the
+  better one went to test (`scripts/local_chain.sh`). Both picked **zero-shot**: Llama 0.776 vs 0.752,
+  Gemma 0.777 vs 0.739. Unlike Qwen 2.5 7B, the examples did not help these two models.
+- **Llama 3.1 8B** (`llama31-8b-zs`, 02:49 to 07:47, ~5 h): strict F1 **0.756** (P 0.747, R 0.766),
+  partial 0.816. Chemical 0.816, Disease 0.681. 0.17% invalid replies, 1.97% ungrounded strings.
+  Mean 3.05 s per sentence (median 2.80 s); 1.33M input + 0.19M output tokens.
+- **Gemma 3 12B** (`gemma3-12b-zs`, 10:13 to 23:11, ~13 h while the laptop was also in use): strict
+  F1 **0.753** (P 0.728, R 0.781), partial 0.819. Chemical 0.809, Disease 0.689. No invalid replies
+  and the fewest ungrounded strings of any model (0.46%). Mean 7.96 s per sentence (median 7.25 s).
+- Validation again predicted test well (within 2.5 points for both).
+- What we learned: among free local models, Llama 3.1 8B gives Gemma's accuracy at well under half
+  the latency. Gemma is the most precise about grounding (it almost never invents a string) and has
+  the best Disease recall of the local models. On the common 2,640-sentence subset, the 8B local model
+  is 3 points behind Qwen3.8-27B on Groq and 3 points ahead of gpt-oss-120b. All LLMs remain well
+  below PubMedBERT fine-tuned on the full training set (~0.90) and sit near PubMedBERT trained on
+  ~100 labelled sentences.
+
 <!-- Add a dated "###" section after each run: what was run, the numbers, and what we learned. -->
 
 ## Results (auto-generated)
@@ -159,7 +177,11 @@ show plain JSON replies) triggered it 0 times.
 |---|---|---|---|---|---|---|---|---|---|---|
 | qwen-qwen38-27b-zs-b20-rnone-n500 | 500 | 0.7860 | 0.8779 | 0.8309 | 0.7273 | 0.00% | 0.00% | 162 | 25 | 21,072 / 19,342 |
 | qwen-qwen38-27b-fsrand-k5-s13-b20-rnone-n500 | 500 | 0.7774 | 0.8740 | 0.8476 | 0.6909 | 0.00% | 0.00% | 195 | 25 | 31,647 / 19,648 |
+| gemma3-12b-zs-n500 | 500 | 0.7765 | 0.8325 | 0.8261 | 0.7109 | 0.00% | 0.43% | 7064 | 500 | 115,622 / 15,562 |
+| llama31-8b-zs-n500 | 500 | 0.7756 | 0.8317 | 0.8335 | 0.6962 | 0.20% | 2.11% | 3116 | 500 | 113,375 / 17,650 |
+| llama31-8b-fsrand-k5-s13-n500 | 500 | 0.7519 | 0.8220 | 0.8243 | 0.6573 | 0.00% | 1.94% | 3776 | 500 | 317,375 / 16,432 |
 | openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow-n500 | 500 | 0.7463 | 0.8293 | 0.7939 | 0.6860 | 0.00% | 2.92% | 166 | 25 | 33,852 / 30,352 |
+| gemma3-12b-fsrand-k5-s13-n500 | 500 | 0.7389 | 0.8125 | 0.8069 | 0.6587 | 0.00% | 0.79% | 10347 | 500 | 307,622 / 15,126 |
 | openai-gpt-oss-120b-zs-b20-rlow-n500 | 500 | 0.7335 | 0.8251 | 0.7670 | 0.6891 | 0.00% | 0.76% | 193 | 25 | 23,721 / 34,421 |
 | qwen25-7b-fsrand-k5-s13-n500 | 500 | 0.6971 | 0.7748 | 0.7925 | 0.5864 | 0.00% | 0.48% | 3539 | 500 | 318,666 / 16,048 |
 | qwen25-7b-guide-n500 | 500 | 0.6958 | 0.7689 | 0.7899 | 0.5637 | 0.00% | 0.79% | 3057 | 500 | 240,166 / 14,642 |
@@ -170,6 +192,8 @@ show plain JSON replies) triggered it 0 times.
 
 | run | n | strict F1 | partial F1 | Chem F1 | Dis F1 | invalid | ungrounded | ms/sentence | requests | tokens in / out |
 |---|---|---|---|---|---|---|---|---|---|---|
+| llama31-8b-zs | 5865 | 0.7562 | 0.8163 | 0.8155 | 0.6808 | 0.17% | 1.97% | 3048 | 5865 | 1,330,729 / 194,133 |
+| gemma3-12b-zs | 5865 | 0.7534 | 0.8192 | 0.8086 | 0.6889 | 0.00% | 0.46% | 7957 | 5865 | 1,357,767 / 174,654 |
 | qwen25-7b-fsrand-k5-s13 | 5865 | 0.6918 | 0.7818 | 0.7834 | 0.5910 | 0.02% | 0.64% | 3062 | 5865 | 3,740,002 / 181,287 |
 
 ms/sentence: batched runs show the request time divided by its sentences. Ungrounded = predicted strings not found in the sentence ("hallucination rate").
@@ -188,6 +212,29 @@ ms/sentence: batched runs show the request time divided by its sentences. Ungrou
 - 2026-12-13 23:53: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1060/5865 sentences, 130,292 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 1940/5865 sentences, 148,085 tokens so far; qwen25-7b-fsrand-k5-s13: 4643/5865 sentences, 3,107,475 tokens so far
 - 2026-12-14 00:56: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1140/5865 sentences, 140,224 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2060/5865 sentences, 156,942 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
 - 2026-12-14 01:44: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1140/5865 sentences, 140,224 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2060/5865 sentences, 156,942 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 01:59: openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1200/5865 sentences, 147,177 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2180/5865 sentences, 166,408 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 03:02: llama31-8b-zs: 273/5865 sentences, 69,369 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1280/5865 sentences, 157,642 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2280/5865 sentences, 174,739 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 04:05: llama31-8b-zs: 1544/5865 sentences, 399,870 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1360/5865 sentences, 167,603 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2360/5865 sentences, 182,159 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 05:07: llama31-8b-zs: 2559/5865 sentences, 665,218 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1420/5865 sentences, 174,075 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2460/5865 sentences, 191,241 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 06:09: llama31-8b-zs: 3749/5865 sentences, 977,989 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1520/5865 sentences, 184,813 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2580/5865 sentences, 200,662 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 07:11: llama31-8b-zs: 5111/5865 sentences, 1,329,288 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1580/5865 sentences, 192,189 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2700/5865 sentences, 209,687 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 07:47: llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1580/5865 sentences, 192,189 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2700/5865 sentences, 209,687 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 08:13: llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1660/5865 sentences, 203,255 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2820/5865 sentences, 218,696 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 09:15: llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1740/5865 sentences, 212,220 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 2900/5865 sentences, 226,307 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 10:18: gemma3-12b-zs: 55/5865 sentences, 13,846 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1820/5865 sentences, 221,598 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 3000/5865 sentences, 234,609 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 11:20: gemma3-12b-zs: 603/5865 sentences, 155,480 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1880/5865 sentences, 229,315 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 3120/5865 sentences, 243,944 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 12:22: gemma3-12b-zs: 1099/5865 sentences, 287,596 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 1960/5865 sentences, 238,869 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 3220/5865 sentences, 251,951 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 13:24: gemma3-12b-zs: 1603/5865 sentences, 418,568 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2040/5865 sentences, 246,483 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 3320/5865 sentences, 260,482 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 14:26: gemma3-12b-zs: 2054/5865 sentences, 536,012 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2100/5865 sentences, 256,295 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 3420/5865 sentences, 269,572 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 15:28: gemma3-12b-zs: 2432/5865 sentences, 636,986 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2180/5865 sentences, 266,529 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 3540/5865 sentences, 276,699 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 16:30: gemma3-12b-zs: 2859/5865 sentences, 748,005 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2240/5865 sentences, 274,333 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 3640/5865 sentences, 286,060 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 17:32: gemma3-12b-zs: 3344/5865 sentences, 876,771 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2300/5865 sentences, 283,345 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 3740/5865 sentences, 293,903 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 18:35: gemma3-12b-zs: 3745/5865 sentences, 984,272 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2360/5865 sentences, 292,303 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 3860/5865 sentences, 303,167 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 19:37: gemma3-12b-zs: 4235/5865 sentences, 1,111,010 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2420/5865 sentences, 300,765 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 3960/5865 sentences, 310,392 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 20:40: gemma3-12b-zs: 4691/5865 sentences, 1,229,765 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2480/5865 sentences, 308,324 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 4080/5865 sentences, 320,516 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 21:42: gemma3-12b-zs: 5201/5865 sentences, 1,360,801 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2560/5865 sentences, 318,360 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 4200/5865 sentences, 328,766 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 22:45: gemma3-12b-zs: 5674/5865 sentences, 1,482,757 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2640/5865 sentences, 327,931 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 4320/5865 sentences, 337,961 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
+- 2026-12-14 23:11: gemma3-12b-zs: 5865/5865 sentences, 1,532,421 tokens so far; llama31-8b-zs: 5865/5865 sentences, 1,524,862 tokens so far; openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow: 2640/5865 sentences, 327,931 tokens so far; qwen-qwen38-27b-zs-b20-rnone: 4320/5865 sentences, 337,961 tokens so far; qwen25-7b-fsrand-k5-s13: 5865/5865 sentences, 3,921,289 tokens so far
 <!-- AUTO:PROGRESS:END -->
 
 ## Common-subset test scores (auto-generated)
@@ -195,11 +242,13 @@ ms/sentence: batched runs show the request time divided by its sentences. Ungrou
 Fallback comparison for runs that could not finish the full test set; see `scripts/score_subset.py`.
 
 <!-- AUTO:SUBSET:START -->
-Scored on the first **1,140 of 5,865** test sentences (corpus order), identical for every run.
+Scored on the first **2,640 of 5,865** test sentences (corpus order), identical for every run.
 
 | run | strict F1 | partial F1 | Chem F1 | Dis F1 | P | R | invalid | ungrounded | ms/sentence |
 |---|---|---|---|---|---|---|---|---|---|
-| qwen-qwen38-27b-zs-b20-rnone | 0.7557 | 0.8490 | 0.7956 | 0.7091 | 0.7488 | 0.7627 | 3.51% | 0.33% | 161 |
-| openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow | 0.7090 | 0.7960 | 0.7635 | 0.6507 | 0.8030 | 0.6347 | 0.00% | 3.74% | 150 |
-| qwen25-7b-fsrand-k5-s13 | 0.6737 | 0.7732 | 0.7747 | 0.5682 | 0.6555 | 0.6930 | 0.00% | 0.64% | 2764 |
+| qwen-qwen38-27b-zs-b20-rnone | 0.7949 | 0.8756 | 0.8427 | 0.7360 | 0.7966 | 0.7932 | 2.27% | 0.37% | 165 |
+| llama31-8b-zs | 0.7644 | 0.8292 | 0.8242 | 0.6880 | 0.7544 | 0.7747 | 0.08% | 2.35% | 3244 |
+| gemma3-12b-zs | 0.7613 | 0.8263 | 0.8184 | 0.6945 | 0.7323 | 0.7927 | 0.00% | 0.52% | 7911 |
+| openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow | 0.7312 | 0.8128 | 0.7727 | 0.6842 | 0.8191 | 0.6603 | 0.00% | 3.80% | 147 |
+| qwen25-7b-fsrand-k5-s13 | 0.7000 | 0.7934 | 0.7958 | 0.5945 | 0.7010 | 0.6990 | 0.00% | 0.69% | 3064 |
 <!-- AUTO:SUBSET:END -->

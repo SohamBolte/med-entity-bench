@@ -32,7 +32,7 @@ try:
 except ImportError:
     pass
 
-from app.render import (FAMILY_COLOR, GRID, INK, INK2, LEGEND, card, fmt_ms,  # noqa: E402
+from app.render import (BERTBASE_COLOR, FAMILY_COLOR, GRID, INK, INK2, LEGEND, card, fmt_ms,  # noqa: E402
                         highlight_html)
 
 # the highlight colors are designed for a light page: always open in Gradio's light theme
@@ -93,12 +93,19 @@ def short_label(r):
 
 def scatter_plot(rows):
     fig, ax = plt.subplots(figsize=(6.4, 4.4), dpi=110)
-    for fam in ("encoder", "llm-local", "llm-hosted"):
-        pts = sorted([r for r in rows if r["family"] == fam and r["latency_ms"]], key=lambda r: r["strict_f1"])
+    groups = [  # (legend label, colour, marker, which rows)
+        ("PubMedBERT, fine-tuned", FAMILY_COLOR["encoder"], "o",
+         lambda r: r["family"] == "encoder" and not r["model_id"].startswith("bertbase")),
+        ("BERT-base, fine-tuned", BERTBASE_COLOR, "s", lambda r: r["model_id"].startswith("bertbase")),
+        (R.FAMILY_LABEL["llm-local"], FAMILY_COLOR["llm-local"], "o", lambda r: r["family"] == "llm-local"),
+        (R.FAMILY_LABEL["llm-hosted"], FAMILY_COLOR["llm-hosted"], "o", lambda r: r["family"] == "llm-hosted"),
+    ]
+    for label, color, marker, keep in groups:
+        pts = sorted([r for r in rows if keep(r) and r["latency_ms"]], key=lambda r: r["strict_f1"])
         if not pts:
             continue
-        ax.scatter([r["latency_ms"] for r in pts], [r["strict_f1"] for r in pts], s=64,
-                   color=FAMILY_COLOR[fam], edgecolor="white", linewidth=1.5, label=R.FAMILY_LABEL[fam], zorder=3)
+        ax.scatter([r["latency_ms"] for r in pts], [r["strict_f1"] for r in pts], s=64, marker=marker,
+                   color=color, edgecolor="white", linewidth=1.5, label=label, zorder=3)
         last_y = -1
         for r in pts:   # nudge labels apart when points sit close together
             y = max(r["strict_f1"], last_y + 0.012)
@@ -109,9 +116,9 @@ def scatter_plot(rows):
     ax.set_xlim(left=1, right=max([r["latency_ms"] or 1 for r in rows] + [10]) * 12)
     ax.set_xlabel("Time per sentence (ms, log scale)", color=INK2, fontsize=9)
     ax.set_ylabel("Strict F1", color=INK2, fontsize=9)
-    ax.set_title("Accuracy vs speed", color=INK, fontsize=11, loc="left", pad=24)
+    ax.set_title("Accuracy vs speed", color=INK, fontsize=11, loc="left", pad=36)
     style_axes(ax)
-    ax.legend(frameon=False, fontsize=7.5, loc="lower left", bbox_to_anchor=(0, 1.0), ncol=3,
+    ax.legend(frameon=False, fontsize=7.5, loc="lower left", bbox_to_anchor=(0, 1.0), ncol=2,
               handletextpad=0.2, columnspacing=1.0)
     fig.text(0.01, 0.005, "Encoders timed on a Colab GPU, local LLMs on an M2 laptop, Groq per sentence "
              "in batches of 20. n = labelled training sentences.", fontsize=6.5, color=INK2)
@@ -120,17 +127,21 @@ def scatter_plot(rows):
 
 
 def curve_plot(rows):
-    """PubMedBERT test F1 vs number of labelled training sentences, LLMs as reference lines."""
-    curve = R.learning_curve()
-    fig, ax = plt.subplots(figsize=(6.4, 4.2), dpi=110)
-    if curve:
-        n_full = R.train_sentences() or 5000
+    """Encoder (PubMedBERT, BERT-base) test F1 vs number of labelled training sentences, LLMs as reference lines."""
+    fig, ax = plt.subplots(figsize=(6.4, 5.2), dpi=110)
+    n_full = R.train_sentences() or 5000
+    encoders = [("pubmedbert", "PubMedBERT", FAMILY_COLOR["encoder"], "o"),
+                ("bertbase", "BERT-base", BERTBASE_COLOR, "s")]
+    for model, label, color, marker in encoders:
+        curve = R.learning_curve(model)
+        if not curve:
+            continue
         xs = [c[1] if c[1] is not None else n_full for c in curve]
         ys, sds = [c[2] for c in curve], [c[3] for c in curve]
         ax.fill_between(xs, [y - s for y, s in zip(ys, sds)], [y + s for y, s in zip(ys, sds)],
-                        color=FAMILY_COLOR["encoder"], alpha=0.15, linewidth=0)
-        ax.plot(xs, ys, color=FAMILY_COLOR["encoder"], linewidth=2, marker="o", markersize=6,
-                markeredgecolor="white", label="PubMedBERT fine-tuned (mean ± SD, 3 seeds)", zorder=3)
+                        color=color, alpha=0.15, linewidth=0)
+        ax.plot(xs, ys, color=color, linewidth=2, marker=marker, markersize=6,
+                markeredgecolor="white", label=f"{label} fine-tuned (± SD, {curve[0][4]} seeds)", zorder=3)
         ax.set_xscale("log")
         ax.set_xticks(xs)
         ax.set_xticklabels([c[0] if c[0] != "full" else f"all\n({n_full:,})" for c in curve])
@@ -138,12 +149,12 @@ def curve_plot(rows):
     styles = ["--", ":", "-.", (0, (5, 1)), (0, (3, 1, 1, 1))]
     for k, r in enumerate(llms[:5]):
         ax.axhline(r["strict_f1"], color=FAMILY_COLOR[r["family"]], linestyle=styles[k % len(styles)],
-                   linewidth=1.5, label=f"{r['name']} (no training data)")
+                   linewidth=1.5, label=f"{r['name']} (prompted)")
     ax.set_xlabel("Labelled training sentences", color=INK2, fontsize=9)
     ax.set_ylabel("Strict F1", color=INK2, fontsize=9)
     ax.set_title("How much labelled data beats prompting?", color=INK, fontsize=11, loc="left")
     style_axes(ax)
-    ax.legend(frameon=False, fontsize=7, loc="upper left")
+    ax.legend(frameon=False, fontsize=7, loc="upper left", bbox_to_anchor=(0, -0.2), ncol=2)
     fig.tight_layout()
     return fig
 

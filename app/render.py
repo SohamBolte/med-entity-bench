@@ -6,6 +6,7 @@ import html
 TYPE_COLOR = {"Chemical": "#257de0", "Disease": "#f47230"}
 TYPE_BG = {"Chemical": "#dcebfb", "Disease": "#fde6d9"}
 FAMILY_COLOR = {"encoder": "#257de0", "llm-local": "#f47230", "llm-hosted": "#00b894", "other": "#666666"}
+BERTBASE_COLOR = "#6b7a99"  # general-domain encoder, shown apart from PubMedBERT
 INK, INK2, GRID = "#191919", "#666666", "#e5e5e5"
 
 

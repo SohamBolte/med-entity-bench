@@ -15,15 +15,15 @@
     "prompt_sha1": "1f32c447c8fa",
     "partial": true,
     "source_model_id": "openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow",
-    "n_sentences": 1200,
+    "n_sentences": 2640,
     "n_test_sentences": 5865,
-    "coverage_note": "first 1200 of 5865 test sentences in corpus order (free-tier daily token limit); score on the same prefix as other runs",
-    "n_requests": 60,
-    "tokens_in": 81184,
-    "tokens_out": 65993,
+    "coverage_note": "first 2640 of 5865 test sentences in corpus order (free-tier daily token limit); score on the same prefix as other runs",
+    "n_requests": 132,
+    "tokens_in": 179349,
+    "tokens_out": 148582,
     "price_in_per_mtok": null,
     "price_out_per_mtok": null,
     "latency_note": "latency_ms is the request time divided by batch_size"
   },
-  "created": "2026-12-14T07:26:38+00:00"
+  "created": "2026-12-15T04:20:58+00:00"
 }
