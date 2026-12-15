@@ -10,6 +10,7 @@ class RandomSelector:
     """Draw k training sentences once, with a fixed seed, and reuse them for every input."""
 
     def __init__(self, train, k=5, seed=13):
+        """Index the training sentences for retrieval."""
         if k > len(train):
             raise ValueError(f"asked for {k} examples but the training pool has {len(train)}")
         self.k, self.seed = k, seed

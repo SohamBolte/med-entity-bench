@@ -23,6 +23,7 @@ STORE_SUFFIXES = (".safetensors", ".bin", ".pt")
 
 
 def tracked_files():
+    """Files tracked by git (so ignored files such as .env never get zipped)."""
     out = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, check=True).stdout
     return [ROOT / p for p in out.decode().split("\0") if p]
 
@@ -52,6 +53,7 @@ def ollama_files(model):
 
 
 def main(argv=None):
+    """Parse options and write the submission zip."""
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--with-checkpoints", action="store_true", help="include checkpoints/ (encoder weights)")
     ap.add_argument("--with-ollama-models", action="store_true", help="include the local LLM weights")

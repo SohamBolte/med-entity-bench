@@ -1,0 +1,2046 @@
+{
+ "datasets": {
+  "bc5cdr/train": {
+   "sentences": 5228,
+   "tokens": 109322,
+   "with_entities": 3915,
+   "Chemical": 5203,
+   "Disease": 4182
+  },
+  "bc5cdr/validation": {
+   "sentences": 5330,
+   "tokens": 108958,
+   "with_entities": 3889,
+   "Chemical": 5347,
+   "Disease": 4244
+  },
+  "bc5cdr/test": {
+   "sentences": 5865,
+   "tokens": 116318,
+   "with_entities": 4140,
+   "Chemical": 5385,
+   "Disease": 4424
+  },
+  "ncbi/train": {
+   "sentences": 5433,
+   "tokens": 136086,
+   "with_entities": 2930,
+   "Chemical": 0,
+   "Disease": 5145
+  },
+  "ncbi/validation": {
+   "sentences": 924,
+   "tokens": 23969,
+   "with_entities": 489,
+   "Chemical": 0,
+   "Disease": 787
+  },
+  "ncbi/test": {
+   "sentences": 941,
+   "tokens": 24497,
+   "with_entities": 539,
+   "Chemical": 0,
+   "Disease": 960
+  }
+ },
+ "encoders": [
+  {
+   "model": "bertbase",
+   "train_size": "50",
+   "dataset": "bc5cdr",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.5853,
+    0.0194
+   ],
+   "partial_f1": [
+    0.7089,
+    0.0151
+   ],
+   "chemical_f1": [
+    0.7441,
+    0.0263
+   ],
+   "disease_f1": [
+    0.4029,
+    0.0268
+   ],
+   "precision": [
+    0.5531,
+    0.0216
+   ],
+   "recall": [
+    0.6222,
+    0.0326
+   ],
+   "latency_ms": [
+    5.84,
+    0.2771
+   ],
+   "train_time_s": [
+    8.8,
+    0.8544
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "100",
+   "dataset": "bc5cdr",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.6773,
+    0.0157
+   ],
+   "partial_f1": [
+    0.7754,
+    0.0141
+   ],
+   "chemical_f1": [
+    0.7725,
+    0.0278
+   ],
+   "disease_f1": [
+    0.5612,
+    0.003
+   ],
+   "precision": [
+    0.6422,
+    0.0251
+   ],
+   "recall": [
+    0.7174,
+    0.0246
+   ],
+   "latency_ms": [
+    6.2587,
+    0.0349
+   ],
+   "train_time_s": [
+    15.1,
+    0.2
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "500",
+   "dataset": "bc5cdr",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.778,
+    0.0068
+   ],
+   "partial_f1": [
+    0.8536,
+    0.0037
+   ],
+   "chemical_f1": [
+    0.8528,
+    0.0026
+   ],
+   "disease_f1": [
+    0.6926,
+    0.013
+   ],
+   "precision": [
+    0.7456,
+    0.0146
+   ],
+   "recall": [
+    0.8135,
+    0.0063
+   ],
+   "latency_ms": [
+    6.3357,
+    0.029
+   ],
+   "train_time_s": [
+    33.9333,
+    1.3429
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "1000",
+   "dataset": "bc5cdr",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.8132,
+    0.0023
+   ],
+   "partial_f1": [
+    0.8797,
+    0.0033
+   ],
+   "chemical_f1": [
+    0.8763,
+    0.0043
+   ],
+   "disease_f1": [
+    0.7387,
+    0.0057
+   ],
+   "precision": [
+    0.7897,
+    0.0024
+   ],
+   "recall": [
+    0.8383,
+    0.0025
+   ],
+   "latency_ms": [
+    6.4073,
+    0.0217
+   ],
+   "train_time_s": [
+    68.3667,
+    1.7616
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "full",
+   "dataset": "bc5cdr",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.8587,
+    0.0034
+   ],
+   "partial_f1": [
+    0.9134,
+    0.0022
+   ],
+   "chemical_f1": [
+    0.91,
+    0.0036
+   ],
+   "disease_f1": [
+    0.7975,
+    0.0042
+   ],
+   "precision": [
+    0.8432,
+    0.0073
+   ],
+   "recall": [
+    0.875,
+    0.0026
+   ],
+   "latency_ms": [
+    6.4953,
+    0.0618
+   ],
+   "train_time_s": [
+    174.1,
+    0.755
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "50",
+   "dataset": "bc5cdr",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.6456,
+    0.0244
+   ],
+   "partial_f1": [
+    0.7754,
+    0.0228
+   ],
+   "chemical_f1": [
+    0.8119,
+    0.0114
+   ],
+   "disease_f1": [
+    0.4419,
+    0.0661
+   ],
+   "precision": [
+    0.6572,
+    0.0433
+   ],
+   "recall": [
+    0.6398,
+    0.0695
+   ],
+   "latency_ms": [
+    4.7427,
+    0.5018
+   ],
+   "train_time_s": [
+    8.4,
+    1.1533
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "100",
+   "dataset": "bc5cdr",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.7861,
+    0.0201
+   ],
+   "partial_f1": [
+    0.8646,
+    0.0177
+   ],
+   "chemical_f1": [
+    0.8494,
+    0.0282
+   ],
+   "disease_f1": [
+    0.712,
+    0.0222
+   ],
+   "precision": [
+    0.7584,
+    0.0214
+   ],
+   "recall": [
+    0.8159,
+    0.0185
+   ],
+   "latency_ms": [
+    5.0233,
+    0.0446
+   ],
+   "train_time_s": [
+    13.6333,
+    0.4041
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "500",
+   "dataset": "bc5cdr",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.8533,
+    0.0095
+   ],
+   "partial_f1": [
+    0.9081,
+    0.0074
+   ],
+   "chemical_f1": [
+    0.9097,
+    0.0083
+   ],
+   "disease_f1": [
+    0.7876,
+    0.0112
+   ],
+   "precision": [
+    0.8258,
+    0.0112
+   ],
+   "recall": [
+    0.8827,
+    0.013
+   ],
+   "latency_ms": [
+    4.9793,
+    0.0145
+   ],
+   "train_time_s": [
+    31.2667,
+    0.6658
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "1000",
+   "dataset": "bc5cdr",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.8735,
+    0.0029
+   ],
+   "partial_f1": [
+    0.923,
+    0.002
+   ],
+   "chemical_f1": [
+    0.9205,
+    0.003
+   ],
+   "disease_f1": [
+    0.8183,
+    0.0074
+   ],
+   "precision": [
+    0.8561,
+    0.0078
+   ],
+   "recall": [
+    0.8917,
+    0.006
+   ],
+   "latency_ms": [
+    5.0057,
+    0.017
+   ],
+   "train_time_s": [
+    63.4,
+    1.4731
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "full",
+   "dataset": "bc5cdr",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.8998,
+    0.002
+   ],
+   "partial_f1": [
+    0.94,
+    0.001
+   ],
+   "chemical_f1": [
+    0.9369,
+    0.0025
+   ],
+   "disease_f1": [
+    0.8555,
+    0.0019
+   ],
+   "precision": [
+    0.885,
+    0.0014
+   ],
+   "recall": [
+    0.915,
+    0.0025
+   ],
+   "latency_ms": [
+    5.0193,
+    0.0124
+   ],
+   "train_time_s": [
+    161.7,
+    1.9079
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "50",
+   "dataset": "bc5cdr",
+   "split": "validation",
+   "seeds": 3,
+   "strict_f1": [
+    0.5833,
+    0.023
+   ],
+   "partial_f1": [
+    0.7167,
+    0.0162
+   ],
+   "chemical_f1": [
+    0.7376,
+    0.0337
+   ],
+   "disease_f1": [
+    0.397,
+    0.0302
+   ],
+   "precision": [
+    0.5551,
+    0.026
+   ],
+   "recall": [
+    0.6153,
+    0.0347
+   ],
+   "latency_ms": [
+    5.978,
+    0.3416
+   ],
+   "train_time_s": [
+    8.8,
+    0.8544
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "100",
+   "dataset": "bc5cdr",
+   "split": "validation",
+   "seeds": 3,
+   "strict_f1": [
+    0.682,
+    0.0169
+   ],
+   "partial_f1": [
+    0.7857,
+    0.0125
+   ],
+   "chemical_f1": [
+    0.7704,
+    0.0359
+   ],
+   "disease_f1": [
+    0.5695,
+    0.0056
+   ],
+   "precision": [
+    0.6527,
+    0.0239
+   ],
+   "recall": [
+    0.7148,
+    0.0261
+   ],
+   "latency_ms": [
+    6.4653,
+    0.0415
+   ],
+   "train_time_s": [
+    15.1,
+    0.2
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "500",
+   "dataset": "bc5cdr",
+   "split": "validation",
+   "seeds": 3,
+   "strict_f1": [
+    0.795,
+    0.0039
+   ],
+   "partial_f1": [
+    0.865,
+    0.0024
+   ],
+   "chemical_f1": [
+    0.8649,
+    0.004
+   ],
+   "disease_f1": [
+    0.7118,
+    0.0054
+   ],
+   "precision": [
+    0.768,
+    0.008
+   ],
+   "recall": [
+    0.8242,
+    0.0121
+   ],
+   "latency_ms": [
+    6.5723,
+    0.0296
+   ],
+   "train_time_s": [
+    33.9333,
+    1.3429
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "1000",
+   "dataset": "bc5cdr",
+   "split": "validation",
+   "seeds": 3,
+   "strict_f1": [
+    0.8291,
+    0.0059
+   ],
+   "partial_f1": [
+    0.8941,
+    0.0034
+   ],
+   "chemical_f1": [
+    0.8889,
+    0.001
+   ],
+   "disease_f1": [
+    0.7553,
+    0.0116
+   ],
+   "precision": [
+    0.8104,
+    0.0055
+   ],
+   "recall": [
+    0.8486,
+    0.007
+   ],
+   "latency_ms": [
+    6.7573,
+    0.0292
+   ],
+   "train_time_s": [
+    68.3667,
+    1.7616
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "full",
+   "dataset": "bc5cdr",
+   "split": "validation",
+   "seeds": 3,
+   "strict_f1": [
+    0.8741,
+    0.0034
+   ],
+   "partial_f1": [
+    0.9241,
+    0.0026
+   ],
+   "chemical_f1": [
+    0.9205,
+    0.0035
+   ],
+   "disease_f1": [
+    0.8164,
+    0.0031
+   ],
+   "precision": [
+    0.8641,
+    0.0082
+   ],
+   "recall": [
+    0.8843,
+    0.0021
+   ],
+   "latency_ms": [
+    6.7377,
+    0.0554
+   ],
+   "train_time_s": [
+    174.1,
+    0.755
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "50",
+   "dataset": "bc5cdr",
+   "split": "validation",
+   "seeds": 3,
+   "strict_f1": [
+    0.645,
+    0.0239
+   ],
+   "partial_f1": [
+    0.7847,
+    0.0211
+   ],
+   "chemical_f1": [
+    0.8011,
+    0.0082
+   ],
+   "disease_f1": [
+    0.4414,
+    0.0667
+   ],
+   "precision": [
+    0.6597,
+    0.0485
+   ],
+   "recall": [
+    0.6361,
+    0.0645
+   ],
+   "latency_ms": [
+    4.8387,
+    0.5165
+   ],
+   "train_time_s": [
+    8.4,
+    1.1533
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "100",
+   "dataset": "bc5cdr",
+   "split": "validation",
+   "seeds": 3,
+   "strict_f1": [
+    0.7952,
+    0.0221
+   ],
+   "partial_f1": [
+    0.875,
+    0.0182
+   ],
+   "chemical_f1": [
+    0.851,
+    0.0388
+   ],
+   "disease_f1": [
+    0.7268,
+    0.0209
+   ],
+   "precision": [
+    0.7705,
+    0.0244
+   ],
+   "recall": [
+    0.8215,
+    0.0195
+   ],
+   "latency_ms": [
+    5.3587,
+    0.0309
+   ],
+   "train_time_s": [
+    13.6333,
+    0.4041
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "500",
+   "dataset": "bc5cdr",
+   "split": "validation",
+   "seeds": 3,
+   "strict_f1": [
+    0.8678,
+    0.0107
+   ],
+   "partial_f1": [
+    0.9193,
+    0.0079
+   ],
+   "chemical_f1": [
+    0.9235,
+    0.0132
+   ],
+   "disease_f1": [
+    0.7996,
+    0.0092
+   ],
+   "precision": [
+    0.8442,
+    0.0101
+   ],
+   "recall": [
+    0.8929,
+    0.017
+   ],
+   "latency_ms": [
+    5.4087,
+    0.024
+   ],
+   "train_time_s": [
+    31.2667,
+    0.6658
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "1000",
+   "dataset": "bc5cdr",
+   "split": "validation",
+   "seeds": 3,
+   "strict_f1": [
+    0.8843,
+    0.0045
+   ],
+   "partial_f1": [
+    0.9326,
+    0.0038
+   ],
+   "chemical_f1": [
+    0.9326,
+    0.0025
+   ],
+   "disease_f1": [
+    0.8245,
+    0.0096
+   ],
+   "precision": [
+    0.8707,
+    0.0098
+   ],
+   "recall": [
+    0.8984,
+    0.0068
+   ],
+   "latency_ms": [
+    5.3397,
+    0.044
+   ],
+   "train_time_s": [
+    63.4,
+    1.4731
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "full",
+   "dataset": "bc5cdr",
+   "split": "validation",
+   "seeds": 3,
+   "strict_f1": [
+    0.9118,
+    0.0025
+   ],
+   "partial_f1": [
+    0.9509,
+    0.0008
+   ],
+   "chemical_f1": [
+    0.9512,
+    0.0005
+   ],
+   "disease_f1": [
+    0.8623,
+    0.006
+   ],
+   "precision": [
+    0.9045,
+    0.0013
+   ],
+   "recall": [
+    0.9191,
+    0.0036
+   ],
+   "latency_ms": [
+    5.3403,
+    0.0588
+   ],
+   "train_time_s": [
+    161.7,
+    1.9079
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "50",
+   "dataset": "ncbi",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.2247,
+    0.0208
+   ],
+   "partial_f1": [
+    0.5323,
+    0.0222
+   ],
+   "chemical_f1": null,
+   "disease_f1": [
+    0.2247,
+    0.0208
+   ],
+   "precision": [
+    0.2442,
+    0.0259
+   ],
+   "recall": [
+    0.2083,
+    0.0191
+   ],
+   "latency_ms": [
+    5.3523,
+    0.1866
+   ],
+   "train_time_s": [
+    8.8,
+    0.8544
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "100",
+   "dataset": "ncbi",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.3236,
+    0.026
+   ],
+   "partial_f1": [
+    0.6156,
+    0.0157
+   ],
+   "chemical_f1": null,
+   "disease_f1": [
+    0.3236,
+    0.026
+   ],
+   "precision": [
+    0.3692,
+    0.0273
+   ],
+   "recall": [
+    0.2882,
+    0.0262
+   ],
+   "latency_ms": [
+    5.6293,
+    0.0376
+   ],
+   "train_time_s": [
+    15.1,
+    0.2
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "500",
+   "dataset": "ncbi",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.4757,
+    0.0091
+   ],
+   "partial_f1": [
+    0.7202,
+    0.0109
+   ],
+   "chemical_f1": null,
+   "disease_f1": [
+    0.4757,
+    0.0091
+   ],
+   "precision": [
+    0.4822,
+    0.009
+   ],
+   "recall": [
+    0.4695,
+    0.0099
+   ],
+   "latency_ms": [
+    5.7083,
+    0.0304
+   ],
+   "train_time_s": [
+    33.9333,
+    1.3429
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "1000",
+   "dataset": "ncbi",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.5092,
+    0.0189
+   ],
+   "partial_f1": [
+    0.7336,
+    0.0169
+   ],
+   "chemical_f1": null,
+   "disease_f1": [
+    0.5092,
+    0.0189
+   ],
+   "precision": [
+    0.5404,
+    0.0149
+   ],
+   "recall": [
+    0.4816,
+    0.0238
+   ],
+   "latency_ms": [
+    5.7877,
+    0.0491
+   ],
+   "train_time_s": [
+    68.3667,
+    1.7616
+   ]
+  },
+  {
+   "model": "bertbase",
+   "train_size": "full",
+   "dataset": "ncbi",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.5273,
+    0.0187
+   ],
+   "partial_f1": [
+    0.7562,
+    0.0156
+   ],
+   "chemical_f1": null,
+   "disease_f1": [
+    0.5273,
+    0.0187
+   ],
+   "precision": [
+    0.5592,
+    0.0229
+   ],
+   "recall": [
+    0.4989,
+    0.0193
+   ],
+   "latency_ms": [
+    5.851,
+    0.0571
+   ],
+   "train_time_s": [
+    174.1,
+    0.755
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "50",
+   "dataset": "ncbi",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.2948,
+    0.0963
+   ],
+   "partial_f1": [
+    0.623,
+    0.1037
+   ],
+   "chemical_f1": null,
+   "disease_f1": [
+    0.2948,
+    0.0963
+   ],
+   "precision": [
+    0.3177,
+    0.0658
+   ],
+   "recall": [
+    0.2857,
+    0.1352
+   ],
+   "latency_ms": [
+    4.4267,
+    0.4875
+   ],
+   "train_time_s": [
+    8.4,
+    1.1533
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "100",
+   "dataset": "ncbi",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.5514,
+    0.0195
+   ],
+   "partial_f1": [
+    0.7697,
+    0.0189
+   ],
+   "chemical_f1": null,
+   "disease_f1": [
+    0.5514,
+    0.0195
+   ],
+   "precision": [
+    0.5512,
+    0.0468
+   ],
+   "recall": [
+    0.5552,
+    0.0392
+   ],
+   "latency_ms": [
+    4.6063,
+    0.0387
+   ],
+   "train_time_s": [
+    13.6333,
+    0.4041
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "500",
+   "dataset": "ncbi",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.6259,
+    0.018
+   ],
+   "partial_f1": [
+    0.8222,
+    0.0074
+   ],
+   "chemical_f1": null,
+   "disease_f1": [
+    0.6259,
+    0.018
+   ],
+   "precision": [
+    0.6445,
+    0.0138
+   ],
+   "recall": [
+    0.6087,
+    0.0276
+   ],
+   "latency_ms": [
+    4.6213,
+    0.0618
+   ],
+   "train_time_s": [
+    31.2667,
+    0.6658
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "1000",
+   "dataset": "ncbi",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.6575,
+    0.0171
+   ],
+   "partial_f1": [
+    0.8423,
+    0.0132
+   ],
+   "chemical_f1": null,
+   "disease_f1": [
+    0.6575,
+    0.0171
+   ],
+   "precision": [
+    0.6899,
+    0.0374
+   ],
+   "recall": [
+    0.6288,
+    0.0126
+   ],
+   "latency_ms": [
+    4.6227,
+    0.0326
+   ],
+   "train_time_s": [
+    63.4,
+    1.4731
+   ]
+  },
+  {
+   "model": "pubmedbert",
+   "train_size": "full",
+   "dataset": "ncbi",
+   "split": "test",
+   "seeds": 3,
+   "strict_f1": [
+    0.7081,
+    0.0108
+   ],
+   "partial_f1": [
+    0.8562,
+    0.0045
+   ],
+   "chemical_f1": null,
+   "disease_f1": [
+    0.7081,
+    0.0108
+   ],
+   "precision": [
+    0.756,
+    0.0107
+   ],
+   "recall": [
+    0.666,
+    0.011
+   ],
+   "latency_ms": [
+    4.6093,
+    0.0333
+   ],
+   "train_time_s": [
+    161.7,
+    1.9079
+   ]
+  }
+ ],
+ "llm_full_test": [
+  {
+   "model_id": "gemma3-12b-zs",
+   "strict_f1": 0.7534,
+   "precision": 0.7277,
+   "recall": 0.7809,
+   "partial_f1": 0.8192,
+   "chemical_f1": 0.8086,
+   "disease_f1": 0.6889,
+   "invalid": 0.0,
+   "ungrounded": 0.0046,
+   "mean_ms": 7957.1,
+   "median_ms": 7253.2,
+   "tokens_in": 1357767,
+   "tokens_out": 174654
+  },
+  {
+   "model_id": "llama31-8b-zs",
+   "strict_f1": 0.7562,
+   "precision": 0.7467,
+   "recall": 0.7659,
+   "partial_f1": 0.8163,
+   "chemical_f1": 0.8155,
+   "disease_f1": 0.6808,
+   "invalid": 0.0017,
+   "ungrounded": 0.0197,
+   "mean_ms": 3047.9,
+   "median_ms": 2795.8,
+   "tokens_in": 1330729,
+   "tokens_out": 194133
+  },
+  {
+   "model_id": "qwen25-7b-fsrand-k5-s13",
+   "strict_f1": 0.6918,
+   "precision": 0.6954,
+   "recall": 0.6881,
+   "partial_f1": 0.7818,
+   "chemical_f1": 0.7834,
+   "disease_f1": 0.591,
+   "invalid": 0.0002,
+   "ungrounded": 0.0064,
+   "mean_ms": 3061.6,
+   "median_ms": 2497.9,
+   "tokens_in": 3740002,
+   "tokens_out": 181287
+  }
+ ],
+ "subset_n": 2640,
+ "subset": [
+  {
+   "model_id": "pubmedbert-nfull-s13",
+   "name": "PubMedBERT \u00b7 all training sentences (seed 13)",
+   "family": "encoder",
+   "strict_f1": 0.9008,
+   "partial_f1": 0.9397,
+   "chem_f1": 0.9362,
+   "dis_f1": 0.8584,
+   "precision": 0.8854,
+   "recall": 0.9167,
+   "latency_ms": 4.99554824715908,
+   "cost_per_1k": 0.0,
+   "train_size": "full",
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "pubmedbert-n1000-s13",
+   "name": "PubMedBERT \u00b7 1000 training sentences (seed 13)",
+   "family": "encoder",
+   "strict_f1": 0.8777,
+   "partial_f1": 0.9287,
+   "chem_f1": 0.9323,
+   "dis_f1": 0.8139,
+   "precision": 0.8519,
+   "recall": 0.9052,
+   "latency_ms": 5.012319203313418,
+   "cost_per_1k": 0.0,
+   "train_size": 1000,
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "bertbase-nfull-s13",
+   "name": "BERT-base \u00b7 all training sentences (seed 13)",
+   "family": "encoder",
+   "strict_f1": 0.8591,
+   "partial_f1": 0.9133,
+   "chem_f1": 0.9102,
+   "dis_f1": 0.7975,
+   "precision": 0.834,
+   "recall": 0.8858,
+   "latency_ms": 6.537046472348434,
+   "cost_per_1k": 0.0,
+   "train_size": "full",
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "pubmedbert-n500-s13",
+   "name": "PubMedBERT \u00b7 500 training sentences (seed 13)",
+   "family": "encoder",
+   "strict_f1": 0.8478,
+   "partial_f1": 0.9072,
+   "chem_f1": 0.9119,
+   "dis_f1": 0.7735,
+   "precision": 0.8077,
+   "recall": 0.892,
+   "latency_ms": 5.003318475852301,
+   "cost_per_1k": 0.0,
+   "train_size": 500,
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "bertbase-n1000-s13",
+   "name": "BERT-base \u00b7 1000 training sentences (seed 13)",
+   "family": "encoder",
+   "strict_f1": 0.8251,
+   "partial_f1": 0.8859,
+   "chem_f1": 0.8847,
+   "dis_f1": 0.7523,
+   "precision": 0.7946,
+   "recall": 0.858,
+   "latency_ms": 6.424809021780349,
+   "cost_per_1k": 0.0,
+   "train_size": 1000,
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "qwen-qwen38-27b-zs-b20-rnone-partial",
+   "name": "Qwen3.8 27B \u00b7 zero-shot (partial)",
+   "family": "llm-hosted",
+   "strict_f1": 0.7949,
+   "partial_f1": 0.8756,
+   "chem_f1": 0.8427,
+   "dis_f1": 0.736,
+   "precision": 0.7966,
+   "recall": 0.7932,
+   "latency_ms": 164.7421086799251,
+   "cost_per_1k": 0.1785424074074074,
+   "train_size": 0,
+   "coverage": 4320,
+   "n": 2640
+  },
+  {
+   "model_id": "bertbase-n500-s13",
+   "name": "BERT-base \u00b7 500 training sentences (seed 13)",
+   "family": "encoder",
+   "strict_f1": 0.785,
+   "partial_f1": 0.8588,
+   "chem_f1": 0.8651,
+   "dis_f1": 0.693,
+   "precision": 0.7383,
+   "recall": 0.8379,
+   "latency_ms": 6.375180751704722,
+   "cost_per_1k": 0.0,
+   "train_size": 500,
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "pubmedbert-n100-s13",
+   "name": "PubMedBERT \u00b7 100 training sentences (seed 13)",
+   "family": "encoder",
+   "strict_f1": 0.7755,
+   "partial_f1": 0.8569,
+   "chem_f1": 0.8583,
+   "dis_f1": 0.6814,
+   "precision": 0.7456,
+   "recall": 0.8079,
+   "latency_ms": 5.022632339393488,
+   "cost_per_1k": 0.0,
+   "train_size": 100,
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "llama31-8b-zs",
+   "name": "Llama 3.1 8B \u00b7 zero-shot",
+   "family": "llm-local",
+   "strict_f1": 0.7644,
+   "partial_f1": 0.8292,
+   "chem_f1": 0.8242,
+   "dis_f1": 0.688,
+   "precision": 0.7544,
+   "recall": 0.7747,
+   "latency_ms": 3243.791909781232,
+   "cost_per_1k": 0.0,
+   "train_size": 0,
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "gemma3-12b-zs",
+   "name": "Gemma 3 12B \u00b7 zero-shot",
+   "family": "llm-local",
+   "strict_f1": 0.7613,
+   "partial_f1": 0.8263,
+   "chem_f1": 0.8184,
+   "dis_f1": 0.6945,
+   "precision": 0.7323,
+   "recall": 0.7927,
+   "latency_ms": 7910.76564897541,
+   "cost_per_1k": 0.0,
+   "train_size": 0,
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "openai-gpt-oss-120b-fsrand-k5-s13-b20-rlow-partial",
+   "name": "gpt-oss 120B \u00b7 5-shot (partial)",
+   "family": "llm-hosted",
+   "strict_f1": 0.7312,
+   "partial_f1": 0.8128,
+   "chem_f1": 0.7727,
+   "dis_f1": 0.6842,
+   "precision": 0.8191,
+   "recall": 0.6603,
+   "latency_ms": 147.3398643323559,
+   "cost_per_1k": 0.06237817803030303,
+   "train_size": 5,
+   "coverage": 2640,
+   "n": 2640
+  },
+  {
+   "model_id": "qwen25-7b-fsrand-k5-s13",
+   "name": "Qwen 2.5 7B \u00b7 5-shot",
+   "family": "llm-local",
+   "strict_f1": 0.7,
+   "partial_f1": 0.7934,
+   "chem_f1": 0.7958,
+   "dis_f1": 0.5945,
+   "precision": 0.701,
+   "recall": 0.699,
+   "latency_ms": 3063.45313688547,
+   "cost_per_1k": 0.0,
+   "train_size": 5,
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "bertbase-n100-s13",
+   "name": "BERT-base \u00b7 100 training sentences (seed 13)",
+   "family": "encoder",
+   "strict_f1": 0.6841,
+   "partial_f1": 0.7693,
+   "chem_f1": 0.763,
+   "dis_f1": 0.5825,
+   "precision": 0.6334,
+   "recall": 0.7435,
+   "latency_ms": 6.188798256250154,
+   "cost_per_1k": 0.0,
+   "train_size": 100,
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "pubmedbert-n50-s13",
+   "name": "PubMedBERT \u00b7 50 training sentences (seed 13)",
+   "family": "encoder",
+   "strict_f1": 0.6763,
+   "partial_f1": 0.807,
+   "chem_f1": 0.8311,
+   "dis_f1": 0.5225,
+   "precision": 0.6289,
+   "recall": 0.7315,
+   "latency_ms": 4.113472496212227,
+   "cost_per_1k": 0.0,
+   "train_size": 50,
+   "coverage": 5865,
+   "n": 2640
+  },
+  {
+   "model_id": "bertbase-n50-s13",
+   "name": "BERT-base \u00b7 50 training sentences (seed 13)",
+   "family": "encoder",
+   "strict_f1": 0.6012,
+   "partial_f1": 0.7251,
+   "chem_f1": 0.7475,
+   "dis_f1": 0.4465,
+   "precision": 0.553,
+   "recall": 0.6585,
+   "latency_ms": 5.468493363447032,
+   "cost_per_1k": 0.0,
+   "train_size": 50,
+   "coverage": 5865,
+   "n": 2640
+  }
+ ],
+ "cascades": [
+  {
+   "encoder": "pubmedbert-n50-s13",
+   "llm": "llama31-8b-zs",
+   "encoder_f1": 0.6656,
+   "llm_f1": 0.7562,
+   "best": {
+    "threshold": 0.95,
+    "f1": 0.7695,
+    "share_to_llm": 0.5616368286445013,
+    "latency_ms": 2217.7117685126964,
+    "cost_usd": 0.0,
+    "n": 5865
+   }
+  },
+  {
+   "encoder": "pubmedbert-n50-s13",
+   "llm": "gemma3-12b-zs",
+   "encoder_f1": 0.6656,
+   "llm_f1": 0.7534,
+   "best": {
+    "threshold": 0.95,
+    "f1": 0.7668,
+    "share_to_llm": 0.5616368286445013,
+    "latency_ms": 5343.590646394714,
+    "cost_usd": 0.0,
+    "n": 5865
+   }
+  },
+  {
+   "encoder": "pubmedbert-n100-s13",
+   "llm": "llama31-8b-zs",
+   "encoder_f1": 0.7734,
+   "llm_f1": 0.7562,
+   "best": {
+    "threshold": 0.7,
+    "f1": 0.792,
+    "share_to_llm": 0.1752770673486786,
+    "latency_ms": 773.0368418985237,
+    "cost_usd": 0.0,
+    "n": 5865
+   }
+  },
+  {
+   "encoder": "pubmedbert-n100-s13",
+   "llm": "gemma3-12b-zs",
+   "encoder_f1": 0.7734,
+   "llm_f1": 0.7534,
+   "best": {
+    "threshold": 0.7,
+    "f1": 0.7886,
+    "share_to_llm": 0.1752770673486786,
+    "latency_ms": 1829.0361012488636,
+    "cost_usd": 0.0,
+    "n": 5865
+   }
+  },
+  {
+   "encoder": "pubmedbert-n500-s13",
+   "llm": "llama31-8b-zs",
+   "encoder_f1": 0.8503,
+   "llm_f1": 0.7562,
+   "best": {
+    "threshold": 0.45,
+    "f1": 0.8515,
+    "share_to_llm": 0.005285592497868713,
+    "latency_ms": 29.58018240856636,
+    "cost_usd": 0.0,
+    "n": 5865
+   }
+  },
+  {
+   "encoder": "pubmedbert-n500-s13",
+   "llm": "gemma3-12b-zs",
+   "encoder_f1": 0.8503,
+   "llm_f1": 0.7534,
+   "best": {
+    "threshold": 0.45,
+    "f1": 0.8511,
+    "share_to_llm": 0.005285592497868713,
+    "latency_ms": 67.98860374186798,
+    "cost_usd": 0.0,
+    "n": 5865
+   }
+  }
+ ],
+ "examples": [
+  {
+   "id": "bc5cdr-test-9",
+   "text": "In sodium repleted animals indomethacin did not change systolic blood pressure ( BP ) although plasma renin activity was decreased .",
+   "gold": [
+    "Chemical: sodium",
+    "Chemical: indomethacin"
+   ],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: BP"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-10",
+   "text": "Thus , indomethacin by inhibition of prostaglandin synthesis may diminish the blood pressure maintaining effect of the stimulated renin - angiotensin system in sodium",
+   "gold": [
+    "Chemical: indomethacin",
+    "Chemical: prostaglandin",
+    "Chemical: angiotensin",
+    "Chemical: sodium"
+   ],
+   "llama_missed": [
+    "Chemical: angiotensin",
+    "Chemical: sodium"
+   ],
+   "llama_extra": [
+    "Disease: renin - angiotensin system"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-11",
+   "text": "Late - onset scleroderma renal crisis induced by tacrolimus and prednisolone : a case report .",
+   "gold": [
+    "Disease: scleroderma renal crisis",
+    "Chemical: tacrolimus",
+    "Chemical: prednisolone"
+   ],
+   "llama_missed": [
+    "Disease: scleroderma renal crisis"
+   ],
+   "llama_extra": [
+    "Disease: scleroderma"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-12",
+   "text": "Scleroderma renal crisis ( SRC ) is a rare complication of systemic sclerosis ( SSc ) but can be severe enough to require temporary or permanent renal replacement therapy .",
+   "gold": [
+    "Disease: Scleroderma renal crisis",
+    "Disease: SRC",
+    "Disease: systemic sclerosis",
+    "Disease: SSc"
+   ],
+   "llama_missed": [
+    "Disease: SRC",
+    "Disease: SSc"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-17",
+   "text": "The risk and associated factors of methamphetamine psychosis in methamphetamine - dependent patients in Malaysia .",
+   "gold": [
+    "Chemical: methamphetamine",
+    "Disease: psychosis",
+    "Chemical: methamphetamine"
+   ],
+   "llama_missed": [
+    "Chemical: methamphetamine",
+    "Disease: psychosis"
+   ],
+   "llama_extra": [
+    "Disease: methamphetamine psychosis"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-21",
+   "text": "Patients with the diagnosis of methamphetamine based on DSM - IV were interviewed using the Mini International Neuropsychiatric Interview ( M .",
+   "gold": [
+    "Chemical: methamphetamine"
+   ],
+   "llama_missed": [],
+   "llama_extra": [
+    "Chemical: DSM"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-38",
+   "text": "759 ) and heavy methamphetamine uses were significantly associated with lifetime methamphetamine - induced psychosis after adjusted for other factors .",
+   "gold": [
+    "Chemical: methamphetamine",
+    "Chemical: methamphetamine",
+    "Disease: psychosis"
+   ],
+   "llama_missed": [
+    "Chemical: methamphetamine",
+    "Disease: psychosis"
+   ],
+   "llama_extra": [
+    "Disease: methamphetamine - induced psychosis"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-45",
+   "text": "914 ) were the only factors associated with current psychosis .",
+   "gold": [
+    "Disease: psychosis"
+   ],
+   "llama_missed": [
+    "Disease: psychosis"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-47",
+   "text": "It was associated with co - morbid affective disorder , antisocial personality , and heavy methamphetamine use .",
+   "gold": [
+    "Disease: affective disorder",
+    "Disease: antisocial personality",
+    "Chemical: methamphetamine"
+   ],
+   "llama_missed": [
+    "Disease: antisocial personality"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-49",
+   "text": "Cerebellar sensory processing alterations impact motor cortical plasticity in Parkinson's disease : clues from dyskinetic patients .",
+   "gold": [
+    "Disease: Parkinson's disease",
+    "Disease: dyskinetic"
+   ],
+   "llama_missed": [
+    "Disease: dyskinetic"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-50",
+   "text": "The plasticity of primary motor cortex ( M1 ) in patients with Parkinson's disease ( PD ) and levodopa - induced dyskinesias ( LIDs ) is severely impaired .",
+   "gold": [
+    "Disease: Parkinson's disease",
+    "Disease: PD",
+    "Chemical: levodopa",
+    "Disease: dyskinesias",
+    "Disease: LIDs"
+   ],
+   "llama_missed": [
+    "Disease: PD",
+    "Disease: LIDs"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-55",
+   "text": "Only real and not sham stimulation had an antidyskinetic effect and it was paralleled by a resurgence in the sensorimotor plasticity of M1 .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: M1"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-58",
+   "text": "PURPOSE : The purpose of the study is to explore the function of P2X3 and NK1 receptors antagonists on cyclophosphamide ( CYP )- induced cystitis in rats .",
+   "gold": [
+    "Chemical: cyclophosphamide",
+    "Chemical: CYP",
+    "Disease: cystitis"
+   ],
+   "llama_missed": [
+    "Chemical: CYP"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-62",
+   "text": "9 % saline ( 4 ml / kg ); the rats in the model group were i .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Chemical: saline"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-66",
+   "text": "injected with CYP with subsequently perfusion of bladder with P2X3 and NK1 receptors ' antagonists , Suramin and GR 82334 .",
+   "gold": [
+    "Chemical: CYP",
+    "Chemical: Suramin",
+    "Chemical: GR 82334"
+   ],
+   "llama_missed": [
+    "Chemical: CYP"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-67",
+   "text": "Spontaneous pain behaviors following the administration of CYP were observed .",
+   "gold": [
+    "Disease: pain",
+    "Chemical: CYP"
+   ],
+   "llama_missed": [
+    "Disease: pain"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-69",
+   "text": "Pathological changes in bladder tissue were observed .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: bladder tissue"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-70",
+   "text": "Immunofluorescence was used to detect the expression of P2X3 and NK1 receptors in bladder .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Chemical: P2X3",
+    "Chemical: NK1",
+    "Disease: bladder"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-71",
+   "text": "RESULTS : Cyclophosphamide treatment increased the spontaneous pain behaviors scores .",
+   "gold": [
+    "Chemical: Cyclophosphamide",
+    "Disease: pain"
+   ],
+   "llama_missed": [
+    "Disease: pain"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-72",
+   "text": "The incidence of bladder instability during urine storage period of model group was significantly higher than intervention group ( X ( 2 )= 7 .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: bladder instability"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-77",
+   "text": "01 ). Histological changes evident in model and intervention groups rats ' bladder included edema , vasodilation , and infiltration of inflammatory cells .",
+   "gold": [
+    "Disease: edema"
+   ],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: inflammatory cells"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-83",
+   "text": "The diagnosis is strongly suggested by an accurate medical history and liver biopsy .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: liver biopsy"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-90",
+   "text": "Eighty - seven percent of the patients had received immunomodulatory drugs included in some line of therapy before bort - dex .",
+   "gold": [
+    "Chemical: bort",
+    "Chemical: dex"
+   ],
+   "llama_missed": [
+    "Chemical: bort",
+    "Chemical: dex"
+   ],
+   "llama_extra": [
+    "Chemical: immunomodulatory drugs",
+    "Chemical: bort - dex"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-91",
+   "text": "The median number of bort - dex cycles was 6 , up to a maximum of 12 cycles .",
+   "gold": [
+    "Chemical: bort",
+    "Chemical: dex"
+   ],
+   "llama_missed": [
+    "Chemical: bort",
+    "Chemical: dex"
+   ],
+   "llama_extra": [
+    "Chemical: bort - dex"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-100",
+   "text": "Bort - dex was an effective salvage treatment for MM",
+   "gold": [
+    "Chemical: Bort",
+    "Chemical: dex",
+    "Disease: MM"
+   ],
+   "llama_missed": [
+    "Chemical: Bort",
+    "Chemical: dex"
+   ],
+   "llama_extra": [
+    "Chemical: Bort - dex"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-102",
+   "text": "The negative effects of Bisphenol A ( BPA ) on neurodevelopment and behaviors have been well established .",
+   "gold": [
+    "Chemical: Bisphenol A",
+    "Chemical: BPA"
+   ],
+   "llama_missed": [
+    "Chemical: BPA"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-104",
+   "text": "This study investigated behavioral phenotypes and AChE activity in male mice following BPA exposure during puberty .",
+   "gold": [
+    "Chemical: BPA"
+   ],
+   "llama_missed": [],
+   "llama_extra": [
+    "Chemical: AChE"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-106",
+   "text": "On PND71 , a behavioral assay was performed using the elevated plus maze ( EPM ) and the light / dark test .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: PND71",
+    "Chemical: EPM"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-107",
+   "text": "In addition , AChE activity was measured in the prefrontal cortex , hypothalamus , cerebellum and hippocampus .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Chemical: AChE"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-110",
+   "text": "Our findings showed that pubertal BPA exposure increased anxiety - like behavior , which may be associated with decreased AChE activity of the hippocampus in adult male mice .",
+   "gold": [
+    "Chemical: BPA",
+    "Disease: anxiety"
+   ],
+   "llama_missed": [],
+   "llama_extra": [
+    "Chemical: AChE"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-113",
+   "text": "Cardiovascular diseases ( CVDs ) are the major health problem of advanced as well as developing countries of the world .",
+   "gold": [
+    "Disease: Cardiovascular diseases",
+    "Disease: CVDs"
+   ],
+   "llama_missed": [
+    "Disease: CVDs"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-119",
+   "text": "The data of the present study suggest that S .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: S"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-132",
+   "text": "001 ) and in the majority of patients who achieved stable disease .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: disease"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-143",
+   "text": "Extra - medullary relapses occurred in 3 .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: relapses"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-148",
+   "text": "It is characterized by its intense urotoxic action , leading to hemorrhagic cystitis .",
+   "gold": [
+    "Disease: hemorrhagic cystitis"
+   ],
+   "llama_missed": [],
+   "llama_extra": [
+    "Chemical: urotoxic"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-149",
+   "text": "This side effect of IFO raises the requirement for the co - administration with sodium 2-sulfanylethanesulfonate ( Mesna ) aiming to avoid or minimize this effect .",
+   "gold": [
+    "Chemical: IFO",
+    "Chemical: sodium 2-sulfanylethanesulfonate",
+    "Chemical: Mesna"
+   ],
+   "llama_missed": [
+    "Chemical: sodium 2-sulfanylethanesulfonate"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-151",
+   "text": "Cytogenetic markers for sister chromatid exchanges ( SCEs ), proliferation rate index ( PRI ) and Mitotic Index were recorded .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: SCEs",
+    "Disease: Mitotic Index"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-155",
+   "text": "Risk factors and predictors of levodopa - induced dyskinesia among multiethnic Malaysians with Parkinson's disease .",
+   "gold": [
+    "Chemical: levodopa",
+    "Disease: dyskinesia",
+    "Disease: Parkinson's disease"
+   ],
+   "llama_missed": [
+    "Disease: dyskinesia"
+   ],
+   "llama_extra": []
+  },
+  {
+   "id": "bc5cdr-test-167",
+   "text": "The median disease duration was 6 ( 7 ) years .",
+   "gold": [],
+   "llama_missed": [],
+   "llama_extra": [
+    "Disease: disease"
+   ]
+  },
+  {
+   "id": "bc5cdr-test-192",
+   "text": "Incidence of postoperative delirium is high even in a population without known risk factors .",
+   "gold": [
+    "Disease: postoperative delirium"
+   ],
+   "llama_missed": [
+    "Disease: postoperative delirium"
+   ],
+   "llama_extra": [
+    "Disease: delirium"
+   ]
+  }
+ ]
+}

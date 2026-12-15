@@ -37,11 +37,13 @@ def load_sentences():
 
 @lru_cache(maxsize=None)
 def sentences():
+    """BC5CDR test sentences in corpus order (cached)."""
     return load_sentences()
 
 
 @lru_cache(maxsize=None)
 def gold_by_id():
+    """Gold entity spans [(type, start, end)] for every test sentence, keyed by sentence id."""
     return {s["id"]: bio_to_spans(s["tags"]) for s in sentences()}
 
 
@@ -112,6 +114,7 @@ def cost_per_1k(meta):
 
 
 def mean_latency(model_id, n=None):
+    """Mean per-sentence latency in ms over the first n predictions of a run (None if not recorded)."""
     preds = load_run(model_id)[0]
     ids = [s["id"] for s in sentences()[:n]] if n else list(preds)
     lat = [preds[i].latency_ms for i in ids if preds[i].latency_ms is not None]

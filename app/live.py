@@ -66,6 +66,7 @@ def encoder_checkpoints():
 
 
 def encoder_available():
+    """True when torch/transformers are installed and a fine-tuned encoder checkpoint exists."""
     try:
         import torch  # noqa: F401
         import transformers  # noqa: F401
@@ -120,6 +121,7 @@ def _llm_model(mid):
 
 
 def _encoder(path):
+    """Load (once) the encoder checkpoint behind a Live-tab key."""
     key = f"enc:{path}"
     if key not in _cache:
         from src.models.encoder import EncoderNER

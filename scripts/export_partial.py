@@ -64,6 +64,7 @@ def export_run(stem, sentences, cache_dir=CACHE_DIR, pred_dir=PRED_DIR):
 
 
 def main():
+    """Export every unfinished test run found in the LLM cache."""
     sentences = _read_jsonl(DATA_DIR / DATASET / "test.jsonl")
     for cfg in sorted(CACHE_DIR.glob(f"*__{DATASET}__test.config.json")):
         stem = cfg.name[: -len(".config.json")]
