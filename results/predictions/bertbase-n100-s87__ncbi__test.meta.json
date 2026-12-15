@@ -1,0 +1,18 @@
+{
+  "model_id": "bertbase-n100-s87",
+  "family": "encoder",
+  "train_size": 100,
+  "seed": 87,
+  "owner": "tanish",
+  "settings": {
+    "checkpoint": "bert-base-cased",
+    "epochs": 20,
+    "lr": 5e-05,
+    "batch_size": 16,
+    "max_length": 256,
+    "fp16": true,
+    "train_time_s": 15.1,
+    "device": "cuda"
+  },
+  "created": "2026-12-14T08:01:21+00:00"
+}

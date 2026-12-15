@@ -1,0 +1,941 @@
+{"id": "ncbi-test-0", "spans": [["Disease", 6, 7], ["Chemical", 8, 9], ["Disease", 13, 14], ["Disease", 15, 17]], "sentence_confidence": 0.585268, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-1", "spans": [["Disease", 0, 1], ["Disease", 2, 3], ["Disease", 4, 5], ["Disease", 11, 12], ["Disease", 13, 15]], "sentence_confidence": 0.533802, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-2", "spans": [["Disease", 3, 4], ["Disease", 6, 8], ["Disease", 24, 25]], "sentence_confidence": 0.499391, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-3", "spans": [["Disease", 2, 3], ["Disease", 8, 9], ["Disease", 10, 13], ["Disease", 14, 15], ["Disease", 21, 23], ["Disease", 28, 29], ["Disease", 30, 32], ["Disease", 47, 48]], "sentence_confidence": 0.487427, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-4", "spans": [["Disease", 20, 21]], "sentence_confidence": 0.998986, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-5", "spans": [], "sentence_confidence": 0.888671, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-6", "spans": [["Chemical", 2, 3], ["Chemical", 4, 5], ["Chemical", 11, 12]], "sentence_confidence": 0.550726, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-7", "spans": [], "sentence_confidence": 0.993924, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-8", "spans": [["Disease", 15, 16], ["Disease", 23, 24]], "sentence_confidence": 0.978409, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-9", "spans": [["Disease", 9, 10], ["Disease", 17, 18], ["Disease", 19, 21], ["Disease", 24, 25]], "sentence_confidence": 0.515154, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-10", "spans": [["Chemical", 22, 23], ["Disease", 28, 29], ["Disease", 40, 41], ["Disease", 42, 43], ["Chemical", 46, 47], ["Disease", 50, 51]], "sentence_confidence": 0.810231, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-11", "spans": [["Chemical", 12, 13]], "sentence_confidence": 0.959653, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-12", "spans": [["Disease", 0, 2]], "sentence_confidence": 0.930852, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-13", "spans": [["Disease", 0, 2], ["Disease", 3, 4], ["Disease", 9, 11]], "sentence_confidence": 0.940086, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-14", "spans": [["Chemical", 9, 10], ["Chemical", 34, 35], ["Chemical", 42, 43], ["Chemical", 57, 58]], "sentence_confidence": 0.815567, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-15", "spans": [], "sentence_confidence": 0.905611, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-16", "spans": [["Chemical", 13, 14], ["Chemical", 17, 18]], "sentence_confidence": 0.759322, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-17", "spans": [["Chemical", 17, 18]], "sentence_confidence": 0.614942, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-18", "spans": [["Chemical", 10, 11], ["Chemical", 23, 24]], "sentence_confidence": 0.767833, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-19", "spans": [["Chemical", 7, 8]], "sentence_confidence": 0.994558, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-20", "spans": [["Disease", 9, 10], ["Disease", 10, 11]], "sentence_confidence": 0.77119, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-21", "spans": [["Disease", 5, 6], ["Disease", 6, 7], ["Disease", 8, 9]], "sentence_confidence": 0.853357, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-22", "spans": [["Disease", 8, 9]], "sentence_confidence": 0.999571, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-23", "spans": [["Disease", 16, 17], ["Disease", 17, 18]], "sentence_confidence": 0.623021, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-24", "spans": [["Disease", 15, 17], ["Disease", 18, 19], ["Chemical", 20, 21]], "sentence_confidence": 0.500244, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-25", "spans": [], "sentence_confidence": 0.999263, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-26", "spans": [], "sentence_confidence": 0.96949, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-27", "spans": [["Chemical", 13, 14]], "sentence_confidence": 0.993491, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-28", "spans": [["Chemical", 10, 11], ["Chemical", 28, 29]], "sentence_confidence": 0.997832, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-29", "spans": [], "sentence_confidence": 0.995207, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-30", "spans": [], "sentence_confidence": 0.753123, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-31", "spans": [], "sentence_confidence": 0.986402, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-32", "spans": [], "sentence_confidence": 0.999761, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-33", "spans": [["Disease", 4, 5]], "sentence_confidence": 0.608, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-34", "spans": [["Disease", 20, 22], ["Disease", 27, 29]], "sentence_confidence": 0.991928, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-35", "spans": [["Disease", 12, 13]], "sentence_confidence": 0.999244, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-36", "spans": [], "sentence_confidence": 0.963338, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-37", "spans": [], "sentence_confidence": 0.998336, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-38", "spans": [], "sentence_confidence": 0.999906, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-39", "spans": [], "sentence_confidence": 0.845101, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-40", "spans": [["Disease", 13, 15]], "sentence_confidence": 0.99012, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-41", "spans": [["Chemical", 0, 1], ["Disease", 10, 11]], "sentence_confidence": 0.971441, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-42", "spans": [["Disease", 8, 9]], "sentence_confidence": 0.998136, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-43", "spans": [["Disease", 10, 11]], "sentence_confidence": 0.978145, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-44", "spans": [], "sentence_confidence": 0.910524, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-45", "spans": [["Chemical", 24, 25]], "sentence_confidence": 0.924987, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-46", "spans": [["Disease", 1, 3], ["Chemical", 8, 9], ["Chemical", 21, 22]], "sentence_confidence": 0.521686, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-47", "spans": [["Chemical", 15, 16]], "sentence_confidence": 0.704559, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-48", "spans": [["Chemical", 7, 8], ["Chemical", 25, 26], ["Chemical", 31, 32]], "sentence_confidence": 0.838305, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-49", "spans": [["Disease", 10, 11], ["Disease", 11, 12], ["Disease", 13, 14], ["Disease", 16, 17], ["Disease", 37, 39], ["Chemical", 54, 55]], "sentence_confidence": 0.987059, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-50", "spans": [["Disease", 20, 21], ["Disease", 22, 23], ["Disease", 23, 24]], "sentence_confidence": 0.539283, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-51", "spans": [["Disease", 2, 3], ["Disease", 3, 4], ["Disease", 12, 13]], "sentence_confidence": 0.970242, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-52", "spans": [["Disease", 14, 16], ["Disease", 17, 18]], "sentence_confidence": 0.850105, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-53", "spans": [["Disease", 3, 4], ["Disease", 12, 14]], "sentence_confidence": 0.70598, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-54", "spans": [["Disease", 11, 12]], "sentence_confidence": 0.997478, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-55", "spans": [["Disease", 0, 1], ["Chemical", 3, 4], ["Chemical", 12, 13]], "sentence_confidence": 0.382645, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-56", "spans": [["Disease", 22, 23]], "sentence_confidence": 0.962348, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-57", "spans": [], "sentence_confidence": 0.843248, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-58", "spans": [["Disease", 9, 10], ["Disease", 15, 16], ["Chemical", 25, 26], ["Chemical", 30, 31]], "sentence_confidence": 0.527447, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-59", "spans": [["Disease", 17, 18]], "sentence_confidence": 0.740719, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-60", "spans": [], "sentence_confidence": 0.999866, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-61", "spans": [["Disease", 3, 4], ["Disease", 15, 16]], "sentence_confidence": 0.948078, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-62", "spans": [["Chemical", 0, 1], ["Disease", 13, 14]], "sentence_confidence": 0.868562, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-63", "spans": [], "sentence_confidence": 0.977489, "latency_ms": 4.902162390624909, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-64", "spans": [["Disease", 14, 18], ["Disease", 26, 27]], "sentence_confidence": 0.986624, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-65", "spans": [], "sentence_confidence": 0.980031, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-66", "spans": [], "sentence_confidence": 0.8644, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-67", "spans": [], "sentence_confidence": 0.84232, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-68", "spans": [["Chemical", 11, 12]], "sentence_confidence": 0.728614, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-69", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.560451, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-70", "spans": [["Chemical", 5, 6]], "sentence_confidence": 0.870074, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-71", "spans": [], "sentence_confidence": 0.562751, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-72", "spans": [], "sentence_confidence": 0.95877, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-73", "spans": [["Chemical", 7, 8], ["Chemical", 14, 15], ["Disease", 19, 21]], "sentence_confidence": 0.569722, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-74", "spans": [], "sentence_confidence": 0.967149, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-75", "spans": [["Disease", 6, 7], ["Disease", 8, 9]], "sentence_confidence": 0.977991, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-76", "spans": [["Chemical", 4, 5]], "sentence_confidence": 0.723966, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-77", "spans": [["Chemical", 12, 13]], "sentence_confidence": 0.638046, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-78", "spans": [], "sentence_confidence": 0.982314, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-79", "spans": [], "sentence_confidence": 0.841862, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-80", "spans": [], "sentence_confidence": 0.996958, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-81", "spans": [], "sentence_confidence": 0.916142, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-82", "spans": [["Chemical", 9, 10]], "sentence_confidence": 0.939712, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-83", "spans": [["Chemical", 13, 14], ["Disease", 28, 29], ["Disease", 30, 31]], "sentence_confidence": 0.756192, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-84", "spans": [["Disease", 2, 3], ["Disease", 3, 5], ["Chemical", 11, 12], ["Chemical", 17, 18]], "sentence_confidence": 0.780145, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-85", "spans": [["Disease", 2, 3], ["Disease", 3, 5], ["Disease", 6, 7], ["Disease", 11, 12], ["Chemical", 31, 33], ["Chemical", 34, 35]], "sentence_confidence": 0.818484, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-86", "spans": [["Disease", 11, 13]], "sentence_confidence": 0.711724, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-87", "spans": [["Chemical", 8, 9], ["Chemical", 10, 12], ["Chemical", 13, 14], ["Disease", 21, 22]], "sentence_confidence": 0.512453, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-88", "spans": [["Chemical", 28, 29], ["Chemical", 37, 38], ["Chemical", 39, 40]], "sentence_confidence": 0.776481, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-89", "spans": [], "sentence_confidence": 0.999058, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-90", "spans": [], "sentence_confidence": 0.799703, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-91", "spans": [["Disease", 11, 12], ["Disease", 20, 21]], "sentence_confidence": 0.698296, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-92", "spans": [["Chemical", 3, 4], ["Chemical", 5, 6], ["Disease", 8, 10]], "sentence_confidence": 0.938799, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-93", "spans": [["Disease", 0, 1], ["Disease", 1, 3], ["Disease", 7, 8], ["Disease", 8, 9], ["Disease", 29, 30]], "sentence_confidence": 0.588954, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-94", "spans": [["Disease", 10, 11], ["Disease", 17, 19]], "sentence_confidence": 0.657383, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-95", "spans": [["Disease", 17, 18]], "sentence_confidence": 0.558217, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-96", "spans": [["Disease", 2, 3], ["Chemical", 6, 7], ["Chemical", 8, 9], ["Disease", 29, 30]], "sentence_confidence": 0.688334, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-97", "spans": [["Disease", 3, 5]], "sentence_confidence": 0.993739, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-98", "spans": [], "sentence_confidence": 0.956605, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-99", "spans": [["Chemical", 15, 16], ["Chemical", 17, 18], ["Disease", 28, 30]], "sentence_confidence": 0.851617, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-100", "spans": [["Disease", 6, 8]], "sentence_confidence": 0.995723, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-101", "spans": [["Disease", 5, 7], ["Disease", 8, 9], ["Disease", 28, 29]], "sentence_confidence": 0.997813, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-102", "spans": [], "sentence_confidence": 0.999887, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-103", "spans": [["Disease", 5, 6]], "sentence_confidence": 0.988992, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-104", "spans": [], "sentence_confidence": 0.999786, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-105", "spans": [], "sentence_confidence": 0.999926, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-106", "spans": [["Disease", 41, 42]], "sentence_confidence": 0.653813, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-107", "spans": [["Chemical", 8, 9], ["Chemical", 10, 11], ["Chemical", 12, 13], ["Disease", 18, 19]], "sentence_confidence": 0.526931, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-108", "spans": [["Disease", 0, 1], ["Disease", 3, 4], ["Disease", 10, 13], ["Chemical", 19, 20], ["Chemical", 21, 26], ["Disease", 28, 29]], "sentence_confidence": 0.565994, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-109", "spans": [], "sentence_confidence": 0.87609, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-110", "spans": [], "sentence_confidence": 0.992015, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-111", "spans": [], "sentence_confidence": 0.999845, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-112", "spans": [], "sentence_confidence": 0.999918, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-113", "spans": [], "sentence_confidence": 0.984969, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-114", "spans": [], "sentence_confidence": 0.999894, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-115", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.538729, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-116", "spans": [["Chemical", 4, 5], ["Chemical", 23, 24]], "sentence_confidence": 0.899213, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-117", "spans": [], "sentence_confidence": 0.969361, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-118", "spans": [["Chemical", 4, 5], ["Disease", 9, 13]], "sentence_confidence": 0.629335, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-119", "spans": [["Disease", 7, 9], ["Disease", 9, 11], ["Chemical", 13, 14]], "sentence_confidence": 0.584893, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-120", "spans": [["Disease", 7, 9], ["Disease", 13, 14], ["Disease", 15, 17]], "sentence_confidence": 0.85623, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-121", "spans": [], "sentence_confidence": 0.999582, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-122", "spans": [["Disease", 12, 13]], "sentence_confidence": 0.983339, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-123", "spans": [["Disease", 4, 5]], "sentence_confidence": 0.996644, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-124", "spans": [], "sentence_confidence": 0.999892, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-125", "spans": [], "sentence_confidence": 0.999882, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-126", "spans": [], "sentence_confidence": 0.999807, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-127", "spans": [["Disease", 12, 13], ["Disease", 14, 16]], "sentence_confidence": 0.601641, "latency_ms": 4.41019810937604, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-128", "spans": [["Disease", 4, 6]], "sentence_confidence": 0.755873, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-129", "spans": [["Disease", 8, 11], ["Disease", 12, 13]], "sentence_confidence": 0.979097, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-130", "spans": [["Disease", 14, 16]], "sentence_confidence": 0.973858, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-131", "spans": [["Disease", 3, 5], ["Disease", 5, 7]], "sentence_confidence": 0.782436, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-132", "spans": [["Chemical", 7, 8]], "sentence_confidence": 0.809734, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-133", "spans": [["Chemical", 8, 9]], "sentence_confidence": 0.984546, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-134", "spans": [["Chemical", 9, 10]], "sentence_confidence": 0.94407, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-135", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.754479, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-136", "spans": [["Chemical", 7, 8], ["Chemical", 27, 28]], "sentence_confidence": 0.78, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-137", "spans": [["Disease", 31, 32]], "sentence_confidence": 0.948868, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-138", "spans": [["Chemical", 7, 8], ["Chemical", 16, 17]], "sentence_confidence": 0.929147, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-139", "spans": [["Disease", 8, 11]], "sentence_confidence": 0.997684, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-140", "spans": [["Disease", 10, 13], ["Disease", 19, 20], ["Disease", 21, 23]], "sentence_confidence": 0.444816, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-141", "spans": [["Disease", 26, 28]], "sentence_confidence": 0.866442, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-142", "spans": [["Chemical", 22, 23]], "sentence_confidence": 0.773736, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-143", "spans": [], "sentence_confidence": 0.989577, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-144", "spans": [["Disease", 29, 30]], "sentence_confidence": 0.999096, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-145", "spans": [["Chemical", 3, 6]], "sentence_confidence": 0.801285, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-146", "spans": [["Chemical", 2, 4], ["Chemical", 5, 7], ["Disease", 17, 18], ["Chemical", 28, 30], ["Disease", 37, 41], ["Disease", 42, 43]], "sentence_confidence": 0.532559, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-147", "spans": [["Disease", 4, 5], ["Chemical", 5, 6]], "sentence_confidence": 0.660727, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-148", "spans": [], "sentence_confidence": 0.999883, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-149", "spans": [["Chemical", 5, 6], ["Chemical", 12, 14], ["Chemical", 19, 20]], "sentence_confidence": 0.491386, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-150", "spans": [["Disease", 15, 16]], "sentence_confidence": 0.692162, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-151", "spans": [["Chemical", 17, 19]], "sentence_confidence": 0.934139, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-152", "spans": [["Disease", 13, 14]], "sentence_confidence": 0.977292, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-153", "spans": [["Disease", 7, 9], ["Disease", 21, 22], ["Disease", 27, 29]], "sentence_confidence": 0.413037, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-154", "spans": [["Disease", 1, 2]], "sentence_confidence": 0.980828, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-155", "spans": [["Disease", 27, 29]], "sentence_confidence": 0.870299, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-156", "spans": [], "sentence_confidence": 0.852755, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-157", "spans": [], "sentence_confidence": 0.999813, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-158", "spans": [], "sentence_confidence": 0.873572, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-159", "spans": [], "sentence_confidence": 0.868489, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-160", "spans": [["Chemical", 10, 11], ["Disease", 14, 15]], "sentence_confidence": 0.638671, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-161", "spans": [], "sentence_confidence": 0.569408, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-162", "spans": [["Disease", 5, 6], ["Chemical", 13, 14]], "sentence_confidence": 0.518293, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-163", "spans": [["Chemical", 5, 6], ["Disease", 9, 10]], "sentence_confidence": 0.672441, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-164", "spans": [["Disease", 3, 4]], "sentence_confidence": 0.935438, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-165", "spans": [["Disease", 15, 16]], "sentence_confidence": 0.975087, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-166", "spans": [["Disease", 9, 10]], "sentence_confidence": 0.98723, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-167", "spans": [["Chemical", 3, 4], ["Chemical", 13, 14]], "sentence_confidence": 0.636992, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-168", "spans": [], "sentence_confidence": 0.98671, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-169", "spans": [["Disease", 14, 15], ["Disease", 25, 26]], "sentence_confidence": 0.744615, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-170", "spans": [["Disease", 12, 14]], "sentence_confidence": 0.998464, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-171", "spans": [["Disease", 4, 6], ["Disease", 7, 8]], "sentence_confidence": 0.993098, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-172", "spans": [["Chemical", 7, 8], ["Disease", 25, 27]], "sentence_confidence": 0.661078, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-173", "spans": [], "sentence_confidence": 0.532796, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-174", "spans": [], "sentence_confidence": 0.796011, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-175", "spans": [["Disease", 12, 13], ["Disease", 24, 26]], "sentence_confidence": 0.615434, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-176", "spans": [], "sentence_confidence": 0.999773, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-177", "spans": [], "sentence_confidence": 0.950952, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-178", "spans": [["Chemical", 0, 1]], "sentence_confidence": 0.793564, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-179", "spans": [["Chemical", 0, 1], ["Chemical", 2, 3], ["Disease", 7, 9], ["Chemical", 9, 10], ["Disease", 10, 11], ["Chemical", 19, 20], ["Chemical", 21, 22]], "sentence_confidence": 0.565441, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-180", "spans": [["Disease", 0, 1]], "sentence_confidence": 0.654194, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-181", "spans": [], "sentence_confidence": 0.683475, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-182", "spans": [["Disease", 4, 5]], "sentence_confidence": 0.782873, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-183", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.997958, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-184", "spans": [["Disease", 6, 7], ["Disease", 8, 9]], "sentence_confidence": 0.752444, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-185", "spans": [["Disease", 1, 2], ["Disease", 3, 4], ["Chemical", 5, 6], ["Disease", 24, 25], ["Disease", 35, 36], ["Disease", 43, 44]], "sentence_confidence": 0.503613, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-186", "spans": [["Chemical", 10, 11], ["Disease", 16, 17]], "sentence_confidence": 0.908287, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-187", "spans": [], "sentence_confidence": 0.955343, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-188", "spans": [["Chemical", 12, 13], ["Disease", 15, 17]], "sentence_confidence": 0.803929, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-189", "spans": [], "sentence_confidence": 0.959143, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-190", "spans": [["Disease", 18, 19], ["Disease", 19, 20], ["Disease", 31, 32]], "sentence_confidence": 0.869989, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-191", "spans": [["Disease", 0, 1], ["Disease", 2, 3]], "sentence_confidence": 0.989118, "latency_ms": 5.383476093751227, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-192", "spans": [["Disease", 11, 12], ["Disease", 15, 17], ["Disease", 31, 32], ["Disease", 33, 34]], "sentence_confidence": 0.651922, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-193", "spans": [], "sentence_confidence": 0.998841, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-194", "spans": [], "sentence_confidence": 0.999599, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-195", "spans": [], "sentence_confidence": 0.997837, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-196", "spans": [], "sentence_confidence": 0.98146, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-197", "spans": [], "sentence_confidence": 0.915978, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-198", "spans": [], "sentence_confidence": 0.929686, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-199", "spans": [], "sentence_confidence": 0.970771, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-200", "spans": [["Disease", 5, 6]], "sentence_confidence": 0.909961, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-201", "spans": [["Disease", 11, 12], ["Disease", 20, 23], ["Disease", 27, 31], ["Disease", 32, 33], ["Disease", 35, 37]], "sentence_confidence": 0.876126, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-202", "spans": [["Disease", 20, 21]], "sentence_confidence": 0.747617, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-203", "spans": [], "sentence_confidence": 0.999895, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-204", "spans": [["Disease", 9, 10]], "sentence_confidence": 0.913541, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-205", "spans": [["Chemical", 12, 13], ["Disease", 22, 23]], "sentence_confidence": 0.520011, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-206", "spans": [], "sentence_confidence": 0.994858, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-207", "spans": [["Chemical", 1, 2], ["Chemical", 7, 8], ["Disease", 19, 20]], "sentence_confidence": 0.58973, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-208", "spans": [["Disease", 27, 28]], "sentence_confidence": 0.936698, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-209", "spans": [["Chemical", 10, 11], ["Chemical", 13, 14], ["Disease", 17, 18]], "sentence_confidence": 0.502756, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-210", "spans": [["Disease", 0, 1], ["Disease", 2, 3], ["Disease", 9, 10]], "sentence_confidence": 0.682796, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-211", "spans": [["Disease", 10, 11], ["Disease", 14, 16], ["Chemical", 39, 40]], "sentence_confidence": 0.636996, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-212", "spans": [["Disease", 1, 3], ["Disease", 10, 12], ["Chemical", 17, 18], ["Disease", 20, 21], ["Disease", 26, 27]], "sentence_confidence": 0.90129, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-213", "spans": [["Disease", 6, 7], ["Disease", 16, 17], ["Chemical", 19, 20], ["Disease", 30, 31], ["Disease", 36, 38]], "sentence_confidence": 0.599314, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-214", "spans": [["Chemical", 0, 1], ["Chemical", 16, 17], ["Disease", 22, 23], ["Disease", 24, 26]], "sentence_confidence": 0.8264, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-215", "spans": [["Disease", 3, 4], ["Disease", 5, 7], ["Disease", 18, 19]], "sentence_confidence": 0.491299, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-216", "spans": [["Chemical", 10, 11], ["Disease", 16, 17], ["Disease", 18, 20]], "sentence_confidence": 0.859389, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-217", "spans": [["Chemical", 3, 4]], "sentence_confidence": 0.92002, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-218", "spans": [], "sentence_confidence": 0.999847, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-219", "spans": [["Chemical", 6, 7], ["Chemical", 9, 10], ["Chemical", 30, 31]], "sentence_confidence": 0.967221, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-220", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.99778, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-221", "spans": [], "sentence_confidence": 0.999791, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-222", "spans": [], "sentence_confidence": 0.989267, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-223", "spans": [["Chemical", 6, 7], ["Chemical", 71, 72]], "sentence_confidence": 0.978617, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-224", "spans": [["Chemical", 4, 5], ["Disease", 13, 15]], "sentence_confidence": 0.81019, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-225", "spans": [["Disease", 5, 7], ["Disease", 13, 16], ["Disease", 19, 20], ["Disease", 21, 23], ["Disease", 24, 25], ["Disease", 25, 26], ["Disease", 28, 29]], "sentence_confidence": 0.669623, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-226", "spans": [["Disease", 0, 2]], "sentence_confidence": 0.482032, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-227", "spans": [["Disease", 11, 13]], "sentence_confidence": 0.616989, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-228", "spans": [], "sentence_confidence": 0.998285, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-229", "spans": [], "sentence_confidence": 0.948796, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-230", "spans": [["Disease", 2, 3]], "sentence_confidence": 0.505698, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-231", "spans": [["Chemical", 20, 22]], "sentence_confidence": 0.499127, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-232", "spans": [], "sentence_confidence": 0.999869, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-233", "spans": [], "sentence_confidence": 0.9574, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-234", "spans": [], "sentence_confidence": 0.999855, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-235", "spans": [], "sentence_confidence": 0.987487, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-236", "spans": [["Chemical", 1, 2], ["Disease", 7, 8]], "sentence_confidence": 0.995014, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-237", "spans": [["Chemical", 8, 9], ["Disease", 17, 18]], "sentence_confidence": 0.835979, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-238", "spans": [], "sentence_confidence": 0.949244, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-239", "spans": [["Disease", 11, 12]], "sentence_confidence": 0.998998, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-240", "spans": [["Disease", 8, 9]], "sentence_confidence": 0.999337, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-241", "spans": [["Disease", 15, 16], ["Disease", 43, 44]], "sentence_confidence": 0.955715, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-242", "spans": [["Chemical", 11, 12], ["Chemical", 62, 63]], "sentence_confidence": 0.501973, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-243", "spans": [["Chemical", 12, 13]], "sentence_confidence": 0.644592, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-244", "spans": [], "sentence_confidence": 0.99752, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-245", "spans": [["Disease", 11, 12], ["Disease", 19, 20]], "sentence_confidence": 0.556058, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-246", "spans": [["Disease", 5, 6]], "sentence_confidence": 0.999507, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-247", "spans": [["Disease", 5, 6], ["Disease", 7, 8], ["Disease", 22, 23], ["Disease", 24, 25], ["Disease", 27, 29]], "sentence_confidence": 0.832649, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-248", "spans": [["Disease", 10, 11], ["Disease", 12, 13]], "sentence_confidence": 0.515478, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-249", "spans": [], "sentence_confidence": 0.998777, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-250", "spans": [["Disease", 29, 31]], "sentence_confidence": 0.998211, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-251", "spans": [], "sentence_confidence": 0.999605, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-252", "spans": [["Disease", 18, 19], ["Disease", 20, 21], ["Disease", 22, 24], ["Disease", 25, 27], ["Disease", 29, 31]], "sentence_confidence": 0.563892, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-253", "spans": [], "sentence_confidence": 0.999802, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-254", "spans": [], "sentence_confidence": 0.999062, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-255", "spans": [["Disease", 6, 8]], "sentence_confidence": 0.896176, "latency_ms": 8.920046812502136, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-256", "spans": [["Disease", 32, 34]], "sentence_confidence": 0.985373, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-257", "spans": [], "sentence_confidence": 0.999786, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-258", "spans": [], "sentence_confidence": 0.973265, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-259", "spans": [], "sentence_confidence": 0.99956, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-260", "spans": [["Disease", 10, 11]], "sentence_confidence": 0.921187, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-261", "spans": [], "sentence_confidence": 0.868892, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-262", "spans": [["Disease", 1, 2], ["Chemical", 7, 8]], "sentence_confidence": 0.601816, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-263", "spans": [["Disease", 12, 13], ["Chemical", 14, 15]], "sentence_confidence": 0.692109, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-264", "spans": [], "sentence_confidence": 0.871985, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-265", "spans": [], "sentence_confidence": 0.684792, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-266", "spans": [["Chemical", 11, 12]], "sentence_confidence": 0.839974, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-267", "spans": [], "sentence_confidence": 0.876947, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-268", "spans": [["Chemical", 1, 2]], "sentence_confidence": 0.870761, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-269", "spans": [["Chemical", 5, 6], ["Chemical", 26, 27]], "sentence_confidence": 0.969073, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-270", "spans": [["Chemical", 2, 3], ["Chemical", 21, 22]], "sentence_confidence": 0.578103, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-271", "spans": [], "sentence_confidence": 0.873464, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-272", "spans": [["Chemical", 18, 19]], "sentence_confidence": 0.949413, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-273", "spans": [["Chemical", 17, 18]], "sentence_confidence": 0.967804, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-274", "spans": [["Chemical", 7, 8], ["Chemical", 14, 15], ["Disease", 39, 40]], "sentence_confidence": 0.82148, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-275", "spans": [], "sentence_confidence": 0.965024, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-276", "spans": [["Chemical", 8, 9], ["Disease", 21, 23], ["Disease", 34, 36]], "sentence_confidence": 0.87738, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-277", "spans": [], "sentence_confidence": 0.998228, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-278", "spans": [], "sentence_confidence": 0.999898, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-279", "spans": [], "sentence_confidence": 0.999798, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-280", "spans": [], "sentence_confidence": 0.999627, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-281", "spans": [], "sentence_confidence": 0.735501, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-282", "spans": [], "sentence_confidence": 0.928676, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-283", "spans": [["Chemical", 13, 14]], "sentence_confidence": 0.969289, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-284", "spans": [["Disease", 8, 10], ["Disease", 11, 12], ["Disease", 13, 15], ["Disease", 17, 19], ["Chemical", 20, 21], ["Chemical", 21, 22]], "sentence_confidence": 0.600168, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-285", "spans": [["Disease", 1, 2], ["Chemical", 4, 5]], "sentence_confidence": 0.998424, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-286", "spans": [["Chemical", 12, 13], ["Disease", 28, 29]], "sentence_confidence": 0.9202, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-287", "spans": [["Chemical", 1, 2], ["Disease", 13, 14], ["Disease", 15, 17], ["Disease", 23, 24], ["Disease", 26, 28], ["Disease", 29, 31], ["Disease", 32, 34]], "sentence_confidence": 0.541822, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-288", "spans": [["Chemical", 3, 4], ["Disease", 12, 14], ["Disease", 14, 16], ["Disease", 17, 18], ["Disease", 23, 24], ["Disease", 25, 26], ["Disease", 30, 31], ["Disease", 32, 33], ["Disease", 34, 36]], "sentence_confidence": 0.486891, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-289", "spans": [["Chemical", 13, 14]], "sentence_confidence": 0.5994, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-290", "spans": [], "sentence_confidence": 0.991172, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-291", "spans": [["Chemical", 9, 10]], "sentence_confidence": 0.524239, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-292", "spans": [], "sentence_confidence": 0.628141, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-293", "spans": [], "sentence_confidence": 0.999919, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-294", "spans": [], "sentence_confidence": 0.753756, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-295", "spans": [], "sentence_confidence": 0.997432, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-296", "spans": [["Chemical", 13, 14]], "sentence_confidence": 0.947103, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-297", "spans": [], "sentence_confidence": 0.999141, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-298", "spans": [], "sentence_confidence": 0.999884, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-299", "spans": [["Disease", 13, 15]], "sentence_confidence": 0.998764, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-300", "spans": [["Chemical", 11, 12], ["Disease", 17, 18], ["Disease", 24, 25]], "sentence_confidence": 0.584568, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-301", "spans": [["Chemical", 15, 16], ["Disease", 18, 21]], "sentence_confidence": 0.954631, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-302", "spans": [], "sentence_confidence": 0.997647, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-303", "spans": [], "sentence_confidence": 0.999808, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-304", "spans": [["Chemical", 7, 8]], "sentence_confidence": 0.777108, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-305", "spans": [["Chemical", 2, 3], ["Chemical", 5, 6], ["Disease", 21, 23]], "sentence_confidence": 0.833554, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-306", "spans": [["Chemical", 8, 9], ["Disease", 15, 16], ["Disease", 18, 20]], "sentence_confidence": 0.961191, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-307", "spans": [], "sentence_confidence": 0.998745, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-308", "spans": [["Disease", 29, 30]], "sentence_confidence": 0.971041, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-309", "spans": [], "sentence_confidence": 0.998422, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-310", "spans": [], "sentence_confidence": 0.991248, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-311", "spans": [["Chemical", 0, 1]], "sentence_confidence": 0.670858, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-312", "spans": [["Chemical", 2, 3], ["Disease", 7, 8], ["Disease", 16, 18], ["Disease", 21, 22], ["Disease", 26, 27], ["Disease", 31, 33]], "sentence_confidence": 0.912547, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-313", "spans": [["Disease", 10, 11], ["Chemical", 13, 14]], "sentence_confidence": 0.991098, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-314", "spans": [["Chemical", 6, 7]], "sentence_confidence": 0.957966, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-315", "spans": [], "sentence_confidence": 0.999838, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-316", "spans": [], "sentence_confidence": 0.549905, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-317", "spans": [], "sentence_confidence": 0.856189, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-318", "spans": [], "sentence_confidence": 0.996622, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-319", "spans": [["Disease", 12, 14]], "sentence_confidence": 0.982782, "latency_ms": 5.102256937501437, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-320", "spans": [["Disease", 1, 3]], "sentence_confidence": 0.922233, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-321", "spans": [["Disease", 8, 10], ["Disease", 28, 30], ["Disease", 35, 36]], "sentence_confidence": 0.703295, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-322", "spans": [["Disease", 9, 11], ["Disease", 12, 13]], "sentence_confidence": 0.703705, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-323", "spans": [["Disease", 2, 3]], "sentence_confidence": 0.774845, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-324", "spans": [["Disease", 8, 9], ["Disease", 10, 12], ["Chemical", 16, 17], ["Chemical", 27, 28]], "sentence_confidence": 0.656951, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-325", "spans": [["Disease", 10, 12], ["Chemical", 15, 16]], "sentence_confidence": 0.843795, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-326", "spans": [["Disease", 23, 24], ["Disease", 24, 26]], "sentence_confidence": 0.812856, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-327", "spans": [], "sentence_confidence": 0.706402, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-328", "spans": [["Disease", 4, 5], ["Chemical", 7, 8]], "sentence_confidence": 0.535928, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-329", "spans": [], "sentence_confidence": 0.999903, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-330", "spans": [], "sentence_confidence": 0.967868, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-331", "spans": [["Disease", 5, 7]], "sentence_confidence": 0.993379, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-332", "spans": [["Disease", 2, 4]], "sentence_confidence": 0.998353, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-333", "spans": [], "sentence_confidence": 0.999901, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-334", "spans": [["Disease", 4, 6]], "sentence_confidence": 0.903022, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-335", "spans": [["Disease", 0, 2], ["Disease", 9, 11]], "sentence_confidence": 0.933416, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-336", "spans": [["Disease", 32, 34], ["Disease", 36, 38], ["Disease", 57, 58], ["Disease", 59, 61], ["Disease", 62, 63]], "sentence_confidence": 0.575302, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-337", "spans": [["Disease", 11, 12]], "sentence_confidence": 0.970874, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-338", "spans": [], "sentence_confidence": 0.992517, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-339", "spans": [], "sentence_confidence": 0.971569, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-340", "spans": [["Disease", 16, 17]], "sentence_confidence": 0.948616, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-341", "spans": [], "sentence_confidence": 0.969213, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-342", "spans": [["Disease", 6, 7], ["Disease", 13, 14], ["Disease", 16, 17]], "sentence_confidence": 0.533307, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-343", "spans": [["Disease", 13, 14], ["Disease", 16, 17], ["Disease", 42, 43], ["Disease", 58, 59]], "sentence_confidence": 0.700787, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-344", "spans": [["Disease", 6, 9]], "sentence_confidence": 0.823435, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-345", "spans": [["Disease", 0, 2]], "sentence_confidence": 0.658662, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-346", "spans": [["Disease", 32, 34]], "sentence_confidence": 0.718528, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-347", "spans": [], "sentence_confidence": 0.999331, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-348", "spans": [["Disease", 13, 15], ["Chemical", 22, 23]], "sentence_confidence": 0.466649, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-349", "spans": [["Chemical", 1, 2], ["Disease", 3, 6], ["Disease", 17, 18], ["Chemical", 24, 25], ["Chemical", 27, 28]], "sentence_confidence": 0.635908, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-350", "spans": [["Chemical", 23, 24]], "sentence_confidence": 0.537212, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-351", "spans": [["Chemical", 3, 4], ["Chemical", 23, 24]], "sentence_confidence": 0.991153, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-352", "spans": [["Disease", 17, 18]], "sentence_confidence": 0.979038, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-353", "spans": [["Disease", 3, 4], ["Chemical", 15, 16]], "sentence_confidence": 0.634122, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-354", "spans": [["Disease", 0, 1], ["Disease", 3, 4], ["Disease", 10, 13], ["Chemical", 19, 20], ["Chemical", 21, 26], ["Disease", 28, 29]], "sentence_confidence": 0.565996, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-355", "spans": [], "sentence_confidence": 0.871251, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-356", "spans": [["Disease", 5, 6]], "sentence_confidence": 0.879865, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-357", "spans": [], "sentence_confidence": 0.999889, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-358", "spans": [], "sentence_confidence": 0.968304, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-359", "spans": [["Disease", 11, 12]], "sentence_confidence": 0.772052, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-360", "spans": [], "sentence_confidence": 0.999396, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-361", "spans": [["Disease", 4, 5]], "sentence_confidence": 0.608387, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-362", "spans": [], "sentence_confidence": 0.994448, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-363", "spans": [], "sentence_confidence": 0.976747, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-364", "spans": [], "sentence_confidence": 0.999904, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-365", "spans": [["Disease", 7, 9]], "sentence_confidence": 0.597284, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-366", "spans": [["Disease", 10, 11], ["Disease", 11, 13]], "sentence_confidence": 0.931136, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-367", "spans": [["Disease", 27, 28], ["Disease", 29, 31], ["Disease", 32, 33], ["Disease", 36, 39], ["Disease", 40, 41], ["Disease", 44, 45], ["Disease", 48, 50], ["Disease", 51, 52]], "sentence_confidence": 0.45038, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-368", "spans": [["Disease", 3, 4]], "sentence_confidence": 0.877907, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-369", "spans": [["Chemical", 11, 12], ["Disease", 18, 19], ["Disease", 23, 25]], "sentence_confidence": 0.577265, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-370", "spans": [], "sentence_confidence": 0.618726, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-371", "spans": [], "sentence_confidence": 0.935224, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-372", "spans": [["Chemical", 4, 5], ["Disease", 11, 12]], "sentence_confidence": 0.807471, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-373", "spans": [], "sentence_confidence": 0.715659, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-374", "spans": [], "sentence_confidence": 0.999235, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-375", "spans": [["Chemical", 15, 16], ["Chemical", 23, 24], ["Disease", 51, 52], ["Chemical", 69, 71]], "sentence_confidence": 0.538047, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-376", "spans": [["Disease", 18, 19]], "sentence_confidence": 0.921851, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-377", "spans": [["Disease", 13, 17]], "sentence_confidence": 0.813424, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-378", "spans": [["Disease", 2, 3]], "sentence_confidence": 0.82836, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-379", "spans": [["Disease", 6, 7]], "sentence_confidence": 0.92958, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-380", "spans": [], "sentence_confidence": 0.65803, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-381", "spans": [], "sentence_confidence": 0.99529, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-382", "spans": [["Chemical", 22, 23]], "sentence_confidence": 0.949804, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-383", "spans": [["Disease", 22, 26]], "sentence_confidence": 0.709742, "latency_ms": 5.955907249997949, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-384", "spans": [["Disease", 3, 4], ["Disease", 8, 9]], "sentence_confidence": 0.501957, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-385", "spans": [["Disease", 12, 13], ["Disease", 20, 21]], "sentence_confidence": 0.619191, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-386", "spans": [], "sentence_confidence": 0.861515, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-387", "spans": [], "sentence_confidence": 0.992028, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-388", "spans": [["Disease", 4, 5], ["Chemical", 6, 7], ["Chemical", 13, 14]], "sentence_confidence": 0.78195, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-389", "spans": [["Chemical", 0, 1], ["Chemical", 12, 13], ["Disease", 14, 16], ["Disease", 17, 18]], "sentence_confidence": 0.665526, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-390", "spans": [["Chemical", 0, 1], ["Chemical", 3, 4], ["Chemical", 13, 14], ["Chemical", 16, 17], ["Chemical", 19, 20], ["Chemical", 21, 22]], "sentence_confidence": 0.875253, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-391", "spans": [], "sentence_confidence": 0.999626, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-392", "spans": [["Chemical", 5, 6], ["Disease", 10, 11], ["Chemical", 16, 17]], "sentence_confidence": 0.794525, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-393", "spans": [], "sentence_confidence": 0.646406, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-394", "spans": [["Chemical", 10, 11], ["Chemical", 24, 25], ["Chemical", 26, 27], ["Chemical", 35, 36], ["Chemical", 37, 38]], "sentence_confidence": 0.500787, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-395", "spans": [["Chemical", 11, 12], ["Disease", 17, 19]], "sentence_confidence": 0.536133, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-396", "spans": [["Chemical", 16, 17], ["Disease", 35, 37]], "sentence_confidence": 0.582608, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-397", "spans": [], "sentence_confidence": 0.945741, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-398", "spans": [], "sentence_confidence": 0.999836, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-399", "spans": [], "sentence_confidence": 0.99615, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-400", "spans": [["Chemical", 19, 20], ["Disease", 28, 30]], "sentence_confidence": 0.690297, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-401", "spans": [["Disease", 11, 13]], "sentence_confidence": 0.932605, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-402", "spans": [["Disease", 0, 2], ["Disease", 3, 4]], "sentence_confidence": 0.969947, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-403", "spans": [["Chemical", 3, 4]], "sentence_confidence": 0.737448, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-404", "spans": [["Chemical", 11, 12], ["Chemical", 16, 17]], "sentence_confidence": 0.660153, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-405", "spans": [["Chemical", 0, 1], ["Chemical", 11, 13], ["Chemical", 14, 15]], "sentence_confidence": 0.989827, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-406", "spans": [], "sentence_confidence": 0.74957, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-407", "spans": [["Chemical", 7, 8], ["Chemical", 14, 15]], "sentence_confidence": 0.9115, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-408", "spans": [["Chemical", 12, 13], ["Chemical", 14, 15], ["Disease", 23, 26]], "sentence_confidence": 0.570923, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-409", "spans": [["Disease", 1, 2], ["Disease", 2, 4], ["Disease", 5, 6], ["Disease", 11, 12], ["Chemical", 19, 21], ["Chemical", 22, 23], ["Chemical", 27, 28], ["Chemical", 32, 33]], "sentence_confidence": 0.564262, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-410", "spans": [["Chemical", 9, 10]], "sentence_confidence": 0.955346, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-411", "spans": [], "sentence_confidence": 0.572344, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-412", "spans": [["Chemical", 12, 13], ["Chemical", 16, 17]], "sentence_confidence": 0.911008, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-413", "spans": [], "sentence_confidence": 0.67609, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-414", "spans": [["Chemical", 6, 7], ["Chemical", 8, 9], ["Chemical", 13, 14]], "sentence_confidence": 0.520131, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-415", "spans": [["Disease", 3, 4], ["Disease", 5, 7]], "sentence_confidence": 0.698348, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-416", "spans": [["Disease", 8, 9], ["Disease", 10, 12], ["Disease", 19, 20], ["Disease", 21, 23]], "sentence_confidence": 0.677522, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-417", "spans": [], "sentence_confidence": 0.998016, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-418", "spans": [], "sentence_confidence": 0.935357, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-419", "spans": [["Disease", 16, 17], ["Disease", 18, 20]], "sentence_confidence": 0.759102, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-420", "spans": [], "sentence_confidence": 0.999512, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-421", "spans": [["Disease", 20, 22], ["Disease", 23, 24], ["Disease", 26, 28], ["Disease", 29, 31], ["Disease", 32, 33], ["Disease", 34, 35], ["Disease", 37, 39], ["Disease", 41, 42]], "sentence_confidence": 0.611638, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-422", "spans": [], "sentence_confidence": 0.997959, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-423", "spans": [["Disease", 20, 21], ["Disease", 25, 26], ["Disease", 29, 30], ["Disease", 32, 34], ["Disease", 54, 57]], "sentence_confidence": 0.559207, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-424", "spans": [["Chemical", 3, 4], ["Disease", 5, 7]], "sentence_confidence": 0.850813, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-425", "spans": [["Disease", 0, 2], ["Disease", 3, 4], ["Disease", 19, 21], ["Disease", 22, 23], ["Disease", 27, 28]], "sentence_confidence": 0.619411, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-426", "spans": [["Chemical", 3, 4]], "sentence_confidence": 0.619159, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-427", "spans": [], "sentence_confidence": 0.99944, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-428", "spans": [], "sentence_confidence": 0.992157, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-429", "spans": [["Disease", 16, 17], ["Chemical", 42, 43]], "sentence_confidence": 0.849316, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-430", "spans": [], "sentence_confidence": 0.999846, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-431", "spans": [], "sentence_confidence": 0.981162, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-432", "spans": [], "sentence_confidence": 0.99988, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-433", "spans": [["Disease", 1, 2]], "sentence_confidence": 0.864571, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-434", "spans": [["Disease", 0, 1], ["Disease", 4, 6], ["Chemical", 6, 7], ["Disease", 7, 8], ["Chemical", 16, 17], ["Disease", 17, 18], ["Disease", 19, 20], ["Disease", 20, 21]], "sentence_confidence": 0.59899, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-435", "spans": [["Disease", 1, 2], ["Chemical", 27, 28]], "sentence_confidence": 0.50096, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-436", "spans": [["Disease", 1, 2]], "sentence_confidence": 0.993926, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-437", "spans": [], "sentence_confidence": 0.991897, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-438", "spans": [], "sentence_confidence": 0.913287, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-439", "spans": [], "sentence_confidence": 0.998056, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-440", "spans": [], "sentence_confidence": 0.999864, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-441", "spans": [["Disease", 18, 19]], "sentence_confidence": 0.845851, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-442", "spans": [], "sentence_confidence": 0.598999, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-443", "spans": [["Disease", 6, 9]], "sentence_confidence": 0.906192, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-444", "spans": [["Disease", 6, 7], ["Disease", 13, 16], ["Chemical", 17, 18], ["Disease", 23, 26], ["Disease", 27, 28]], "sentence_confidence": 0.5325, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-445", "spans": [["Disease", 0, 1], ["Disease", 10, 11], ["Disease", 16, 18]], "sentence_confidence": 0.507526, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-446", "spans": [], "sentence_confidence": 0.976497, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-447", "spans": [["Chemical", 25, 26]], "sentence_confidence": 0.751735, "latency_ms": 5.243061843749786, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-448", "spans": [], "sentence_confidence": 0.693809, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-449", "spans": [], "sentence_confidence": 0.999746, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-450", "spans": [["Disease", 5, 7]], "sentence_confidence": 0.947581, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-451", "spans": [["Disease", 16, 17]], "sentence_confidence": 0.98817, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-452", "spans": [["Disease", 11, 13], ["Disease", 14, 16]], "sentence_confidence": 0.948343, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-453", "spans": [["Disease", 1, 3]], "sentence_confidence": 0.629871, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-454", "spans": [], "sentence_confidence": 0.661848, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-455", "spans": [["Chemical", 16, 17]], "sentence_confidence": 0.960301, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-456", "spans": [["Chemical", 13, 14]], "sentence_confidence": 0.776491, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-457", "spans": [["Disease", 11, 13]], "sentence_confidence": 0.925638, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-458", "spans": [["Chemical", 3, 4], ["Chemical", 15, 16]], "sentence_confidence": 0.925173, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-459", "spans": [["Chemical", 13, 14]], "sentence_confidence": 0.584985, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-460", "spans": [["Disease", 10, 11], ["Disease", 12, 13], ["Disease", 14, 16]], "sentence_confidence": 0.504742, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-461", "spans": [["Chemical", 23, 24], ["Chemical", 36, 37]], "sentence_confidence": 0.514656, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-462", "spans": [["Chemical", 5, 6], ["Chemical", 17, 18], ["Chemical", 19, 20]], "sentence_confidence": 0.453532, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-463", "spans": [["Disease", 4, 5], ["Disease", 6, 8]], "sentence_confidence": 0.838957, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-464", "spans": [], "sentence_confidence": 0.997878, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-465", "spans": [["Disease", 13, 15], ["Disease", 15, 17], ["Disease", 18, 19]], "sentence_confidence": 0.455452, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-466", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.669727, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-467", "spans": [["Chemical", 6, 7], ["Chemical", 15, 16], ["Disease", 21, 22]], "sentence_confidence": 0.976479, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-468", "spans": [["Chemical", 7, 8], ["Chemical", 20, 21], ["Chemical", 25, 26]], "sentence_confidence": 0.5919, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-469", "spans": [], "sentence_confidence": 0.990337, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-470", "spans": [["Disease", 8, 9], ["Disease", 10, 11]], "sentence_confidence": 0.985153, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-471", "spans": [], "sentence_confidence": 0.999737, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-472", "spans": [["Disease", 13, 14], ["Disease", 14, 17], ["Chemical", 18, 19]], "sentence_confidence": 0.794319, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-473", "spans": [["Disease", 7, 8]], "sentence_confidence": 0.89224, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-474", "spans": [["Disease", 16, 17]], "sentence_confidence": 0.523655, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-475", "spans": [], "sentence_confidence": 0.999915, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-476", "spans": [], "sentence_confidence": 0.999361, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-477", "spans": [], "sentence_confidence": 0.999169, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-478", "spans": [], "sentence_confidence": 0.999073, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-479", "spans": [], "sentence_confidence": 0.999873, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-480", "spans": [], "sentence_confidence": 0.999829, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-481", "spans": [], "sentence_confidence": 0.99983, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-482", "spans": [["Chemical", 1, 3], ["Chemical", 13, 14], ["Chemical", 15, 16], ["Disease", 21, 22], ["Disease", 22, 23], ["Disease", 26, 27]], "sentence_confidence": 0.724115, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-483", "spans": [["Chemical", 3, 4], ["Chemical", 12, 13], ["Chemical", 14, 16], ["Chemical", 17, 19], ["Chemical", 23, 24], ["Disease", 28, 32], ["Disease", 33, 34], ["Disease", 41, 42], ["Disease", 45, 46]], "sentence_confidence": 0.445805, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-484", "spans": [["Chemical", 33, 35]], "sentence_confidence": 0.739366, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-485", "spans": [["Chemical", 10, 11], ["Chemical", 23, 24], ["Disease", 36, 37], ["Disease", 40, 41]], "sentence_confidence": 0.476157, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-486", "spans": [["Disease", 11, 13], ["Chemical", 15, 16]], "sentence_confidence": 0.532745, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-487", "spans": [], "sentence_confidence": 0.677284, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-488", "spans": [["Chemical", 20, 22], ["Disease", 69, 70]], "sentence_confidence": 0.966036, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-489", "spans": [], "sentence_confidence": 0.99513, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-490", "spans": [["Chemical", 15, 17]], "sentence_confidence": 0.833827, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-491", "spans": [["Chemical", 32, 34]], "sentence_confidence": 0.598291, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-492", "spans": [["Disease", 5, 7]], "sentence_confidence": 0.985423, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-493", "spans": [["Disease", 0, 2], ["Disease", 6, 7], ["Disease", 11, 12], ["Disease", 13, 14]], "sentence_confidence": 0.772365, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-494", "spans": [["Disease", 13, 14], ["Disease", 16, 17]], "sentence_confidence": 0.894016, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-495", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.9904, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-496", "spans": [], "sentence_confidence": 0.985487, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-497", "spans": [], "sentence_confidence": 0.999865, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-498", "spans": [["Chemical", 4, 5]], "sentence_confidence": 0.79992, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-499", "spans": [["Chemical", 4, 5]], "sentence_confidence": 0.921866, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-500", "spans": [["Chemical", 15, 16], ["Chemical", 17, 18]], "sentence_confidence": 0.715001, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-501", "spans": [], "sentence_confidence": 0.999898, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-502", "spans": [["Disease", 5, 6], ["Disease", 13, 15]], "sentence_confidence": 0.977964, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-503", "spans": [["Chemical", 10, 11], ["Disease", 17, 19]], "sentence_confidence": 0.964325, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-504", "spans": [["Disease", 3, 5], ["Disease", 13, 14], ["Disease", 27, 29]], "sentence_confidence": 0.507969, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-505", "spans": [["Disease", 7, 10], ["Chemical", 12, 13], ["Chemical", 31, 32]], "sentence_confidence": 0.655778, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-506", "spans": [["Chemical", 18, 19]], "sentence_confidence": 0.865676, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-507", "spans": [["Disease", 37, 38]], "sentence_confidence": 0.699971, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-508", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.813409, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-509", "spans": [["Disease", 4, 5], ["Disease", 6, 8], ["Disease", 9, 12]], "sentence_confidence": 0.501887, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-510", "spans": [["Chemical", 8, 9], ["Chemical", 10, 11], ["Chemical", 12, 13], ["Chemical", 16, 17], ["Chemical", 20, 21], ["Chemical", 39, 40], ["Chemical", 43, 44], ["Disease", 45, 46]], "sentence_confidence": 0.465308, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-511", "spans": [["Chemical", 6, 7], ["Disease", 18, 20]], "sentence_confidence": 0.665188, "latency_ms": 5.183633546874233, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-512", "spans": [["Chemical", 10, 11], ["Chemical", 12, 13], ["Chemical", 17, 18], ["Chemical", 24, 25], ["Chemical", 26, 27], ["Disease", 44, 45], ["Disease", 67, 68]], "sentence_confidence": 0.644121, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-513", "spans": [["Chemical", 4, 5], ["Chemical", 6, 7], ["Disease", 13, 14], ["Disease", 28, 29], ["Chemical", 34, 35]], "sentence_confidence": 0.863799, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-514", "spans": [], "sentence_confidence": 0.999638, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-515", "spans": [["Chemical", 16, 17], ["Chemical", 18, 19], ["Chemical", 26, 27], ["Chemical", 28, 29], ["Chemical", 30, 31]], "sentence_confidence": 0.602246, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-516", "spans": [["Chemical", 11, 12]], "sentence_confidence": 0.888085, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-517", "spans": [["Disease", 19, 21], ["Disease", 26, 27], ["Disease", 28, 30], ["Disease", 31, 34]], "sentence_confidence": 0.981808, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-518", "spans": [["Chemical", 5, 6], ["Disease", 23, 25]], "sentence_confidence": 0.606974, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-519", "spans": [["Disease", 0, 1], ["Disease", 2, 3], ["Disease", 6, 7], ["Disease", 8, 9], ["Disease", 11, 13], ["Chemical", 20, 21], ["Chemical", 23, 24]], "sentence_confidence": 0.561372, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-520", "spans": [["Chemical", 11, 12], ["Chemical", 15, 16]], "sentence_confidence": 0.755877, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-521", "spans": [], "sentence_confidence": 0.999904, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-522", "spans": [], "sentence_confidence": 0.974446, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-523", "spans": [], "sentence_confidence": 0.99992, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-524", "spans": [], "sentence_confidence": 0.927753, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-525", "spans": [["Disease", 14, 15], ["Disease", 20, 21]], "sentence_confidence": 0.702795, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-526", "spans": [["Chemical", 5, 6], ["Chemical", 20, 21]], "sentence_confidence": 0.482279, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-527", "spans": [["Chemical", 9, 10], ["Disease", 34, 35]], "sentence_confidence": 0.855358, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-528", "spans": [["Disease", 11, 13]], "sentence_confidence": 0.939179, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-529", "spans": [["Disease", 27, 29], ["Disease", 30, 31]], "sentence_confidence": 0.809357, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-530", "spans": [["Disease", 1, 2]], "sentence_confidence": 0.995204, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-531", "spans": [], "sentence_confidence": 0.999731, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-532", "spans": [["Chemical", 1, 2], ["Chemical", 7, 8], ["Disease", 11, 13]], "sentence_confidence": 0.534923, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-533", "spans": [["Disease", 2, 4]], "sentence_confidence": 0.789172, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-534", "spans": [], "sentence_confidence": 0.995691, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-535", "spans": [["Chemical", 8, 9]], "sentence_confidence": 0.805567, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-536", "spans": [], "sentence_confidence": 0.999806, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-537", "spans": [["Chemical", 26, 27], ["Chemical", 28, 29]], "sentence_confidence": 0.977546, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-538", "spans": [["Disease", 8, 9], ["Disease", 16, 17]], "sentence_confidence": 0.987509, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-539", "spans": [["Disease", 27, 28]], "sentence_confidence": 0.999127, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-540", "spans": [["Disease", 6, 8]], "sentence_confidence": 0.711485, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-541", "spans": [], "sentence_confidence": 0.739194, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-542", "spans": [["Chemical", 4, 5]], "sentence_confidence": 0.524638, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-543", "spans": [["Disease", 16, 17]], "sentence_confidence": 0.994827, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-544", "spans": [], "sentence_confidence": 0.981601, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-545", "spans": [["Disease", 1, 2], ["Disease", 3, 4], ["Disease", 6, 7]], "sentence_confidence": 0.561749, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-546", "spans": [["Disease", 1, 3], ["Disease", 4, 5], ["Disease", 19, 21], ["Disease", 21, 23], ["Disease", 24, 25]], "sentence_confidence": 0.826204, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-547", "spans": [["Disease", 8, 9]], "sentence_confidence": 0.993078, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-548", "spans": [["Disease", 18, 19]], "sentence_confidence": 0.974587, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-549", "spans": [], "sentence_confidence": 0.999862, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-550", "spans": [], "sentence_confidence": 0.998492, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-551", "spans": [], "sentence_confidence": 0.997779, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-552", "spans": [["Chemical", 12, 14], ["Chemical", 15, 16]], "sentence_confidence": 0.686807, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-553", "spans": [], "sentence_confidence": 0.997779, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-554", "spans": [["Disease", 1, 2], ["Chemical", 16, 18]], "sentence_confidence": 0.859475, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-555", "spans": [["Disease", 30, 31]], "sentence_confidence": 0.997445, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-556", "spans": [["Disease", 0, 1], ["Disease", 1, 2], ["Disease", 29, 30]], "sentence_confidence": 0.520567, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-557", "spans": [], "sentence_confidence": 0.679301, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-558", "spans": [["Disease", 0, 1], ["Disease", 2, 4], ["Disease", 7, 8], ["Disease", 9, 11]], "sentence_confidence": 0.513027, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-559", "spans": [["Disease", 15, 16], ["Disease", 17, 19], ["Disease", 20, 21], ["Disease", 23, 24], ["Disease", 25, 27]], "sentence_confidence": 0.723863, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-560", "spans": [["Disease", 1, 2], ["Disease", 10, 14], ["Disease", 15, 16], ["Disease", 20, 21], ["Disease", 24, 26], ["Disease", 27, 28]], "sentence_confidence": 0.541015, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-561", "spans": [["Disease", 39, 40]], "sentence_confidence": 0.956896, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-562", "spans": [["Disease", 19, 21], ["Disease", 24, 26], ["Disease", 27, 31], ["Disease", 34, 35], ["Disease", 47, 50]], "sentence_confidence": 0.656177, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-563", "spans": [], "sentence_confidence": 0.636297, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-564", "spans": [["Disease", 13, 15]], "sentence_confidence": 0.952748, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-565", "spans": [["Disease", 3, 4]], "sentence_confidence": 0.37194, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-566", "spans": [["Disease", 5, 6], ["Disease", 6, 8], ["Disease", 9, 11], ["Disease", 11, 12], ["Disease", 13, 14]], "sentence_confidence": 0.55158, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-567", "spans": [["Disease", 0, 2], ["Disease", 9, 12]], "sentence_confidence": 0.404861, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-568", "spans": [["Disease", 7, 8]], "sentence_confidence": 0.958467, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-569", "spans": [], "sentence_confidence": 0.999655, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-570", "spans": [["Chemical", 4, 5]], "sentence_confidence": 0.994387, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-571", "spans": [["Disease", 4, 5], ["Disease", 6, 7], ["Disease", 11, 12], ["Disease", 15, 16]], "sentence_confidence": 0.829587, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-572", "spans": [], "sentence_confidence": 0.789407, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-573", "spans": [["Disease", 1, 2], ["Disease", 14, 16]], "sentence_confidence": 0.719357, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-574", "spans": [["Chemical", 10, 12]], "sentence_confidence": 0.951555, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-575", "spans": [["Disease", 10, 13], ["Chemical", 23, 24], ["Disease", 29, 30]], "sentence_confidence": 0.589646, "latency_ms": 5.678016296876365, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-576", "spans": [["Chemical", 0, 2], ["Disease", 6, 7], ["Disease", 7, 9]], "sentence_confidence": 0.713497, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-577", "spans": [["Disease", 1, 3]], "sentence_confidence": 0.996506, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-578", "spans": [["Disease", 18, 20]], "sentence_confidence": 0.912779, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-579", "spans": [["Chemical", 1, 2], ["Disease", 4, 6], ["Disease", 22, 24]], "sentence_confidence": 0.657624, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-580", "spans": [["Disease", 7, 9]], "sentence_confidence": 0.997905, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-581", "spans": [], "sentence_confidence": 0.666055, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-582", "spans": [], "sentence_confidence": 0.999652, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-583", "spans": [["Chemical", 3, 4], ["Chemical", 5, 6]], "sentence_confidence": 0.563981, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-584", "spans": [["Disease", 6, 8], ["Chemical", 15, 16]], "sentence_confidence": 0.808557, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-585", "spans": [], "sentence_confidence": 0.99992, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-586", "spans": [], "sentence_confidence": 0.999888, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-587", "spans": [["Disease", 6, 8]], "sentence_confidence": 0.605634, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-588", "spans": [["Chemical", 1, 2], ["Chemical", 3, 4], ["Disease", 10, 12]], "sentence_confidence": 0.536831, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-589", "spans": [["Disease", 4, 5]], "sentence_confidence": 0.997891, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-590", "spans": [["Disease", 6, 7], ["Disease", 8, 9], ["Disease", 22, 23]], "sentence_confidence": 0.955224, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-591", "spans": [], "sentence_confidence": 0.944102, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-592", "spans": [["Disease", 41, 42]], "sentence_confidence": 0.998987, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-593", "spans": [], "sentence_confidence": 0.999912, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-594", "spans": [["Disease", 21, 23], ["Disease", 24, 25]], "sentence_confidence": 0.931763, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-595", "spans": [["Chemical", 36, 37]], "sentence_confidence": 0.928141, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-596", "spans": [["Disease", 31, 32]], "sentence_confidence": 0.961023, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-597", "spans": [["Chemical", 0, 1], ["Chemical", 2, 4], ["Chemical", 5, 6]], "sentence_confidence": 0.516138, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-598", "spans": [["Chemical", 7, 8], ["Disease", 14, 15], ["Disease", 15, 16]], "sentence_confidence": 0.974459, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-599", "spans": [["Chemical", 16, 17], ["Disease", 20, 22], ["Disease", 41, 42], ["Disease", 49, 50]], "sentence_confidence": 0.672251, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-600", "spans": [], "sentence_confidence": 0.758941, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-601", "spans": [["Chemical", 8, 9], ["Disease", 15, 16], ["Chemical", 16, 18]], "sentence_confidence": 0.473268, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-602", "spans": [["Disease", 15, 16]], "sentence_confidence": 0.945559, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-603", "spans": [["Chemical", 6, 7], ["Chemical", 11, 12], ["Disease", 19, 21]], "sentence_confidence": 0.987871, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-604", "spans": [["Chemical", 13, 14]], "sentence_confidence": 0.532469, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-605", "spans": [], "sentence_confidence": 0.998822, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-606", "spans": [["Chemical", 15, 16]], "sentence_confidence": 0.790214, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-607", "spans": [["Disease", 9, 11]], "sentence_confidence": 0.650655, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-608", "spans": [["Disease", 1, 2], ["Disease", 3, 5]], "sentence_confidence": 0.632373, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-609", "spans": [], "sentence_confidence": 0.514075, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-610", "spans": [["Disease", 27, 29], ["Chemical", 37, 39]], "sentence_confidence": 0.952006, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-611", "spans": [["Disease", 18, 20]], "sentence_confidence": 0.585851, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-612", "spans": [["Chemical", 7, 8]], "sentence_confidence": 0.99541, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-613", "spans": [["Chemical", 0, 1], ["Chemical", 21, 22], ["Chemical", 23, 24], ["Chemical", 25, 26]], "sentence_confidence": 0.500981, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-614", "spans": [["Chemical", 0, 1], ["Disease", 2, 3], ["Disease", 8, 9], ["Disease", 10, 11]], "sentence_confidence": 0.352359, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-615", "spans": [["Chemical", 5, 6], ["Disease", 13, 14], ["Disease", 15, 17], ["Disease", 18, 19], ["Disease", 20, 21], ["Disease", 24, 26]], "sentence_confidence": 0.577856, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-616", "spans": [["Chemical", 8, 9], ["Disease", 14, 15], ["Disease", 20, 21]], "sentence_confidence": 0.984089, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-617", "spans": [["Chemical", 17, 18], ["Disease", 21, 22]], "sentence_confidence": 0.689825, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-618", "spans": [["Disease", 19, 20]], "sentence_confidence": 0.99331, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-619", "spans": [["Chemical", 27, 28]], "sentence_confidence": 0.988002, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-620", "spans": [], "sentence_confidence": 0.999857, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-621", "spans": [["Chemical", 32, 33]], "sentence_confidence": 0.972811, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-622", "spans": [["Chemical", 11, 12], ["Disease", 14, 15]], "sentence_confidence": 0.997496, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-623", "spans": [["Disease", 3, 4], ["Disease", 4, 5], ["Chemical", 15, 16], ["Chemical", 17, 19]], "sentence_confidence": 0.488939, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-624", "spans": [["Chemical", 5, 6], ["Chemical", 11, 12], ["Disease", 16, 17], ["Chemical", 18, 21], ["Disease", 28, 29]], "sentence_confidence": 0.431544, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-625", "spans": [["Chemical", 13, 14], ["Disease", 26, 28], ["Disease", 29, 30], ["Disease", 31, 32], ["Disease", 34, 35]], "sentence_confidence": 0.747563, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-626", "spans": [["Chemical", 3, 4]], "sentence_confidence": 0.50558, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-627", "spans": [["Chemical", 9, 10]], "sentence_confidence": 0.706154, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-628", "spans": [["Chemical", 5, 6], ["Chemical", 7, 8], ["Chemical", 24, 26], ["Chemical", 27, 28]], "sentence_confidence": 0.622428, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-629", "spans": [["Disease", 1, 3]], "sentence_confidence": 0.994683, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-630", "spans": [["Disease", 3, 4], ["Disease", 18, 19]], "sentence_confidence": 0.653106, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-631", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.99891, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-632", "spans": [["Chemical", 15, 16], ["Disease", 18, 20], ["Chemical", 21, 22]], "sentence_confidence": 0.956512, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-633", "spans": [["Disease", 15, 16]], "sentence_confidence": 0.802267, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-634", "spans": [["Chemical", 7, 8], ["Chemical", 35, 36]], "sentence_confidence": 0.949575, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-635", "spans": [], "sentence_confidence": 0.999043, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-636", "spans": [], "sentence_confidence": 0.963409, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-637", "spans": [], "sentence_confidence": 0.999665, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-638", "spans": [["Disease", 9, 11]], "sentence_confidence": 0.860675, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-639", "spans": [["Disease", 2, 4], ["Disease", 5, 6], ["Disease", 14, 15], ["Disease", 22, 24], ["Disease", 25, 26]], "sentence_confidence": 0.54167, "latency_ms": 4.869214187497306, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-640", "spans": [["Chemical", 3, 4], ["Disease", 7, 9]], "sentence_confidence": 0.643888, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-641", "spans": [["Disease", 1, 4], ["Disease", 9, 11], ["Chemical", 23, 24]], "sentence_confidence": 0.76603, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-642", "spans": [["Disease", 6, 7]], "sentence_confidence": 0.979643, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-643", "spans": [["Disease", 20, 22], ["Disease", 24, 26], ["Disease", 28, 29]], "sentence_confidence": 0.49409, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-644", "spans": [["Disease", 10, 12], ["Disease", 13, 14], ["Disease", 15, 16]], "sentence_confidence": 0.395435, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-645", "spans": [["Disease", 11, 12]], "sentence_confidence": 0.757866, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-646", "spans": [["Disease", 30, 31]], "sentence_confidence": 0.829684, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-647", "spans": [["Disease", 22, 24], ["Disease", 25, 26], ["Chemical", 34, 35], ["Disease", 41, 43]], "sentence_confidence": 0.97152, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-648", "spans": [["Disease", 6, 8], ["Chemical", 9, 10]], "sentence_confidence": 0.868495, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-649", "spans": [["Disease", 0, 1], ["Disease", 1, 3], ["Disease", 4, 5]], "sentence_confidence": 0.675032, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-650", "spans": [], "sentence_confidence": 0.991629, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-651", "spans": [], "sentence_confidence": 0.988448, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-652", "spans": [], "sentence_confidence": 0.998585, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-653", "spans": [["Disease", 21, 22]], "sentence_confidence": 0.888957, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-654", "spans": [["Disease", 17, 18]], "sentence_confidence": 0.934419, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-655", "spans": [["Disease", 34, 36], ["Disease", 38, 39]], "sentence_confidence": 0.569244, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-656", "spans": [["Disease", 4, 5], ["Disease", 13, 14]], "sentence_confidence": 0.573204, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-657", "spans": [["Disease", 8, 10], ["Disease", 11, 12], ["Disease", 17, 20], ["Disease", 24, 25], ["Disease", 34, 36], ["Disease", 37, 38]], "sentence_confidence": 0.537749, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-658", "spans": [["Disease", 3, 4], ["Disease", 9, 11], ["Disease", 13, 14]], "sentence_confidence": 0.897771, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-659", "spans": [], "sentence_confidence": 0.965195, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-660", "spans": [], "sentence_confidence": 0.977745, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-661", "spans": [["Disease", 4, 5], ["Disease", 10, 11]], "sentence_confidence": 0.859442, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-662", "spans": [["Chemical", 5, 6], ["Disease", 7, 8], ["Disease", 14, 15]], "sentence_confidence": 0.472048, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-663", "spans": [["Disease", 3, 4], ["Disease", 5, 7], ["Disease", 8, 9]], "sentence_confidence": 0.509866, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-664", "spans": [["Disease", 6, 7]], "sentence_confidence": 0.699767, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-665", "spans": [["Disease", 0, 1], ["Disease", 1, 2]], "sentence_confidence": 0.711284, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-666", "spans": [], "sentence_confidence": 0.999841, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-667", "spans": [], "sentence_confidence": 0.999903, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-668", "spans": [], "sentence_confidence": 0.999355, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-669", "spans": [], "sentence_confidence": 0.99962, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-670", "spans": [], "sentence_confidence": 0.99962, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-671", "spans": [], "sentence_confidence": 0.615296, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-672", "spans": [], "sentence_confidence": 0.999849, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-673", "spans": [["Chemical", 4, 5], ["Disease", 10, 11]], "sentence_confidence": 0.747765, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-674", "spans": [["Chemical", 2, 4], ["Disease", 10, 12], ["Disease", 13, 14]], "sentence_confidence": 0.503925, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-675", "spans": [["Disease", 8, 9]], "sentence_confidence": 0.987606, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-676", "spans": [["Disease", 6, 7], ["Disease", 14, 15]], "sentence_confidence": 0.592827, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-677", "spans": [["Chemical", 4, 5]], "sentence_confidence": 0.837026, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-678", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.980776, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-679", "spans": [["Chemical", 9, 10], ["Chemical", 17, 18], ["Disease", 24, 25]], "sentence_confidence": 0.568479, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-680", "spans": [["Disease", 10, 11]], "sentence_confidence": 0.604065, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-681", "spans": [["Disease", 19, 21], ["Disease", 29, 30]], "sentence_confidence": 0.469479, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-682", "spans": [["Chemical", 26, 27]], "sentence_confidence": 0.629694, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-683", "spans": [["Chemical", 12, 13], ["Chemical", 22, 23]], "sentence_confidence": 0.64417, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-684", "spans": [["Disease", 4, 5], ["Disease", 18, 19]], "sentence_confidence": 0.70633, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-685", "spans": [["Chemical", 5, 6], ["Chemical", 10, 11]], "sentence_confidence": 0.974602, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-686", "spans": [["Chemical", 11, 12], ["Chemical", 22, 23]], "sentence_confidence": 0.962987, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-687", "spans": [], "sentence_confidence": 0.89923, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-688", "spans": [["Disease", 10, 11]], "sentence_confidence": 0.989798, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-689", "spans": [["Chemical", 19, 20], ["Disease", 29, 30]], "sentence_confidence": 0.779966, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-690", "spans": [["Disease", 11, 13], ["Disease", 14, 16], ["Disease", 17, 19]], "sentence_confidence": 0.924393, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-691", "spans": [["Disease", 0, 2], ["Disease", 3, 4], ["Disease", 12, 14], ["Chemical", 22, 23], ["Disease", 25, 27], ["Disease", 29, 31]], "sentence_confidence": 0.431837, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-692", "spans": [], "sentence_confidence": 0.999897, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-693", "spans": [["Disease", 7, 8]], "sentence_confidence": 0.844258, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-694", "spans": [], "sentence_confidence": 0.706941, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-695", "spans": [["Chemical", 0, 1]], "sentence_confidence": 0.815397, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-696", "spans": [], "sentence_confidence": 0.991029, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-697", "spans": [["Disease", 12, 16], ["Disease", 16, 18]], "sentence_confidence": 0.863518, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-698", "spans": [], "sentence_confidence": 0.97016, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-699", "spans": [["Chemical", 19, 20]], "sentence_confidence": 0.691582, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-700", "spans": [], "sentence_confidence": 0.985681, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-701", "spans": [["Disease", 16, 20], ["Disease", 20, 22]], "sentence_confidence": 0.662247, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-702", "spans": [["Chemical", 6, 7], ["Chemical", 12, 13]], "sentence_confidence": 0.726907, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-703", "spans": [["Chemical", 8, 9], ["Chemical", 14, 15], ["Disease", 28, 30], ["Disease", 31, 32]], "sentence_confidence": 0.541158, "latency_ms": 4.328086484374438, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-704", "spans": [["Chemical", 26, 27]], "sentence_confidence": 0.745163, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-705", "spans": [], "sentence_confidence": 0.540911, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-706", "spans": [], "sentence_confidence": 0.999899, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-707", "spans": [], "sentence_confidence": 0.999719, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-708", "spans": [], "sentence_confidence": 0.999628, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-709", "spans": [["Chemical", 27, 28]], "sentence_confidence": 0.872378, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-710", "spans": [], "sentence_confidence": 0.999791, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-711", "spans": [["Chemical", 1, 2], ["Disease", 5, 6], ["Disease", 7, 8]], "sentence_confidence": 0.955581, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-712", "spans": [["Disease", 13, 16]], "sentence_confidence": 0.580014, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-713", "spans": [], "sentence_confidence": 0.972053, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-714", "spans": [], "sentence_confidence": 0.996794, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-715", "spans": [["Chemical", 7, 8]], "sentence_confidence": 0.941571, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-716", "spans": [], "sentence_confidence": 0.999917, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-717", "spans": [], "sentence_confidence": 0.998456, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-718", "spans": [], "sentence_confidence": 0.99984, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-719", "spans": [], "sentence_confidence": 0.999728, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-720", "spans": [], "sentence_confidence": 0.96695, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-721", "spans": [], "sentence_confidence": 0.999666, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-722", "spans": [], "sentence_confidence": 0.568041, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-723", "spans": [], "sentence_confidence": 0.999263, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-724", "spans": [], "sentence_confidence": 0.997227, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-725", "spans": [["Disease", 14, 15], ["Disease", 16, 18]], "sentence_confidence": 0.761724, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-726", "spans": [["Disease", 2, 4], ["Disease", 7, 8], ["Disease", 8, 9], ["Disease", 11, 12]], "sentence_confidence": 0.600754, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-727", "spans": [], "sentence_confidence": 0.999848, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-728", "spans": [["Disease", 35, 37]], "sentence_confidence": 0.975183, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-729", "spans": [["Chemical", 5, 6], ["Chemical", 7, 8]], "sentence_confidence": 0.999248, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-730", "spans": [["Chemical", 15, 16]], "sentence_confidence": 0.999227, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-731", "spans": [["Chemical", 8, 9]], "sentence_confidence": 0.96996, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-732", "spans": [["Disease", 8, 12]], "sentence_confidence": 0.927779, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-733", "spans": [["Disease", 9, 11], ["Disease", 22, 24], ["Disease", 25, 29]], "sentence_confidence": 0.980185, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-734", "spans": [["Disease", 11, 12]], "sentence_confidence": 0.98752, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-735", "spans": [], "sentence_confidence": 0.999627, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-736", "spans": [], "sentence_confidence": 0.999928, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-737", "spans": [], "sentence_confidence": 0.748569, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-738", "spans": [], "sentence_confidence": 0.999807, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-739", "spans": [], "sentence_confidence": 0.977082, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-740", "spans": [["Disease", 8, 10]], "sentence_confidence": 0.998955, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-741", "spans": [], "sentence_confidence": 0.975093, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-742", "spans": [["Disease", 10, 12]], "sentence_confidence": 0.996175, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-743", "spans": [["Disease", 6, 8]], "sentence_confidence": 0.997091, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-744", "spans": [], "sentence_confidence": 0.999903, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-745", "spans": [["Disease", 15, 17], ["Disease", 18, 22]], "sentence_confidence": 0.987023, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-746", "spans": [["Disease", 5, 6], ["Disease", 9, 11], ["Disease", 12, 15]], "sentence_confidence": 0.602683, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-747", "spans": [["Disease", 12, 15], ["Disease", 16, 17], ["Disease", 27, 29], ["Disease", 32, 33]], "sentence_confidence": 0.984852, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-748", "spans": [["Disease", 4, 5], ["Chemical", 21, 22]], "sentence_confidence": 0.955222, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-749", "spans": [["Chemical", 4, 5], ["Chemical", 14, 15]], "sentence_confidence": 0.592538, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-750", "spans": [], "sentence_confidence": 0.978675, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-751", "spans": [["Disease", 27, 29]], "sentence_confidence": 0.998528, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-752", "spans": [["Disease", 17, 19]], "sentence_confidence": 0.964634, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-753", "spans": [["Disease", 20, 21], ["Disease", 31, 33], ["Disease", 35, 36]], "sentence_confidence": 0.924407, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-754", "spans": [["Disease", 13, 14], ["Disease", 15, 18]], "sentence_confidence": 0.981382, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-755", "spans": [["Disease", 6, 7], ["Disease", 8, 11], ["Disease", 12, 13], ["Chemical", 22, 23]], "sentence_confidence": 0.601146, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-756", "spans": [["Disease", 13, 15]], "sentence_confidence": 0.99304, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-757", "spans": [["Disease", 14, 15]], "sentence_confidence": 0.579591, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-758", "spans": [["Disease", 23, 24]], "sentence_confidence": 0.992988, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-759", "spans": [["Disease", 13, 14]], "sentence_confidence": 0.990636, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-760", "spans": [["Disease", 0, 1], ["Disease", 1, 2], ["Disease", 3, 4], ["Disease", 9, 10], ["Chemical", 15, 17], ["Chemical", 18, 19]], "sentence_confidence": 0.690112, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-761", "spans": [["Chemical", 10, 11]], "sentence_confidence": 0.737743, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-762", "spans": [], "sentence_confidence": 0.999766, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-763", "spans": [], "sentence_confidence": 0.973472, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-764", "spans": [["Chemical", 6, 7]], "sentence_confidence": 0.794268, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-765", "spans": [], "sentence_confidence": 0.998716, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-766", "spans": [["Chemical", 24, 25], ["Chemical", 30, 31], ["Chemical", 33, 34]], "sentence_confidence": 0.734896, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-767", "spans": [["Chemical", 3, 4], ["Disease", 7, 10]], "sentence_confidence": 0.511896, "latency_ms": 4.536539343749979, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-768", "spans": [["Chemical", 15, 16], ["Disease", 24, 27]], "sentence_confidence": 0.522163, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-769", "spans": [["Disease", 10, 11], ["Disease", 11, 14], ["Disease", 15, 16]], "sentence_confidence": 0.997287, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-770", "spans": [["Disease", 6, 7], ["Chemical", 19, 21], ["Chemical", 34, 35]], "sentence_confidence": 0.512973, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-771", "spans": [["Disease", 11, 12], ["Disease", 12, 13]], "sentence_confidence": 0.72719, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-772", "spans": [["Disease", 6, 8], ["Chemical", 18, 19]], "sentence_confidence": 0.793384, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-773", "spans": [["Disease", 0, 2], ["Disease", 6, 7], ["Disease", 10, 11]], "sentence_confidence": 0.468082, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-774", "spans": [["Chemical", 6, 7], ["Chemical", 10, 11], ["Disease", 16, 17], ["Disease", 17, 18]], "sentence_confidence": 0.742881, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-775", "spans": [["Disease", 8, 10]], "sentence_confidence": 0.996876, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-776", "spans": [["Disease", 1, 3], ["Disease", 4, 5]], "sentence_confidence": 0.976736, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-777", "spans": [], "sentence_confidence": 0.996626, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-778", "spans": [], "sentence_confidence": 0.573725, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-779", "spans": [], "sentence_confidence": 0.997674, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-780", "spans": [], "sentence_confidence": 0.995512, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-781", "spans": [], "sentence_confidence": 0.935009, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-782", "spans": [["Chemical", 15, 16], ["Disease", 17, 19]], "sentence_confidence": 0.907845, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-783", "spans": [["Chemical", 4, 5]], "sentence_confidence": 0.985734, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-784", "spans": [], "sentence_confidence": 0.997414, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-785", "spans": [["Disease", 0, 2], ["Chemical", 13, 14], ["Chemical", 16, 17], ["Disease", 24, 25]], "sentence_confidence": 0.940442, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-786", "spans": [], "sentence_confidence": 0.913308, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-787", "spans": [["Disease", 8, 9]], "sentence_confidence": 0.703348, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-788", "spans": [], "sentence_confidence": 0.863226, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-789", "spans": [], "sentence_confidence": 0.946593, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-790", "spans": [], "sentence_confidence": 0.905441, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-791", "spans": [["Chemical", 1, 2], ["Disease", 2, 3]], "sentence_confidence": 0.578811, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-792", "spans": [["Chemical", 5, 6]], "sentence_confidence": 0.924417, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-793", "spans": [], "sentence_confidence": 0.999507, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-794", "spans": [], "sentence_confidence": 0.999774, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-795", "spans": [], "sentence_confidence": 0.891261, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-796", "spans": [["Disease", 9, 11]], "sentence_confidence": 0.495517, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-797", "spans": [["Disease", 10, 12], ["Disease", 19, 22]], "sentence_confidence": 0.613247, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-798", "spans": [["Disease", 0, 3], ["Disease", 4, 5], ["Disease", 6, 10], ["Disease", 16, 17], ["Disease", 20, 21], ["Disease", 25, 26]], "sentence_confidence": 0.795931, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-799", "spans": [["Chemical", 12, 13]], "sentence_confidence": 0.992994, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-800", "spans": [["Chemical", 22, 23]], "sentence_confidence": 0.975468, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-801", "spans": [["Chemical", 16, 17], ["Disease", 30, 33], ["Disease", 37, 39], ["Chemical", 64, 65]], "sentence_confidence": 0.821048, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-802", "spans": [["Disease", 102, 105]], "sentence_confidence": 0.913335, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-803", "spans": [["Chemical", 18, 19], ["Disease", 23, 25]], "sentence_confidence": 0.972091, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-804", "spans": [["Disease", 3, 5]], "sentence_confidence": 0.982708, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-805", "spans": [["Disease", 0, 2], ["Disease", 3, 4], ["Disease", 9, 10]], "sentence_confidence": 0.617783, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-806", "spans": [["Disease", 3, 4], ["Disease", 6, 8], ["Chemical", 15, 16]], "sentence_confidence": 0.511742, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-807", "spans": [["Chemical", 30, 31]], "sentence_confidence": 0.602262, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-808", "spans": [], "sentence_confidence": 0.767974, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-809", "spans": [["Chemical", 19, 20]], "sentence_confidence": 0.922035, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-810", "spans": [], "sentence_confidence": 0.999888, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-811", "spans": [], "sentence_confidence": 0.999699, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-812", "spans": [], "sentence_confidence": 0.99988, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-813", "spans": [], "sentence_confidence": 0.515018, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-814", "spans": [["Chemical", 7, 8]], "sentence_confidence": 0.924731, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-815", "spans": [["Disease", 2, 3]], "sentence_confidence": 0.999298, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-816", "spans": [["Disease", 3, 4], ["Disease", 7, 8], ["Disease", 10, 11], ["Disease", 14, 15]], "sentence_confidence": 0.949971, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-817", "spans": [["Chemical", 12, 13], ["Chemical", 17, 18]], "sentence_confidence": 0.561946, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-818", "spans": [["Chemical", 14, 15], ["Chemical", 27, 28], ["Disease", 28, 29]], "sentence_confidence": 0.508135, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-819", "spans": [["Disease", 12, 13]], "sentence_confidence": 0.997444, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-820", "spans": [["Disease", 20, 21]], "sentence_confidence": 0.962163, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-821", "spans": [["Disease", 14, 15], ["Disease", 27, 28]], "sentence_confidence": 0.916397, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-822", "spans": [["Disease", 5, 6], ["Disease", 7, 9], ["Disease", 11, 12], ["Disease", 16, 18]], "sentence_confidence": 0.823383, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-823", "spans": [["Disease", 17, 19]], "sentence_confidence": 0.989124, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-824", "spans": [["Disease", 14, 15], ["Disease", 19, 21]], "sentence_confidence": 0.868445, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-825", "spans": [], "sentence_confidence": 0.995375, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-826", "spans": [["Disease", 11, 13]], "sentence_confidence": 0.991796, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-827", "spans": [["Disease", 15, 17]], "sentence_confidence": 0.994621, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-828", "spans": [["Disease", 26, 27], ["Chemical", 39, 40]], "sentence_confidence": 0.894707, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-829", "spans": [["Disease", 7, 9], ["Chemical", 10, 11]], "sentence_confidence": 0.928808, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-830", "spans": [], "sentence_confidence": 0.999776, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-831", "spans": [], "sentence_confidence": 0.999072, "latency_ms": 9.065354171873707, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-832", "spans": [], "sentence_confidence": 0.999845, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-833", "spans": [["Disease", 7, 9], ["Disease", 28, 29]], "sentence_confidence": 0.560867, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-834", "spans": [["Disease", 0, 2], ["Disease", 27, 29]], "sentence_confidence": 0.694251, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-835", "spans": [["Disease", 11, 12], ["Disease", 13, 15], ["Disease", 16, 17], ["Disease", 18, 19], ["Disease", 28, 30]], "sentence_confidence": 0.556825, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-836", "spans": [["Chemical", 3, 4], ["Disease", 9, 10]], "sentence_confidence": 0.967968, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-837", "spans": [["Disease", 0, 1], ["Disease", 1, 2], ["Disease", 3, 4], ["Disease", 8, 10], ["Chemical", 19, 21], ["Chemical", 23, 24]], "sentence_confidence": 0.586863, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-838", "spans": [["Disease", 4, 5], ["Disease", 11, 13], ["Disease", 25, 27]], "sentence_confidence": 0.851464, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-839", "spans": [["Disease", 0, 2]], "sentence_confidence": 0.502877, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-840", "spans": [["Disease", 45, 46]], "sentence_confidence": 0.526562, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-841", "spans": [], "sentence_confidence": 0.99971, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-842", "spans": [["Chemical", 31, 32]], "sentence_confidence": 0.507703, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-843", "spans": [], "sentence_confidence": 0.507282, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-844", "spans": [["Chemical", 11, 12]], "sentence_confidence": 0.681041, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-845", "spans": [], "sentence_confidence": 0.999782, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-846", "spans": [["Disease", 12, 14], ["Disease", 15, 16], ["Disease", 28, 29]], "sentence_confidence": 0.539215, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-847", "spans": [["Disease", 18, 20]], "sentence_confidence": 0.901147, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-848", "spans": [["Disease", 12, 14], ["Disease", 15, 16], ["Chemical", 34, 35], ["Chemical", 36, 37]], "sentence_confidence": 0.556603, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-849", "spans": [], "sentence_confidence": 0.991912, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-850", "spans": [], "sentence_confidence": 0.918912, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-851", "spans": [["Chemical", 31, 32]], "sentence_confidence": 0.997384, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-852", "spans": [["Chemical", 23, 24], ["Chemical", 25, 26], ["Chemical", 38, 40], ["Chemical", 41, 42]], "sentence_confidence": 0.907031, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-853", "spans": [], "sentence_confidence": 0.978467, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-854", "spans": [["Chemical", 1, 2]], "sentence_confidence": 0.533372, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-855", "spans": [["Disease", 18, 19], ["Disease", 23, 24]], "sentence_confidence": 0.598955, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-856", "spans": [["Disease", 21, 22]], "sentence_confidence": 0.951694, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-857", "spans": [["Disease", 34, 35]], "sentence_confidence": 0.672396, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-858", "spans": [["Chemical", 1, 2], ["Disease", 5, 7], ["Disease", 8, 9]], "sentence_confidence": 0.952594, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-859", "spans": [["Disease", 14, 17]], "sentence_confidence": 0.508747, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-860", "spans": [], "sentence_confidence": 0.964143, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-861", "spans": [["Disease", 8, 9], ["Disease", 9, 11], ["Disease", 14, 16], ["Disease", 31, 32]], "sentence_confidence": 0.71266, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-862", "spans": [["Chemical", 14, 15], ["Chemical", 17, 18]], "sentence_confidence": 0.733801, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-863", "spans": [["Chemical", 7, 8], ["Disease", 21, 22], ["Disease", 24, 26], ["Disease", 28, 29]], "sentence_confidence": 0.513201, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-864", "spans": [["Chemical", 9, 10], ["Disease", 18, 20]], "sentence_confidence": 0.904885, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-865", "spans": [["Chemical", 4, 5], ["Disease", 7, 8], ["Disease", 10, 14], ["Disease", 19, 23]], "sentence_confidence": 0.950903, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-866", "spans": [["Chemical", 3, 4], ["Disease", 6, 7], ["Chemical", 44, 46]], "sentence_confidence": 0.63844, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-867", "spans": [["Chemical", 5, 6], ["Disease", 32, 33]], "sentence_confidence": 0.639792, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-868", "spans": [["Chemical", 15, 16], ["Chemical", 22, 23], ["Disease", 32, 33]], "sentence_confidence": 0.982964, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-869", "spans": [["Chemical", 5, 6], ["Disease", 15, 17], ["Disease", 18, 20], ["Disease", 22, 24], ["Disease", 26, 27], ["Disease", 36, 37]], "sentence_confidence": 0.765962, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-870", "spans": [["Chemical", 14, 16]], "sentence_confidence": 0.900623, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-871", "spans": [["Chemical", 25, 26], ["Disease", 28, 29]], "sentence_confidence": 0.950372, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-872", "spans": [], "sentence_confidence": 0.996361, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-873", "spans": [["Disease", 7, 8], ["Disease", 35, 38]], "sentence_confidence": 0.969128, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-874", "spans": [["Chemical", 10, 11], ["Disease", 11, 12]], "sentence_confidence": 0.574738, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-875", "spans": [["Chemical", 7, 8]], "sentence_confidence": 0.85277, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-876", "spans": [], "sentence_confidence": 0.933735, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-877", "spans": [], "sentence_confidence": 0.999617, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-878", "spans": [["Chemical", 10, 11], ["Chemical", 13, 14]], "sentence_confidence": 0.849193, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-879", "spans": [], "sentence_confidence": 0.999202, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-880", "spans": [], "sentence_confidence": 0.591071, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-881", "spans": [], "sentence_confidence": 0.994387, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-882", "spans": [], "sentence_confidence": 0.999683, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-883", "spans": [], "sentence_confidence": 0.895349, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-884", "spans": [], "sentence_confidence": 0.999202, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-885", "spans": [["Chemical", 13, 14], ["Chemical", 19, 20], ["Chemical", 24, 25]], "sentence_confidence": 0.597488, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-886", "spans": [["Disease", 17, 18]], "sentence_confidence": 0.495291, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-887", "spans": [["Chemical", 2, 3], ["Disease", 11, 12], ["Disease", 13, 14], ["Disease", 14, 16]], "sentence_confidence": 0.639001, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-888", "spans": [["Chemical", 0, 1], ["Disease", 12, 13], ["Disease", 14, 17], ["Disease", 18, 19]], "sentence_confidence": 0.508706, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-889", "spans": [], "sentence_confidence": 0.707141, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-890", "spans": [["Chemical", 18, 19], ["Chemical", 32, 33]], "sentence_confidence": 0.946154, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-891", "spans": [], "sentence_confidence": 0.889642, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-892", "spans": [["Chemical", 5, 6], ["Chemical", 23, 24]], "sentence_confidence": 0.991267, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-893", "spans": [["Chemical", 18, 19], ["Disease", 31, 33], ["Disease", 34, 35], ["Chemical", 40, 41]], "sentence_confidence": 0.909077, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-894", "spans": [["Chemical", 1, 2]], "sentence_confidence": 0.9971, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-895", "spans": [["Chemical", 3, 4], ["Chemical", 9, 11], ["Disease", 20, 21]], "sentence_confidence": 0.493513, "latency_ms": 7.6268025312522525, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-896", "spans": [["Chemical", 3, 4], ["Chemical", 13, 14], ["Chemical", 21, 22]], "sentence_confidence": 0.863611, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-897", "spans": [["Chemical", 0, 1]], "sentence_confidence": 0.890172, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-898", "spans": [["Disease", 1, 2], ["Chemical", 7, 8], ["Chemical", 18, 19]], "sentence_confidence": 0.653692, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-899", "spans": [["Disease", 4, 6]], "sentence_confidence": 0.735981, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-900", "spans": [["Disease", 1, 2], ["Chemical", 2, 3]], "sentence_confidence": 0.739183, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-901", "spans": [["Disease", 4, 5], ["Chemical", 5, 6], ["Chemical", 12, 13], ["Disease", 16, 18], ["Disease", 19, 20]], "sentence_confidence": 0.719062, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-902", "spans": [["Chemical", 3, 4]], "sentence_confidence": 0.913091, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-903", "spans": [["Chemical", 1, 2], ["Chemical", 11, 12], ["Disease", 12, 13], ["Disease", 17, 19]], "sentence_confidence": 0.787367, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-904", "spans": [["Disease", 6, 8], ["Disease", 24, 26]], "sentence_confidence": 0.526604, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-905", "spans": [["Chemical", 6, 7], ["Chemical", 20, 21], ["Chemical", 22, 23]], "sentence_confidence": 0.63252, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-906", "spans": [["Chemical", 0, 1]], "sentence_confidence": 0.98225, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-907", "spans": [["Chemical", 5, 6], ["Chemical", 7, 8], ["Disease", 22, 23]], "sentence_confidence": 0.93911, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-908", "spans": [["Disease", 14, 15]], "sentence_confidence": 0.728572, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-909", "spans": [], "sentence_confidence": 0.999797, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-910", "spans": [], "sentence_confidence": 0.999701, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-911", "spans": [["Chemical", 6, 7]], "sentence_confidence": 0.800046, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-912", "spans": [["Chemical", 16, 17], ["Chemical", 24, 26], ["Disease", 28, 30]], "sentence_confidence": 0.982899, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-913", "spans": [["Disease", 6, 8], ["Disease", 16, 17], ["Disease", 17, 19], ["Disease", 20, 21], ["Disease", 30, 33]], "sentence_confidence": 0.897404, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-914", "spans": [["Chemical", 34, 35], ["Disease", 35, 37]], "sentence_confidence": 0.765522, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-915", "spans": [["Chemical", 9, 10], ["Chemical", 14, 15], ["Disease", 15, 17]], "sentence_confidence": 0.663916, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-916", "spans": [["Chemical", 12, 13]], "sentence_confidence": 0.968127, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-917", "spans": [["Chemical", 0, 2], ["Chemical", 17, 18], ["Disease", 20, 22]], "sentence_confidence": 0.744325, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-918", "spans": [["Chemical", 15, 16]], "sentence_confidence": 0.99727, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-919", "spans": [["Disease", 33, 34]], "sentence_confidence": 0.513629, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-920", "spans": [["Chemical", 10, 12], ["Chemical", 18, 19], ["Chemical", 22, 23], ["Disease", 23, 25]], "sentence_confidence": 0.968933, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-921", "spans": [["Disease", 1, 3], ["Disease", 4, 5]], "sentence_confidence": 0.996982, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-922", "spans": [["Disease", 15, 17], ["Disease", 20, 23], ["Disease", 25, 26]], "sentence_confidence": 0.974415, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-923", "spans": [["Chemical", 3, 4], ["Chemical", 7, 8]], "sentence_confidence": 0.725622, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-924", "spans": [["Disease", 11, 12], ["Disease", 22, 23], ["Disease", 26, 28], ["Disease", 31, 33]], "sentence_confidence": 0.465222, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-925", "spans": [], "sentence_confidence": 0.997985, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-926", "spans": [], "sentence_confidence": 0.998177, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-927", "spans": [], "sentence_confidence": 0.999811, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-928", "spans": [["Disease", 2, 4]], "sentence_confidence": 0.996383, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-929", "spans": [["Disease", 13, 14], ["Disease", 15, 17]], "sentence_confidence": 0.962819, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-930", "spans": [["Disease", 10, 11], ["Disease", 23, 24], ["Disease", 25, 27]], "sentence_confidence": 0.812388, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-931", "spans": [["Disease", 40, 42]], "sentence_confidence": 0.992791, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-932", "spans": [["Disease", 15, 17]], "sentence_confidence": 0.996016, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-933", "spans": [["Disease", 6, 7], ["Disease", 12, 16], ["Chemical", 26, 27], ["Disease", 31, 32]], "sentence_confidence": 0.501456, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-934", "spans": [["Disease", 6, 7], ["Chemical", 11, 12], ["Disease", 29, 33]], "sentence_confidence": 0.581527, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-935", "spans": [["Disease", 0, 1]], "sentence_confidence": 0.827847, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-936", "spans": [], "sentence_confidence": 0.943176, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-937", "spans": [["Disease", 23, 25]], "sentence_confidence": 0.997713, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-938", "spans": [["Disease", 13, 14], ["Disease", 16, 18], ["Disease", 19, 20], ["Disease", 22, 24]], "sentence_confidence": 0.548444, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-939", "spans": [["Disease", 16, 18], ["Chemical", 23, 24], ["Disease", 35, 37]], "sentence_confidence": 0.505843, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
+{"id": "ncbi-test-940", "spans": [], "sentence_confidence": 1.0, "latency_ms": 4.361789822223727, "cost_usd": 0.0, "raw_output": null}
