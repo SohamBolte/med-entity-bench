@@ -15,15 +15,15 @@
     "prompt_sha1": "142925d09081",
     "partial": true,
     "source_model_id": "qwen-qwen38-27b-zs-b20-rnone",
-    "n_sentences": 2180,
+    "n_sentences": 4320,
     "n_test_sentences": 5865,
-    "coverage_note": "first 2180 of 5865 test sentences in corpus order (free-tier daily token limit); score on the same prefix as other runs",
-    "n_requests": 109,
-    "tokens_in": 89180,
-    "tokens_out": 77228,
+    "coverage_note": "first 4320 of 5865 test sentences in corpus order (free-tier daily token limit); score on the same prefix as other runs",
+    "n_requests": 216,
+    "tokens_in": 181419,
+    "tokens_out": 156542,
     "price_in_per_mtok": null,
     "price_out_per_mtok": null,
     "latency_note": "latency_ms is the request time divided by batch_size"
   },
-  "created": "2026-12-14T07:26:38+00:00"
+  "created": "2026-12-15T04:20:58+00:00"
 }

@@ -1,0 +1,42 @@
+{
+  "model_id": "llama31-8b-fsrand-k5-s13-n500",
+  "family": "llm",
+  "train_size": 5,
+  "seed": 13,
+  "owner": "soham",
+  "settings": {
+    "backend": "ollama",
+    "model": "llama3.1:8b",
+    "variant": "fsrand",
+    "n_sentences": 500,
+    "limit": 500,
+    "sample_seed": 0,
+    "price_in_per_mtok": null,
+    "price_out_per_mtok": null,
+    "cost_note": "cost_usd is the list-price equivalent; runs used free tiers or local hardware",
+    "n_requests": 500,
+    "tokens_in": 317375,
+    "tokens_out": 16432,
+    "batch_size": 1,
+    "reasoning_effort": null,
+    "max_tokens": null,
+    "json_mode": "schema",
+    "tpm_pacing": null,
+    "prompt_sha1": "e765802005c5",
+    "latency_note": "latency_ms is the successful API call only (no retry waits)",
+    "raw_output_note": "raw_output is the model's unparsed reply",
+    "span_note": "spans nested inside another predicted span are dropped (see drop_nested)",
+    "system_prompt": "You are a biomedical named entity recognition system.\nFind every mention of a Chemical or a Disease in the sentence the user gives you.\n\nEntity types:\n- Chemical: chemicals and drugs, e.g. \"naloxone\", \"cisplatin\", \"nicotine\".\n- Disease: diseases, disorders, symptoms and adverse effects, e.g. \"hypertension\", \"seizures\", \"liver damage\".\n\nRules:\n- Copy each entity's text exactly as it appears in the sentence. Do not paraphrase, expand or correct it.\n- List a mention once even if it occurs several times.\n- Use only the types \"Chemical\" and \"Disease\".\n- If there are no entities, return an empty list.\n\nReply with JSON only, no explanation, in exactly this format:\n{\"entities\": [{\"text\": \"<exact text from the sentence>\", \"type\": \"Chemical\" or \"Disease\"}]}",
+    "selector": "random",
+    "k": 5,
+    "seed": 13,
+    "example_ids": [
+      "bc5cdr-train-2121",
+      "bc5cdr-train-2381",
+      "bc5cdr-train-1521",
+      "bc5cdr-train-1888",
+      "bc5cdr-train-1205"
+    ]
+  },
+  "created": "2026-12-14T07:49:30+00:00"
+}

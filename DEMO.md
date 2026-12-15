@@ -45,7 +45,8 @@ Your browser opens the app. Stop it with Ctrl+C in the terminal.
 ## 3. Optional: run the local LLMs live (Live tab)
 
 1. Install Ollama from https://ollama.com/download and open it.
-2. Pull the models used in the project (4.7 GB, 4.9 GB and 8.2 GB):
+2. Pull the models used in the project (4.7 GB, 4.9 GB and 8.2 GB). If you only want one,
+   `llama3.1:8b` is the best local model in our results (test F1 0.756, ~3 s per sentence):
 
    ```bash
    ollama pull qwen2.5:7b
