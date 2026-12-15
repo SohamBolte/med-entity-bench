@@ -29,6 +29,11 @@ chemicals and diseases in biomedical text (BC5CDR), measuring accuracy, cost and
     .venv/bin/python demo.py --text "Naloxone reversed the clonidine-induced hypotension."
 
 Full instructions (Windows, local LLMs, bundled models): [DEMO.md](DEMO.md).
+
+Static web copy (no install): [docs/index.html](docs/index.html), served by GitHub Pages from the
+`docs/` folder on `main`. It has the same five tabs, computed from the saved predictions; the Live
+tab shows recorded runs. Rebuild it with `python scripts/build_static_demo.py` (add `--record-live`
+to re-record the Live examples with Ollama).
 Final report: [report/Team115_FinalReport.pdf](report/Team115_FinalReport.pdf) (rebuild with
 `python report/make_assets.py && python report/build_report.py`). Build the course submission
 `Team115.FinalProject.zip` with `python scripts/make_submission_zip.py`.
