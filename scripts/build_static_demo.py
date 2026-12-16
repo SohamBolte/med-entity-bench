@@ -80,7 +80,7 @@ def run_data(mid):
             "spans": [" ".join(enc_span(sp) for sp in p.spans) for p in ps],
             "lat": [round(p.latency_ms or 0.0, 1) for p in ps],
             "cost": [p.cost_usd or 0.0 for p in ps] if any(p.cost_usd for p in ps) else None,
-            "conf": ([round(p.sentence_confidence, 4) for p in ps]
+            "conf": ([p.sentence_confidence for p in ps]  # unrounded: routing compares it with the threshold
                      if ps and ps[0].sentence_confidence is not None else None)}
 
 
