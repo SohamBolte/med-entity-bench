@@ -39,7 +39,7 @@ by every model (the hosted runs were rate-limited).
   beats both models on their own (0.792 vs 0.773 and 0.756).
 
 The technical write-up, with tables, error analysis and references, is in
-[report/Team115_FinalReport.pdf](report/Team115_FinalReport.pdf).
+[report/med-entity-bench-report.pdf](report/med-entity-bench-report.pdf).
 
 ## Try it
 

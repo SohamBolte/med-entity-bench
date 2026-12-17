@@ -1,4 +1,4 @@
-# Team Contract: Group 115
+# Project Contract
 
 Both halves of the project (encoder side, LLM side) produce predictions in ONE format.
 The evaluator, the cascade and the app only read that format. Follow this document and
@@ -10,7 +10,7 @@ your code plugs into everyone else's without waiting on each other.
 |---|---|---|
 | Shared core (frozen) | Both | src/config.py, src/data.py, src/evaluate.py, src/schema.py, src/models/base.py |
 | Models + evaluation | Tanish | src/models/encoder.py, src/models/gliner_model.py, src/analysis.py, scripts/train_encoder.py, scripts/run_gliner.py, notebooks/train_pubmedbert.ipynb, demo.py |
-| LLM + app | TEAMMATE | src/models/claude.py, src/prompts.py, src/retrieval.py, src/cascade.py, scripts/run_llm.py, app/ |
+| LLM + app | Soham | src/models/claude.py, src/prompts.py, src/retrieval.py, src/cascade.py, scripts/run_llm.py, app/ |
 
 Changes to shared files need a PR approved by the other person.
 

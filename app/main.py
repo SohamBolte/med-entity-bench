@@ -377,7 +377,7 @@ def build():
     sents = R.sentences()
     with gr.Blocks(title="Prompt or Train? Biomedical NER") as demo:
         gr.Markdown("# Prompt or Train?\nPrompted LLMs vs fine-tuned encoders for biomedical named-entity "
-                    "recognition (BC5CDR: chemicals and diseases). CS 6120 final project, group 115.")
+                    "recognition (BC5CDR: chemicals and diseases).")
         with gr.Tab("Results"):
             gr.Markdown(takeaway())
             scope = gr.Radio(["Same sentences for every model", "Each run's own coverage"],

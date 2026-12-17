@@ -20,14 +20,16 @@ You need **Python 3.10 or newer**.
 **macOS / Linux**
 
 ```bash
-cd biomed-ner-prompt-or-train
+git clone https://github.com/SohamBolte/med-entity-bench.git
+cd med-entity-bench
 bash setup_demo.sh
 ```
 
 **Windows (PowerShell)**
 
 ```powershell
-cd biomed-ner-prompt-or-train
+git clone https://github.com/SohamBolte/med-entity-bench.git
+cd med-entity-bench
 py -3 -m venv .venv
 .venv\Scripts\pip install -r requirements-demo.txt
 # only if data\bc5cdr\test.jsonl is missing:
@@ -61,7 +63,7 @@ seconds while it loads.
 
 ### Using the bundled models (if this folder has `ollama_models/`)
 
-The zip can include the model weights so nothing has to be downloaded. Quit the Ollama app, then
+If you have a copy of the Ollama model folder, nothing has to be downloaded. Quit the Ollama app, then
 start Ollama pointed at the bundled folder and leave that terminal open:
 
 ```bash

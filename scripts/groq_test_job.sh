@@ -13,7 +13,7 @@ cd "$REPO" || exit 1
 PLAN="${GROQ_PLAN:-scripts/groq_test_plan.txt}"
 LOGDIR="data/logs"; mkdir -p "$LOGDIR"
 LOCK="data/llm_cache/.groq_test_job.lock"
-LABEL="edu.cs6120.groq-test-job"
+LABEL="io.github.sohambolte.med-entity-bench.groq-test-job"
 STOP_AFTER="2026-12-20"          # safety net: never keep running past this date
 
 log() { echo "$(date '+%F %T') $*" >> "$LOGDIR/groq_job.log"; }

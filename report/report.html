@@ -1,4 +1,4 @@
-<!DOCTYPE html><html><head><meta charset='utf-8'><title>Team 115 Final Report</title><style>
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>Prompt or Train? | med-entity-bench</title><style>
 @page { size: Letter; margin: 0.8in 0.75in; }
 body { font-family: "Times New Roman", Times, serif; font-size: 10.5pt; line-height: 1.35; color: #111; }
 header { text-align: center; margin-bottom: 10pt; }
@@ -29,24 +29,23 @@ h2, h3 { break-after: avoid; page-break-after: avoid; }
 <header>
  <h1>Prompt or Train? Prompted LLMs versus Fine-Tuned Encoders for Biomedical Named-Entity Recognition</h1>
  <p class="authors">Soham Santra &nbsp;·&nbsp; Tanish Bhilare</p>
- <p class="affil">CS 6120 Natural Language Processing, Northeastern University · Team 115 · December 2026</p>
- <p class="affil">Code: github.com/Tashbhilare/biomed-ner-prompt-or-train</p>
+ <p class="affil">December 2026 · Code: github.com/SohamBolte/med-entity-bench</p>
 </header>
 
 <section class="contrib">
-<h2>Contributions per member</h2>
-<table class="small"><thead><tr><th>Member</th><th>Contributions</th></tr></thead><tbody>
+<h2>Author contributions</h2>
+<table class="small"><thead><tr><th>Author</th><th>Contributions</th></tr></thead><tbody>
 <tr><td>Soham Santra</td><td>LLM side of the study: the prompting pipeline (<code>src/prompts.py</code>,
 <code>src/models/llm.py</code>, <code>scripts/run_llm.py</code>) with Ollama, Groq and Gemini backends, JSON-schema
 decoding, batching, rate-limit pacing and resumable caching; prompt selection and all five LLM test runs; the common-prefix
 scorer (<code>scripts/score_subset.py</code>); the confidence cascade (<code>src/cascade.py</code>); the Gradio demo
-(<code>app/</code>), <code>demo.py</code>, the one-command setup and packaging; LLM error analysis; this report.</td></tr>
+(<code>app/</code>), <code>demo.py</code>, the one-command setup; LLM error analysis; this report.</td></tr>
 <tr><td>Tanish Bhilare</td><td>Encoder side of the study: the token-classification wrapper (<code>src/models/encoder.py</code>)
 and training script (<code>scripts/train_encoder.py</code>) with tests; fine-tuning PubMedBERT and BERT-base at five
 training sizes × three seeds (30 models) on a Colab GPU; validation, test and NCBI-disease transfer predictions and
-timings; the shared repository and team contract.</td></tr>
+timings; the shared repository and the prediction-format contract.</td></tr>
 <tr><td>Both</td><td>Project design, the shared core (data loading, prediction format, scorer), reviewing each other's
-pull requests, and the presentation.</td></tr>
+pull requests.</td></tr>
 </tbody></table>
 </section>
 
@@ -207,7 +206,7 @@ for routed sentences; cost likewise. We sweep <i>t</i> from 0 to 1 in steps of 0
 recall, <b>partial</b> F1 (same type, overlapping span), per-type F1, invalid-output and ungrounded-string rates, mean and
 median latency per sentence, tokens, and cost in USD per 1,000 sentences at the provider's list prices (actual spend was
 $0 everywhere). All runs are scored by the same code (<code>src/evaluate.py</code>).</p>
-<p><b>Common-prefix protocol.</b> The hosted runs could not finish the test set before the deadline (200K tokens per model
+<p><b>Common-prefix protocol.</b> The hosted runs could not finish the test set within the time available (200K tokens per model
 per day). Because every run processes the test set in corpus order, an unfinished run has completed a prefix; we
 therefore also score <i>every</i> model on the longest prefix all runs completed (2,640 sentences, whole requests only,
 <code>scripts/score_subset.py</code>). Models that finished are additionally reported on the full test set.</p>
@@ -328,14 +327,14 @@ finishing the hosted runs unbatched; picking the cascade threshold on validation
 </ol>
 
 <h2 class="appendix">Appendix A. User manual</h2>
-<div class="keep"><h3>A.1 What is in the submission</h3>
+<div class="keep"><h3>A.1 What is in the repository</h3>
 <table class="small"><thead><tr><th>Path</th><th>Contents</th></tr></thead><tbody>
 <tr><td><code>demo.py</code></td><td>Stand-alone entry point: browser demo, <code>--summary</code> table, <code>--text</code> live extraction</td></tr>
 <tr><td><code>app/</code></td><td>Gradio demo: Results, Compare, Live, Cascade, Advisor tabs (<code>results.py</code> scores, <code>live.py</code> runs models, <code>render.py</code> highlighting)</td></tr>
 <tr><td><code>src/</code></td><td><code>data.py</code> loading and subsets · <code>schema.py</code> prediction format · <code>evaluate.py</code> scorer · <code>prompts.py</code> · <code>cascade.py</code> · <code>models/</code> (<code>base.py</code> interface, <code>encoder.py</code>, <code>llm.py</code> Ollama/Groq/Gemini)</td></tr>
-<tr><td><code>scripts/</code></td><td><code>train_encoder.py</code>, <code>run_llm.py</code>, <code>score_subset.py</code>, <code>summarize_llm_runs.py</code>, <code>export_partial.py</code>, run loops, <code>make_submission_zip.py</code></td></tr>
+<tr><td><code>scripts/</code></td><td><code>train_encoder.py</code>, <code>run_llm.py</code>, <code>score_subset.py</code>, <code>summarize_llm_runs.py</code>, <code>export_partial.py</code>, <code>build_static_demo.py</code>, run loops</td></tr>
 <tr><td><code>results/</code></td><td>Every run's predictions (<code>predictions/</code>, contract format + metadata), metrics, raw LLM replies, <code>encoder_runs.csv</code></td></tr>
-<tr><td><code>data/</code></td><td>BC5CDR and NCBI-disease as JSONL and the learning-curve subsets (bundled so no download is needed)</td></tr>
+<tr><td><code>data/</code></td><td>BC5CDR and NCBI-disease as JSONL and the learning-curve subsets, created by <code>python -m src.data</code></td></tr>
 <tr><td><code>tests/</code></td><td>Unit tests (<code>pytest -q</code>): data, scorer, schema, prompts/LLM parsing, encoder decoding, cascade, demo</td></tr>
 <tr><td><code>docs/</code></td><td><code>CONTRACT.md</code> (format and naming rules), <code>LLM_FINDINGS.md</code> (dated experiment log)</td></tr>
 <tr><td><code>report/</code></td><td>This report, its figures and the scripts that regenerate them</td></tr>
@@ -344,7 +343,7 @@ finishing the hosted runs unbatched; picking the cascade threshold on validation
 
 <h3>A.2 Set up the environment</h3>
 <p>Requirements: Python 3.10 or newer (macOS, Linux or Windows). No GPU and no API key are needed for the demo.</p>
-<pre>cd biomed-ner-prompt-or-train
+<pre>cd med-entity-bench
 bash setup_demo.sh                  # macOS / Linux: creates .venv, installs requirements-demo.txt
 # Windows:  py -m venv .venv  &amp;&amp;  .venv\Scripts\pip install -r requirements-demo.txt</pre>
 <h3>A.3 Run the project</h3>
@@ -365,7 +364,7 @@ offline. The <b>Live</b> tab runs models on any text: install Ollama (ollama.com
 </ul>
 <h3>A.5 Reproduce the experiments</h3>
 <pre>pip install -r requirements.txt -r requirements-llm.txt
-python -m src.data                                   # data + subsets (already bundled)
+python -m src.data                                   # download data + write subsets
 python scripts/train_encoder.py --model pubmedbert    # GPU; all sizes x seeds 13 42 87 by default
 python scripts/train_encoder.py --model bertbase
 python scripts/run_llm.py --backend ollama --model llama3.1:8b --variant zs --split validation --limit 500

@@ -111,11 +111,11 @@ show plain JSON replies) triggered it 0 times.
   resumed every hour by `scripts/groq_job_loop.sh` until finished (free-tier daily caps).
   launchd could not be used because macOS blocks background jobs from reading ~/Desktop.
 - Local: Qwen 2.5 7B fsrand, full test set, batch 1 (~5-6 h).
-- Deadline: presentation on Dec 15 evening. Qwen3.8 should finish by Dec 15 morning on the free
-  tier; gpt-oss needs ~750K tokens (~4 days), so a university Groq key is expected on Dec 14/15.
+- Timeline: Qwen3.8 should finish by Dec 15 morning on the free tier; gpt-oss needs ~750K tokens
+  (~4 days), so results were needed before both runs could finish.
   Fallback: score every model on the test abstracts gpt-oss completed (runs go in corpus order).
 
-### Plan for the deadline: score on a common test prefix (2026-12-13, 21:45)
+### Plan: score on a common test prefix (2026-12-13, 21:45)
 - Groq's paid Developer tier was not available ("temporarily unavailable due to high demand"),
   and Groq's docs disagree on whether it even raises the daily limit. No other paid API is
   available to us. So the full test set may not finish for the Groq models before Dec 15.

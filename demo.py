@@ -1,4 +1,4 @@
-"""Stand-alone entry point for the "Prompt or Train?" project (CS 6120, Group 115).
+"""Stand-alone entry point for med-entity-bench ("Prompt or Train?").
 
 Three ways to use it, all from the project folder after `bash setup_demo.sh` (or
 `pip install -r requirements-demo.txt`):

@@ -1,7 +1,7 @@
 """Score every test run on the same first-N test sentences (fallback when a run can't finish).
 
 The free Groq tier allows 200K tokens per model per day, so a test run may not reach all
-5,865 sentences before the deadline. Runs process the test set in corpus order (fixed
+5,865 sentences within the free-tier limits. Runs process the test set in corpus order (fixed
 consecutive batches), so each unfinished run has completed a PREFIX of the test set.
 This script scores all runs -- finished or not, LLM or encoder -- on the longest prefix
 they have all completed, so the comparison stays on identical sentences.
